@@ -11,28 +11,28 @@
 
 ---
 
-## Table of Contents
+|## Table of Contents
 
-- 🧩 [🧩 Component Libraries — Copy-Paste Ready](#component-libraries-copy-paste-ready)
-- 🎨 [🎨 UI Gallery / Inspiration](#ui-gallery-inspiration)
-- 🎯 [🎯 Button Collections](#button-collections)
-- 🖼️ [🖼️ Icon Repositories](#icon-repositories)
-- 🌈 [🌈 Color & Gradient Tools](#color-and-gradient-tools)
-- ⏳ [⏳ Loading Spinners & CSS Animations](#loading-spinners-and-css-animations)
-- 🟣 [🟣 Tailwind-Specific Libraries](#tailwind-specific-libraries)
-- 📝 [📝 Code Snippet Collections](#code-snippet-collections)
-- 📐 [📐 Layout, Grid & Shape Tools](#layout-grid-and-shape-tools)
-- 🖌️ [🖌️ Form Components & Input Libraries](#form-components-and-input-libraries)
-- 🔤 [🔤 Typography & Font Resources](#typography-and-font-resources)
-- 🔍 [🔍 Accessibility (A11Y) Tools & Resources](#accessibility-a11y-tools--resources)
-- 📋 [📋 Design Patterns & Template Galleries](#design-patterns-and-template-galleries)
-- ✨ [✨ Specialized & Niche Generators](#specialized-and-niche-generators)
-- 🖼️ [🖼️ Image, Media & Lightbox Tools](#image-media--lightbox-tools)
-- 🧰 [🧰 Interactive Web Component Libraries](#interactive-web-component-libraries)
-- 🎬 [🎬 Animation Libraries](#animation-libraries)
-- 📊 [📊 Chart & Data Visualization Libraries](#chart--data-visualization-libraries)
-- 🧪 [🧪 CSS Framework Alternatives (Minimal & Classless)](#css-framework-alternatives-minimal--classless)
-- 🧰 [🧰 Curated Resource Aggregators](#curated-resource-aggregators)
+- [🧩 Component Libraries — Copy-Paste Ready](#component-libraries-copy-paste-ready)
+- [🎨 UI Gallery / Inspiration](#ui-gallery-inspiration)
+- [🎯 Button Collections](#button-collections)
+- [🖼️ Icon Repositories](#icon-repositories)
+- [🌈 Color & Gradient Tools](#color-gradient-tools)
+- [⏳ Loading Spinners & CSS Animations](#loading-spinners-css-animations)
+- [🟣 Tailwind-Specific Libraries](#tailwind-specific-libraries)
+- [📝 Code Snippet Collections](#code-snippet-collections)
+- [📐 Layout, Grid & Shape Tools](#layout-grid-shape-tools)
+- [🖌️ Form Components & Input Libraries](#form-components-input-libraries)
+- [🔤 Typography & Font Resources](#typography-font-resources)
+- [🔍 Accessibility (A11Y) Tools & Resources](#accessibility-a11y-tools-resources)
+- [📋 Design Patterns & Template Galleries](#design-patterns-template-galleries)
+- [✨ Specialized & Niche Generators](#specialized-niche-generators)
+- [🖼️ Image, Media & Lightbox Tools](#image-media-lightbox-tools)
+- [🧰 Interactive Web Component Libraries](#interactive-web-component-libraries)
+- [🎬 Animation Libraries](#animation-libraries)
+- [📊 Chart & Data Visualization Libraries](#chart-data-visualization-libraries)
+- [🧪 CSS Framework Alternatives (Minimal & Classless)](#css-framework-alternatives-minimal-classless)
+- [🧰 Curated Resource Aggregators](#curated-resource-aggregators)
 
 ---
 
