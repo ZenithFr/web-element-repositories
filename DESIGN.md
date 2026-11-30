@@ -28,10 +28,27 @@ colors:
   muted-graphite: "#4B5B75"
   schematic-hairline: "#D8DEE8"
   registration-rule: "#B6C2D4"
+  blueprint-night-vellum: "#0B111B"
+  night-spec-paper: "#111A28"
+  night-tint: "#172233"
+  night-navy-ink: "#EDF2FA"
+  night-body-ink: "#C9D4E5"
+  night-muted-ink: "#8FA1BC"
+  night-hairline: "#233146"
+  night-registration-rule: "#354866"
+  night-cobalt: "#639BFF"
+  night-cobalt-hover: "#84B2FF"
+  night-cobalt-wash: "#152642"
 typography:
   display:
     fontFamily: "Archivo, system-ui, -apple-system, sans-serif"
     fontSize: "1.5rem"
+    fontWeight: 700
+    lineHeight: 1.1
+    letterSpacing: "-0.025em"
+  display-mobile:
+    fontFamily: "Archivo, system-ui, -apple-system, sans-serif"
+    fontSize: "1.2rem"
     fontWeight: 700
     lineHeight: 1.1
     letterSpacing: "-0.025em"
@@ -41,6 +58,11 @@ typography:
     fontWeight: 700
     lineHeight: 1.25
     letterSpacing: "-0.015em"
+  base:
+    fontFamily: "Public Sans, system-ui, -apple-system, sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.5
   title:
     fontFamily: "Public Sans, system-ui, -apple-system, sans-serif"
     fontSize: "0.9375rem"
@@ -51,6 +73,11 @@ typography:
     fontSize: "0.875rem"
     fontWeight: 400
     lineHeight: 1.48
+  compact:
+    fontFamily: "Public Sans, system-ui, -apple-system, sans-serif"
+    fontSize: "0.8125rem"
+    fontWeight: 500
+    lineHeight: 1.4
   label:
     fontFamily: "JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace"
     fontSize: "0.75rem"
@@ -163,7 +190,7 @@ components:
 
 Web Element Repositories documents frontend libraries, generators, icon packs, and inspiration archives with the rigor of an electronic component datasheet. A cool blueprint vellum canvas grounds crisp white specification sheets bounded by 1px hairline rules, tabular monospace part identifiers (`PART 01-01`), and a vertical 20-channel schematic bus rail pinned directly onto the drafting plane.
 
-Density is intentionally high and scannable so engineers can locate, verify, and launch tools without wading through marketing chrome. The system explicitly rejects dark-mode SaaS pill-card grids, ambient drop shadows, decorative gradients, and vague "free" labels in favor of flat keyline containment, honest four-tier pricing badges, and detented mechanical state changes (`140ms cubic-bezier(0.22, 1, 0.36, 1)`).
+Density is intentionally high and scannable so engineers can locate, verify, and launch tools without wading through marketing chrome. The system explicitly rejects generic glassmorphic pill-card grids, ambient drop shadows, decorative gradients, and vague "free" labels in favor of flat keyline containment, honest four-tier pricing badges, dual light ("Blueprint Vellum") and dark ("Blueprint Night") polarities, and detented mechanical state changes (`140ms cubic-bezier(0.22, 1, 0.36, 1)`).
 
 **Key Characteristics:**
 - Blueprint vellum ground (`#F7F8FA`) layered strictly beneath crisp white specification paper (`#FFFFFF`) without drop shadows.
@@ -208,8 +235,14 @@ A disciplined light engineering palette pairing cool drafting neutrals with tech
 - **Schematic Hairline** (`#D8DEE8`): Universal `1px` keyline rule separating masthead regions, category boxes, table rows, buttons, and inputs.
 - **Registration Rule** (`#B6C2D4`): Stronger `1px` hover borders, reset button borders, scrollbar thumbs, and the `2px` vertical schematic bus line.
 
+### Blueprint Night Dark Surface (`[data-theme="dark"]`)
+For low-light engineers and OS dark-mode preferences (`prefers-color-scheme: dark` with synchronous first-paint detection and explicit masthead `#theme-toggle` saved to `localStorage["wer-theme"]`), the system shifts polarities without softening borders or contrast:
+- **Ground & Sheet:** `#0B111B` (`--bg-vellum`) nocturnal blueprint ground beneath `#111A28` (`--bg-paper`) elevated sheets, with `#172233` (`--bg-tint`), `#233146` (`--rule-hairline`), and `#354866` (`--rule-strong`).
+- **Ink & Accents:** `#EDF2FA` (`--ink-navy`), `#C9D4E5` (`--ink-body`), `#8FA1BC` (`--ink-muted`), `#639BFF` (`--accent-cobalt`), `#84B2FF` (`--accent-cobalt-dark`), and `#152642` (`--accent-cobalt-tint`), while primary CTA fills retain `#1D5BD6` (`#FFFFFF` ink, `5.97:1`) and active pricing filter pills invert to `#EDF2FA` (`#0B111B` ink, `16.83:1`).
+- **Semantic Tiers:** Illuminated `>= 8.7:1` ink/surface pairs — Free (`#6EE7B7` on `#0D2920`), Mostly free (`#93C5FD` on `#112340`), Freemium (`#FCD34D` on `#2A1E0A`), and Paid (`#FCA5A5` on `#2E1315`), with `#F5B041` top-pick stars.
+
 ### Named Rules
-**The Blueprint Plane Separation Rule.** Keep the outer page and right-hand category rail on Blueprint Vellum (`#F7F8FA`) and reserve Spec Paper (`#FFFFFF`) strictly for bounded specification sheets, the sticky masthead, and interactive controls so foreground surfaces read cleanly without shadows.
+**The Blueprint Plane Separation Rule.** Keep the outer page and right-hand category rail on Blueprint Vellum (`#F7F8FA` light / `#0B111B` dark) and reserve Spec Paper (`#FFFFFF` light / `#111A28` dark) strictly for bounded specification sheets, the sticky masthead, and interactive controls so foreground surfaces read cleanly without shadows.
 
 **The Honest Tier Signal Rule.** Reserve Emerald (`#0F8B59`), Cobalt (`#1D5BD6`), Amber (`#B86B00`), and Coral (`#B42318`) solely for pricing tiers and verification stamps, always pairing indicator dots with explicit tier text and accessible ink (`#0A613E`, `#14429E`, `#7A4500`, `#8C1A11`).
 
@@ -259,7 +292,7 @@ This system uses **no drop shadows**. Depth and containment are communicated str
 
 ## Shapes
 
-Form language is crisp, rectilinear, and drafting-bench precise. Containers, buttons, inputs, filter pills, and active rail items share a `4px` (`--radius-sm`) corner radius, stepping down to `3px` on compact inline stamps (`.spec-code-badge`, `.spec-section-meta`, `.pricing-badge`, `.search-kbd`, `.search-clear`, inline `<code>` tags), `2px` on the segmented `.telemetry-bar`, and `1px` on the vertical `2px`-wide `.rail-bus-line`. Full `50%` circles are restricted solely to `7px` status dots and the `12px` sliding schematic bus pin.
+Form language is crisp, rectilinear, and drafting-bench precise. Containers, buttons, inputs, filter pills, and active rail items share a `4px` (`--radius-sm`) corner radius, stepping down to `3px` on compact inline stamps (`.spec-code-badge`, `.spec-section-meta`, `.pricing-badge`, `.search-kbd`, `.search-clear`, inline `<code>` tags) and `2px` on both `.telemetry-bar` and `.rail-bus-line`. Full `50%` circles are restricted solely to `7px` status dots and the `12px` sliding schematic bus pin.
 
 ### Named Rules
 **The Mechanical Keyline Rule.** Keep every box, button, badge, and input within `2px`–`4px` corners and `1px` hairline borders; never introduce pill (`9999px`) cards or rounded blob chips that dilute the datasheet silhouette.
@@ -313,7 +346,7 @@ The `#summary-band` (`border-radius: 4px`, `1px solid #D8DEE8`) pins a compact `
 - **Do** preserve `140ms cubic-bezier(0.22, 1, 0.36, 1)` detented transitions and snap transitions to `0.01ms` under `prefers-reduced-motion: reduce`.
 
 ### Don't:
-- **Don't** replace hairline specification rows with rounded pill-card grids, dark-mode surfaces, or ambient `box-shadow` elevations.
+- **Don't** replace hairline specification rows with rounded pill-card grids or ambient `box-shadow` elevations; keep dark mode true to flat keylined **Blueprint Night** surfaces (`#0B111B` / `#111A28`).
 - **Don't** wrap the right-hand 20-channel schematic rail inside a bordered white card; let it sit directly on Blueprint Vellum (`#F7F8FA`) alongside its `2px` bus track.
 - **Don't** introduce emoji or Unicode symbol glyphs where inline `1.5px`-stroke vector SVGs belong (`CATEGORY_PATHS`, stars, copy/visit icons).
 - **Don't** fall back to unstyled `system-ui` or external font CDNs on new or ancillary pages when self-hosted `Archivo`, `Public Sans`, and `JetBrains Mono` exist locally.

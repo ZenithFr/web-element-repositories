@@ -552,7 +552,7 @@
   ],
   "narrative": {
     "northStar": "Parametric Spec Book",
-    "overview": "Web Element Repositories documents frontend libraries, generators, icon packs, and inspiration archives with the rigor of an electronic component datasheet. A cool blueprint vellum canvas grounds crisp white specification sheets bounded by 1px hairline rules, tabular monospace part identifiers (`PART 01-01`), and a vertical 20-channel schematic bus rail pinned directly onto the drafting plane.\n\nDensity is intentionally high and scannable so engineers can locate, verify, and launch tools without wading through marketing chrome. The system explicitly rejects dark-mode SaaS pill-card grids, ambient drop shadows, decorative gradients, and vague \"free\" labels in favor of flat keyline containment, honest four-tier pricing badges, and detented mechanical state changes (`140ms cubic-bezier(0.22, 1, 0.36, 1)`).",
+    "overview": "Web Element Repositories documents frontend libraries, generators, icon packs, and inspiration archives with the rigor of an electronic component datasheet. A cool blueprint vellum canvas (and nocturnal `#0B111B` / `#111A28` Blueprint Night dark mode via OS preference or masthead toggle) grounds crisp specification sheets bounded by 1px hairline rules, tabular monospace part identifiers (`PART 01-01`), and a vertical 20-channel schematic bus rail pinned directly onto the drafting plane.\n\nDensity is intentionally high and scannable so engineers can locate, verify, and launch tools without wading through marketing chrome. The system explicitly rejects generic pill-card grids, ambient drop shadows, decorative gradients, and vague \"free\" labels in favor of flat keyline containment, honest four-tier pricing badges, and detented mechanical state changes (`140ms cubic-bezier(0.22, 1, 0.36, 1)`).",
     "keyCharacteristics": [
       "Blueprint vellum ground (`#F7F8FA`) layered strictly beneath crisp white specification paper (`#FFFFFF`) without drop shadows.",
       "Razor-sharp `1px` hairline borders (`#D8DEE8`) and `4px` rectilinear corners across masthead, summary drawer, and category ledgers.",
@@ -600,7 +600,7 @@
       "Do preserve `140ms cubic-bezier(0.22, 1, 0.36, 1)` detented transitions and snap transitions to `0.01ms` under `prefers-reduced-motion: reduce`."
     ],
     "donts": [
-      "Don't replace hairline specification rows with rounded pill-card grids, dark-mode surfaces, or ambient `box-shadow` elevations.",
+      "Don't replace hairline specification rows with rounded pill-card grids or ambient `box-shadow` elevations; keep dark mode true to flat keylined Blueprint Night surfaces (`#0B111B` / `#111A28`).",
       "Don't wrap the right-hand 20-channel schematic rail inside a bordered white card; let it sit directly on Blueprint Vellum (`#F7F8FA`) alongside its `2px` bus track.",
       "Don't introduce emoji or Unicode symbol glyphs where inline `1.5px`-stroke vector SVGs belong (`CATEGORY_PATHS`, stars, copy/visit icons).",
       "Don't fall back to unstyled `system-ui` or external font CDNs on new or ancillary pages when self-hosted `Archivo`, `Public Sans`, and `JetBrains Mono` exist locally.",

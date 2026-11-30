@@ -9,6 +9,14 @@
   <meta property="og:description" content="357 live-verified component libraries, icon sets, CSS generators, color tools, and UI galleries across 20 disciplines.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zenithfr.github.io/web-element-repositories/">
+  <meta id="theme-color-meta" name="theme-color" content="#F7F8FA">
+  <script>
+    try {
+      var t = localStorage.getItem("wer-theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t === "dark" ? "dark" : "light";
+    } catch (e) {}
+  </script>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -23,9 +31,9 @@
             <span class="brand-mark" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="3" y="3" width="7" height="7" rx="1"/>
-                <rect x="14" y="3" width="7" height="7" rx="1" stroke="#1D5BD6"/>
-                <rect x="3" y="14" width="7" height="7" rx="1" stroke="#1D5BD6"/>
-                <circle cx="17.5" cy="17.5" r="3.5" fill="#0F8B59" stroke="#0F8B59"/>
+                <rect x="14" y="3" width="7" height="7" rx="1" stroke="var(--accent-cobalt)"/>
+                <rect x="3" y="14" width="7" height="7" rx="1" stroke="var(--accent-cobalt)"/>
+                <circle cx="17.5" cy="17.5" r="3.5" fill="var(--tier-free-dot)" stroke="var(--tier-free-dot)"/>
                 <path d="M10 6.5h4M6.5 10v4"/>
               </svg>
             </span>
@@ -58,6 +66,18 @@
             </button>
             <kbd class="search-kbd" aria-hidden="true">/</kbd>
           </label>
+
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode" title="Toggle dark mode">
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13.5 9.8A5.7 5.7 0 0 1 6.2 2.5a5.7 5.7 0 1 0 7.3 7.3Z"/>
+            </svg>
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="8" cy="8" r="3"/>
+              <path d="M8 1.6v1.4M8 13v1.4M1.6 8H3M13 8h1.4M3.5 3.5l1 1M11.5 11.5l1 1M12.5 3.5l-1 1M4.5 11.5l-1 1"/>
+            </svg>
+            <span class="theme-toggle__label theme-toggle__label--to-dark">Dark</span>
+            <span class="theme-toggle__label theme-toggle__label--to-light">Light</span>
+          </button>
 
           <a class="repo-link" href="https://github.com/ZenithFr/web-element-repositories" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true">

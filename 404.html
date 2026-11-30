@@ -4,6 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>404 — Web Element Repositories</title>
+  <script>
+    try {
+      var t = localStorage.getItem("wer-theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t === "dark" ? "dark" : "light";
+    } catch (e) {}
+  </script>
   <style>
     :root {
       color-scheme: light;
@@ -14,6 +21,24 @@
       --rule-hairline: #D8DEE8;
       --accent-cobalt: #1D5BD6;
       --accent-cobalt-dark: #1544A6;
+      --badge-solid-bg: #0F1F3D;
+      --badge-solid-ink: #FFFFFF;
+      --btn-primary-bg: #1D5BD6;
+      --btn-primary-hover: #1544A6;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg-vellum: #0B111B;
+      --bg-paper: #111A28;
+      --ink-navy: #EDF2FA;
+      --ink-muted: #8FA1BC;
+      --rule-hairline: #233146;
+      --accent-cobalt: #639BFF;
+      --accent-cobalt-dark: #84B2FF;
+      --badge-solid-bg: #1E3252;
+      --badge-solid-ink: #EDF2FA;
+      --btn-primary-bg: #1D5BD6;
+      --btn-primary-hover: #2563EB;
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
@@ -44,8 +69,8 @@
     }
     .code-badge {
       padding: 0.22rem 0.5rem;
-      background-color: var(--ink-navy);
-      color: #FFFFFF;
+      background-color: var(--badge-solid-bg);
+      color: var(--badge-solid-ink);
       border-radius: 3px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 0.78rem;
@@ -82,11 +107,11 @@
       font-weight: 500;
     }
     .btn-primary {
-      background-color: var(--accent-cobalt);
-      border-color: var(--accent-cobalt);
+      background-color: var(--btn-primary-bg);
+      border-color: var(--btn-primary-bg);
       color: #FFFFFF;
     }
-    .btn-primary:hover { background-color: var(--accent-cobalt-dark); }
+    .btn-primary:hover { background-color: var(--btn-primary-hover); }
     .btn:focus-visible { outline: 2px solid var(--accent-cobalt); outline-offset: 2px; }
   </style>
 </head>

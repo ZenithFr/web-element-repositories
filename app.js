@@ -42,6 +42,8 @@
 
   const els = {
     auditStampText: document.getElementById("audit-stamp-text"),
+    themeToggle: document.getElementById("theme-toggle"),
+    themeColorMeta: document.getElementById("theme-color-meta"),
     searchInput: document.getElementById("search-input"),
     searchClear: document.getElementById("search-clear"),
     filterPills: Array.from(document.querySelectorAll(".filter-pill[data-pricing]")),
@@ -130,6 +132,57 @@
       if (!hay.includes(q)) return false;
     }
     return true;
+  }
+
+  function getSystemTheme() {
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+
+  function getSavedTheme() {
+    try {
+      const saved = localStorage.getItem("wer-theme");
+      return saved === "dark" || saved === "light" ? saved : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function applyTheme(theme, persist) {
+    const mode = theme === "dark" ? "dark" : "light";
+    document.documentElement.dataset.theme = mode;
+    if (els.themeToggle) {
+      const isDark = mode === "dark";
+      els.themeToggle.setAttribute("aria-pressed", String(isDark));
+      els.themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+      els.themeToggle.setAttribute("title", isDark ? "Switch to light mode" : "Switch to dark mode");
+    }
+    if (els.themeColorMeta) {
+      els.themeColorMeta.setAttribute("content", mode === "dark" ? "#0B111B" : "#F7F8FA");
+    }
+    if (persist) {
+      try {
+        localStorage.setItem("wer-theme", mode);
+      } catch (_) {}
+    }
+  }
+
+  function initTheme() {
+    const initial = getSavedTheme() || document.documentElement.dataset.theme || getSystemTheme();
+    applyTheme(initial, false);
+    if (els.themeToggle) {
+      els.themeToggle.addEventListener("click", function () {
+        const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        applyTheme(next, true);
+      });
+    }
+    if (window.matchMedia) {
+      const mq = window.matchMedia("(prefers-color-scheme: dark)");
+      const onChange = function (ev) {
+        if (!getSavedTheme()) applyTheme(ev.matches ? "dark" : "light", false);
+      };
+      if (mq.addEventListener) mq.addEventListener("change", onChange);
+      else if (mq.addListener) mq.addListener(onChange);
+    }
   }
 
   function setDrawerOpen(open) {
@@ -654,6 +707,7 @@
   }
 
   async function init() {
+    initTheme();
     state.catalog = await loadCatalog();
     const hash = window.location.hash.replace(/^#/, "").trim();
     if (hash && state.catalog.categories.some(function (c) { return c.slug === hash; })) {
