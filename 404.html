@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Web Element Repositories</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg-vellum: #F7F8FA;
+      --bg-paper: #FFFFFF;
+      --ink-navy: #0F1F3D;
+      --ink-muted: #4B5B75;
+      --rule-hairline: #D8DEE8;
+      --accent-cobalt: #1D5BD6;
+      --accent-cobalt-dark: #1544A6;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg-vellum);
+      color: var(--ink-navy);
+      font-family: system-ui, -apple-system, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+    }
+    .spec-box {
+      width: 100%;
+      max-width: 640px;
+      background-color: var(--bg-paper);
+      border: 1px solid var(--rule-hairline);
+      border-radius: 4px;
+    }
+    .spec-head {
+      padding: 1.25rem 1.35rem;
+      border-bottom: 1px solid var(--rule-hairline);
+    }
+    .title-row {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+    .code-badge {
+      padding: 0.22rem 0.5rem;
+      background-color: var(--ink-navy);
+      color: #FFFFFF;
+      border-radius: 3px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+    p {
+      margin: 0.55rem 0 0;
+      font-size: 0.9375rem;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+    .actions {
+      padding: 1.1rem 1.35rem;
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.55rem 0.9rem;
+      border-radius: 4px;
+      border: 1px solid var(--rule-hairline);
+      background-color: var(--bg-paper);
+      color: var(--ink-navy);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    .btn-primary {
+      background-color: var(--accent-cobalt);
+      border-color: var(--accent-cobalt);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background-color: var(--accent-cobalt-dark); }
+    .btn:focus-visible { outline: 2px solid var(--accent-cobalt); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main class="spec-box">
+    <div class="spec-head">
+      <div class="title-row">
+        <span class="code-badge">404</span>
+        <h1>Specification Page Not Found</h1>
+      </div>
+      <p>The requested path does not exist in this catalog. Return to the main 20-discipline index to browse all 357 live-verified repositories.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="/web-element-repositories/">Return to Catalog Index</a>
+      <a class="btn" href="https://github.com/ZenithFr/web-element-repositories" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+    </div>
+  </main>
+</body>
+</html>

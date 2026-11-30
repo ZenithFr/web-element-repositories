@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Element Repositories — Live-Verified Frontend Resource Index</title>
+  <meta name="description" content="Curated, live-verified catalog of 357 websites for HTML, CSS, JS, and UI components across 20 frontend disciplines — honest pricing tiers and top picks.">
+  <meta property="og:title" content="Web Element Repositories — Frontend Resource Index">
+  <meta property="og:description" content="357 live-verified component libraries, icon sets, CSS generators, color tools, and UI galleries across 20 disciplines.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zenithfr.github.io/web-element-repositories/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalog-ledger">Skip to specification ledger</a>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-top">
+        <div class="brand-group">
+          <a class="brand-link" href="./" aria-label="Web Element Repositories home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1" stroke="#1D5BD6"/>
+                <rect x="3" y="14" width="7" height="7" rx="1" stroke="#1D5BD6"/>
+                <circle cx="17.5" cy="17.5" r="3.5" fill="#0F8B59" stroke="#0F8B59"/>
+                <path d="M10 6.5h4M6.5 10v4"/>
+              </svg>
+            </span>
+            <h1 class="brand-title">Web Element Repositories</h1>
+          </a>
+          <div class="audit-stamp" id="audit-stamp" aria-label="Verification status">
+            <span class="stamp-dot" aria-hidden="true"></span>
+            <span id="audit-stamp-text">REV 2026.11 · 357 SITES · 20 CRAFTS</span>
+          </div>
+        </div>
+
+        <div class="masthead-actions">
+          <label class="search-field" for="search-input">
+            <svg class="search-icon" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="7" cy="7" r="4.8"/>
+              <path d="m11 11 3.2 3.2"/>
+            </svg>
+            <input
+              id="search-input"
+              type="search"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Search 357 sites, hosts, or crafts..."
+              aria-label="Search repositories by name, domain, or description"
+            >
+            <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <path d="m4 4 8 8M12 4l-8 8"/>
+              </svg>
+            </button>
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          </label>
+
+          <a class="repo-link" href="https://github.com/ZenithFr/web-element-repositories" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <a class="license-tag" href="https://github.com/ZenithFr/web-element-repositories/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a>
+        </div>
+      </div>
+
+      <div class="masthead-controls">
+        <div class="filter-bar" role="group" aria-label="Pricing and curated filters">
+          <button class="filter-pill is-active" type="button" data-pricing="all" aria-pressed="true">
+            All <span class="pill-count" id="count-all">357</span>
+          </button>
+          <button class="filter-pill" type="button" data-pricing="Fully free" aria-pressed="false">
+            <span class="tier-dot tier-dot--free" aria-hidden="true"></span>
+            Fully free <span class="pill-count" id="count-free">0</span>
+          </button>
+          <button class="filter-pill" type="button" data-pricing="Mostly free with few paid" aria-pressed="false">
+            <span class="tier-dot tier-dot--mostly" aria-hidden="true"></span>
+            Mostly free <span class="pill-count" id="count-mostly">0</span>
+          </button>
+          <button class="filter-pill" type="button" data-pricing="Paid with free" aria-pressed="false">
+            <span class="tier-dot tier-dot--freemium" aria-hidden="true"></span>
+            Freemium <span class="pill-count" id="count-freemium">0</span>
+          </button>
+          <button class="filter-pill" type="button" data-pricing="Fully paid or mostly paid" aria-pressed="false">
+            <span class="tier-dot tier-dot--paid" aria-hidden="true"></span>
+            Paid <span class="pill-count" id="count-paid">0</span>
+          </button>
+          <span class="control-divider" aria-hidden="true"></span>
+          <button id="featured-toggle" class="filter-pill filter-pill--featured" type="button" aria-pressed="false">
+            <svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true">
+              <path d="M8 1.25 10.1 5.5l4.7.68-3.4 3.32.8 4.68L8 11.97l-4.2 2.21.8-4.68-3.4-3.32 4.7-.68L8 1.25Z"/>
+            </svg>
+            Top picks <span class="pill-count" id="count-featured">100</span>
+          </button>
+        </div>
+
+        <span class="result-summary" id="result-summary" aria-live="polite">Showing 357 of 357 repositories</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="workspace-shell">
+    <section id="summary-band" class="summary-band" aria-label="Quick-jump index and pricing distribution">
+      <button id="foldout-toggle" class="foldout-bar" type="button" aria-expanded="false" aria-controls="quick-jump-drawer">
+        <span class="foldout-bar__left">
+          <span class="telemetry-label">20-CRAFT INDEX</span>
+          <span class="telemetry-bar" id="telemetry-bar" aria-hidden="true">
+            <span class="telemetry-seg telemetry-seg--free" id="seg-free"></span>
+            <span class="telemetry-seg telemetry-seg--mostly" id="seg-mostly"></span>
+            <span class="telemetry-seg telemetry-seg--freemium" id="seg-freemium"></span>
+            <span class="telemetry-seg telemetry-seg--paid" id="seg-paid"></span>
+          </span>
+        </span>
+        <span class="foldout-bar__right">
+          <span class="foldout-hint" id="foldout-hint">Expand index</span>
+          <svg class="foldout-chevron" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m4 6 4 4 4-4"/>
+          </svg>
+        </span>
+      </button>
+
+      <div id="quick-jump-drawer" class="quick-jump-drawer" aria-hidden="true">
+        <div class="quick-jump-inner">
+          <div class="quick-jump-grid" id="quick-jump-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mobile-rail-wrap">
+      <nav class="mobile-rail" id="mobile-rail" aria-label="Discipline channels"></nav>
+    </div>
+
+    <div class="spec-workspace">
+      <main id="catalog-ledger" class="catalog-ledger" tabindex="-1">
+        <div id="active-filter-bar" class="active-filter-bar" hidden>
+          <span id="active-filter-label"></span>
+          <button id="reset-filters-btn" class="reset-btn" type="button">Show all 20 disciplines</button>
+        </div>
+
+        <div id="ledger-content" class="ledger-content"></div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5M8 11h6"/>
+          </svg>
+          <h2>No matching repositories</h2>
+          <p>No catalog entries matched your current search query or pricing filter.</p>
+          <button id="empty-reset-btn" class="reset-btn reset-btn--primary" type="button">Reset all filters</button>
+        </div>
+      </main>
+
+      <aside class="schematic-rail-wrap" aria-label="20-Channel Discipline Index">
+        <div class="schematic-rail-panel">
+          <div class="rail-header">
+            <span class="rail-title">CATEGORY INDEX</span>
+            <span class="rail-count" id="rail-total-count">20 CH</span>
+          </div>
+          <div class="rail-track-container" id="rail-track-container">
+            <div class="rail-bus-line" aria-hidden="true"></div>
+            <div class="rail-pin-indicator" id="rail-pin-indicator" aria-hidden="true"></div>
+            <ul class="schematic-rail" id="schematic-rail"></ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-left">
+        <span class="footer-title">Web Element Repositories</span>
+        <span class="footer-meta">Synced 1:1 from <code>data/catalog.json</code> &amp; <code>README.md</code> · Last audit <time datetime="2026-11-30">2026-11-30</time></span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/ZenithFr/web-element-repositories/blob/main/README.md" target="_blank" rel="noopener noreferrer">README Catalog</a>
+        <a href="https://github.com/ZenithFr/web-element-repositories/blob/main/data/catalog.json" target="_blank" rel="noopener noreferrer">catalog.json</a>
+        <a href="https://github.com/ZenithFr/web-element-repositories/issues/new" target="_blank" rel="noopener noreferrer">Suggest a Site</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="data/catalog.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

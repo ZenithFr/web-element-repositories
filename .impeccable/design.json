@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T13:09:30Z",
+  "title": "Design System: Web Element Repositories",
+  "extensions": {
+    "colorMeta": {
+      "technical-cobalt": {
+        "role": "primary",
+        "displayName": "Technical Cobalt",
+        "canonical": "#1D5BD6",
+        "tonalRamp": [
+          "oklch(18% 0.07 262.1)",
+          "oklch(29% 0.115 262.1)",
+          "oklch(40% 0.163 262.1)",
+          "oklch(51% 0.199 262.1)",
+          "oklch(62% 0.183 262.1)",
+          "oklch(74% 0.135 262.1)",
+          "oklch(85% 0.08 262.1)",
+          "oklch(95% 0.028 262.1)"
+        ]
+      },
+      "technical-cobalt-dark": {
+        "role": "primary",
+        "displayName": "Technical Cobalt Dark",
+        "canonical": "#1544A6",
+        "tonalRamp": [
+          "oklch(18% 0.07 262.1)",
+          "oklch(29% 0.115 262.1)",
+          "oklch(40% 0.163 262.1)",
+          "oklch(51% 0.199 262.1)",
+          "oklch(62% 0.183 262.1)",
+          "oklch(74% 0.135 262.1)",
+          "oklch(85% 0.08 262.1)",
+          "oklch(95% 0.028 262.1)"
+        ]
+      },
+      "cobalt-wash": {
+        "role": "primary",
+        "displayName": "Cobalt Wash",
+        "canonical": "#EDF3FD",
+        "tonalRamp": [
+          "oklch(18% 0.07 262.1)",
+          "oklch(29% 0.115 262.1)",
+          "oklch(40% 0.163 262.1)",
+          "oklch(51% 0.199 262.1)",
+          "oklch(62% 0.183 262.1)",
+          "oklch(74% 0.135 262.1)",
+          "oklch(85% 0.08 262.1)",
+          "oklch(95% 0.028 262.1)"
+        ]
+      },
+      "cobalt-rule": {
+        "role": "primary",
+        "displayName": "Cobalt Rule",
+        "canonical": "#BDD2FA",
+        "tonalRamp": [
+          "oklch(18% 0.07 262.1)",
+          "oklch(29% 0.115 262.1)",
+          "oklch(40% 0.163 262.1)",
+          "oklch(51% 0.199 262.1)",
+          "oklch(62% 0.183 262.1)",
+          "oklch(74% 0.135 262.1)",
+          "oklch(85% 0.08 262.1)",
+          "oklch(95% 0.028 262.1)"
+        ]
+      },
+      "cobalt-ink": {
+        "role": "primary",
+        "displayName": "Cobalt Ink",
+        "canonical": "#14429E",
+        "tonalRamp": [
+          "oklch(18% 0.07 262.1)",
+          "oklch(29% 0.115 262.1)",
+          "oklch(40% 0.163 262.1)",
+          "oklch(51% 0.199 262.1)",
+          "oklch(62% 0.183 262.1)",
+          "oklch(74% 0.135 262.1)",
+          "oklch(85% 0.08 262.1)",
+          "oklch(95% 0.028 262.1)"
+        ]
+      },
+      "emerald-free": {
+        "role": "secondary",
+        "displayName": "Emerald Free",
+        "canonical": "#0F8B59",
+        "tonalRamp": [
+          "oklch(18% 0.044 159.0)",
+          "oklch(29% 0.073 159.0)",
+          "oklch(40% 0.103 159.0)",
+          "oklch(51% 0.126 159.0)",
+          "oklch(62% 0.116 159.0)",
+          "oklch(74% 0.086 159.0)",
+          "oklch(85% 0.05 159.0)",
+          "oklch(95% 0.018 159.0)"
+        ]
+      },
+      "emerald-tint": {
+        "role": "secondary",
+        "displayName": "Emerald Tint",
+        "canonical": "#EBF7F1",
+        "tonalRamp": [
+          "oklch(18% 0.044 159.0)",
+          "oklch(29% 0.073 159.0)",
+          "oklch(40% 0.103 159.0)",
+          "oklch(51% 0.126 159.0)",
+          "oklch(62% 0.116 159.0)",
+          "oklch(74% 0.086 159.0)",
+          "oklch(85% 0.05 159.0)",
+          "oklch(95% 0.018 159.0)"
+        ]
+      },
+      "emerald-rule": {
+        "role": "secondary",
+        "displayName": "Emerald Rule",
+        "canonical": "#B7E4CE",
+        "tonalRamp": [
+          "oklch(18% 0.044 159.0)",
+          "oklch(29% 0.073 159.0)",
+          "oklch(40% 0.103 159.0)",
+          "oklch(51% 0.126 159.0)",
+          "oklch(62% 0.116 159.0)",
+          "oklch(74% 0.086 159.0)",
+          "oklch(85% 0.05 159.0)",
+          "oklch(95% 0.018 159.0)"
+        ]
+      },
+      "emerald-ink": {
+        "role": "secondary",
+        "displayName": "Emerald Ink",
+        "canonical": "#0A613E",
+        "tonalRamp": [
+          "oklch(18% 0.044 159.0)",
+          "oklch(29% 0.073 159.0)",
+          "oklch(40% 0.103 159.0)",
+          "oklch(51% 0.126 159.0)",
+          "oklch(62% 0.116 159.0)",
+          "oklch(74% 0.086 159.0)",
+          "oklch(85% 0.05 159.0)",
+          "oklch(95% 0.018 159.0)"
+        ]
+      },
+      "amber-freemium": {
+        "role": "secondary",
+        "displayName": "Amber Freemium",
+        "canonical": "#B86B00",
+        "tonalRamp": [
+          "oklch(18% 0.048 63.3)",
+          "oklch(29% 0.079 63.3)",
+          "oklch(40% 0.112 63.3)",
+          "oklch(51% 0.137 63.3)",
+          "oklch(62% 0.126 63.3)",
+          "oklch(74% 0.093 63.3)",
+          "oklch(85% 0.055 63.3)",
+          "oklch(95% 0.019 63.3)"
+        ]
+      },
+      "amber-tint": {
+        "role": "secondary",
+        "displayName": "Amber Tint",
+        "canonical": "#FDF4E3",
+        "tonalRamp": [
+          "oklch(18% 0.048 83.0)",
+          "oklch(29% 0.079 83.0)",
+          "oklch(40% 0.112 83.0)",
+          "oklch(51% 0.137 83.0)",
+          "oklch(62% 0.126 83.0)",
+          "oklch(74% 0.093 83.0)",
+          "oklch(85% 0.055 83.0)",
+          "oklch(95% 0.019 83.0)"
+        ]
+      },
+      "amber-rule": {
+        "role": "secondary",
+        "displayName": "Amber Rule",
+        "canonical": "#F2D399",
+        "tonalRamp": [
+          "oklch(18% 0.048 83.0)",
+          "oklch(29% 0.079 83.0)",
+          "oklch(40% 0.112 83.0)",
+          "oklch(51% 0.137 83.0)",
+          "oklch(62% 0.126 83.0)",
+          "oklch(74% 0.093 83.0)",
+          "oklch(85% 0.055 83.0)",
+          "oklch(95% 0.019 83.0)"
+        ]
+      },
+      "amber-ink": {
+        "role": "secondary",
+        "displayName": "Amber Ink",
+        "canonical": "#7A4500",
+        "tonalRamp": [
+          "oklch(18% 0.048 63.3)",
+          "oklch(29% 0.079 63.3)",
+          "oklch(40% 0.112 63.3)",
+          "oklch(51% 0.137 63.3)",
+          "oklch(62% 0.126 63.3)",
+          "oklch(74% 0.093 63.3)",
+          "oklch(85% 0.055 63.3)",
+          "oklch(95% 0.019 63.3)"
+        ]
+      },
+      "coral-paid": {
+        "role": "secondary",
+        "displayName": "Coral Paid",
+        "canonical": "#B42318",
+        "tonalRamp": [
+          "oklch(18% 0.064 29.5)",
+          "oklch(29% 0.106 29.5)",
+          "oklch(40% 0.149 29.5)",
+          "oklch(51% 0.182 29.5)",
+          "oklch(62% 0.167 29.5)",
+          "oklch(74% 0.124 29.5)",
+          "oklch(85% 0.073 29.5)",
+          "oklch(95% 0.025 29.5)"
+        ]
+      },
+      "coral-tint": {
+        "role": "secondary",
+        "displayName": "Coral Tint",
+        "canonical": "#FDF0EF",
+        "tonalRamp": [
+          "oklch(18% 0.064 23.5)",
+          "oklch(29% 0.106 23.5)",
+          "oklch(40% 0.149 23.5)",
+          "oklch(51% 0.182 23.5)",
+          "oklch(62% 0.167 23.5)",
+          "oklch(74% 0.124 23.5)",
+          "oklch(85% 0.073 23.5)",
+          "oklch(95% 0.025 23.5)"
+        ]
+      },
+      "coral-rule": {
+        "role": "secondary",
+        "displayName": "Coral Rule",
+        "canonical": "#F3C2BE",
+        "tonalRamp": [
+          "oklch(18% 0.064 23.5)",
+          "oklch(29% 0.106 23.5)",
+          "oklch(40% 0.149 23.5)",
+          "oklch(51% 0.182 23.5)",
+          "oklch(62% 0.167 23.5)",
+          "oklch(74% 0.124 23.5)",
+          "oklch(85% 0.073 23.5)",
+          "oklch(95% 0.025 23.5)"
+        ]
+      },
+      "coral-ink": {
+        "role": "secondary",
+        "displayName": "Coral Ink",
+        "canonical": "#8C1A11",
+        "tonalRamp": [
+          "oklch(18% 0.064 29.5)",
+          "oklch(29% 0.106 29.5)",
+          "oklch(40% 0.149 29.5)",
+          "oklch(51% 0.182 29.5)",
+          "oklch(62% 0.167 29.5)",
+          "oklch(74% 0.124 29.5)",
+          "oklch(85% 0.073 29.5)",
+          "oklch(95% 0.025 29.5)"
+        ]
+      },
+      "star-amber": {
+        "role": "secondary",
+        "displayName": "Star Amber",
+        "canonical": "#C47600",
+        "tonalRamp": [
+          "oklch(18% 0.05 65.6)",
+          "oklch(29% 0.082 65.6)",
+          "oklch(40% 0.116 65.6)",
+          "oklch(51% 0.142 65.6)",
+          "oklch(62% 0.131 65.6)",
+          "oklch(74% 0.097 65.6)",
+          "oklch(85% 0.057 65.6)",
+          "oklch(95% 0.02 65.6)"
+        ]
+      },
+      "blueprint-vellum": {
+        "role": "neutral",
+        "displayName": "Blueprint Vellum",
+        "canonical": "#F7F8FA",
+        "tonalRamp": [
+          "oklch(18% 0.005 261.0)",
+          "oklch(29% 0.009 261.0)",
+          "oklch(40% 0.012 261.0)",
+          "oklch(51% 0.015 261.0)",
+          "oklch(62% 0.014 261.0)",
+          "oklch(74% 0.01 261.0)",
+          "oklch(85% 0.006 261.0)",
+          "oklch(95% 0.002 261.0)"
+        ]
+      },
+      "spec-paper": {
+        "role": "neutral",
+        "displayName": "Spec Paper",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(18% 0 0)",
+          "oklch(29% 0 0)",
+          "oklch(40% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "vellum-tint": {
+        "role": "neutral",
+        "displayName": "Vellum Tint",
+        "canonical": "#EFF2F7",
+        "tonalRamp": [
+          "oklch(18% 0.006 260.7)",
+          "oklch(29% 0.01 260.7)",
+          "oklch(40% 0.015 260.7)",
+          "oklch(51% 0.018 260.7)",
+          "oklch(62% 0.017 260.7)",
+          "oklch(74% 0.012 260.7)",
+          "oklch(85% 0.007 260.7)",
+          "oklch(95% 0.003 260.7)"
+        ]
+      },
+      "drafting-navy": {
+        "role": "neutral",
+        "displayName": "Drafting Navy",
+        "canonical": "#0F1F3D",
+        "tonalRamp": [
+          "oklch(18% 0.021 261.8)",
+          "oklch(29% 0.035 261.8)",
+          "oklch(40% 0.05 261.8)",
+          "oklch(51% 0.061 261.8)",
+          "oklch(62% 0.056 261.8)",
+          "oklch(74% 0.041 261.8)",
+          "oklch(85% 0.024 261.8)",
+          "oklch(95% 0.009 261.8)"
+        ]
+      },
+      "specification-slate": {
+        "role": "neutral",
+        "displayName": "Specification Slate",
+        "canonical": "#25334B",
+        "tonalRamp": [
+          "oklch(18% 0.016 260.8)",
+          "oklch(29% 0.027 260.8)",
+          "oklch(40% 0.039 260.8)",
+          "oklch(51% 0.047 260.8)",
+          "oklch(62% 0.043 260.8)",
+          "oklch(74% 0.032 260.8)",
+          "oklch(85% 0.019 260.8)",
+          "oklch(95% 0.007 260.8)"
+        ]
+      },
+      "muted-graphite": {
+        "role": "neutral",
+        "displayName": "Muted Graphite",
+        "canonical": "#4B5B75",
+        "tonalRamp": [
+          "oklch(18% 0.016 260.0)",
+          "oklch(29% 0.027 260.0)",
+          "oklch(40% 0.039 260.0)",
+          "oklch(51% 0.047 260.0)",
+          "oklch(62% 0.043 260.0)",
+          "oklch(74% 0.032 260.0)",
+          "oklch(85% 0.019 260.0)",
+          "oklch(95% 0.007 260.0)"
+        ]
+      },
+      "schematic-hairline": {
+        "role": "neutral",
+        "displayName": "Schematic Hairline",
+        "canonical": "#D8DEE8",
+        "tonalRamp": [
+          "oklch(18% 0.008 260.7)",
+          "oklch(29% 0.013 260.7)",
+          "oklch(40% 0.018 260.7)",
+          "oklch(51% 0.022 260.7)",
+          "oklch(62% 0.02 260.7)",
+          "oklch(74% 0.015 260.7)",
+          "oklch(85% 0.009 260.7)",
+          "oklch(95% 0.003 260.7)"
+        ]
+      },
+      "registration-rule": {
+        "role": "neutral",
+        "displayName": "Registration Rule",
+        "canonical": "#B6C2D4",
+        "tonalRamp": [
+          "oklch(18% 0.011 258.4)",
+          "oklch(29% 0.019 258.4)",
+          "oklch(40% 0.026 258.4)",
+          "oklch(51% 0.032 258.4)",
+          "oklch(62% 0.029 258.4)",
+          "oklch(74% 0.022 258.4)",
+          "oklch(85% 0.013 258.4)",
+          "oklch(95% 0.004 258.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Masthead brand title (Archivo 700, 1.5rem desktop / 1.2rem mobile <= 680px)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Specification category section titles and empty-state heading (Archivo 700, 1.125rem, text-wrap: balance)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Repository link names inside specification rows (Public Sans 600, 0.9375rem)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Specification descriptions, search input, and active filter summaries (Public Sans 400, 0.875rem; compact controls step to 0.8125rem)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tabular monospace part IDs, channel codes, audit stamps, column headers, hostnames, and keycaps (JetBrains Mono 500–600, 0.75rem, tabular-nums)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "flat-hairline",
+        "value": "none",
+        "purpose": "Containers remain flat at rest; separation relies on #FFFFFF spec paper against #F7F8FA blueprint vellum and 1px #D8DEE8 borders."
+      },
+      {
+        "name": "active-dot-ring",
+        "value": "0 0 0 1.5px rgba(255, 255, 255, 0.85)",
+        "purpose": "Concentric isolation ring preserving colored tier-dot contrast inside dark #0F1F3D active filter pills."
+      },
+      {
+        "name": "rail-pin-halo",
+        "value": "0 0 0 1.5px #1D5BD6",
+        "purpose": "Outer cobalt registration ring around the 12px schematic rail indicator pin."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-detent",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Detented mechanical easing curve shared across all interactive controls and indicators."
+      },
+      {
+        "name": "duration-row",
+        "value": "120ms",
+        "purpose": "Specification row hover highlights and rail item background/color transitions."
+      },
+      {
+        "name": "duration-control",
+        "value": "140ms",
+        "purpose": "Primary control transitions: search field, filter pills, action buttons, foldout header, and rail pin opacity."
+      },
+      {
+        "name": "duration-pin",
+        "value": "160ms",
+        "purpose": "Vertical glide of the cobalt active channel pin along the schematic bus line."
+      },
+      {
+        "name": "duration-drawer",
+        "value": "200ms",
+        "purpose": "Quick-jump drawer grid-row expansion (chevron rotates over 180ms) and telemetry bar segment width transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1180px"
+      },
+      {
+        "name": "rail-collapse",
+        "value": "920px"
+      },
+      {
+        "name": "mobile-stack",
+        "value": "680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-emphasis cobalt action used in empty states to reset active search and filter constraints.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Reset all filters</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.7rem; border: 1px solid var(--accent-cobalt, #1D5BD6); border-radius: var(--radius-sm, 4px); background-color: var(--accent-cobalt, #1D5BD6); font-family: var(--font-sans, \"Public Sans\", system-ui, sans-serif); font-size: 0.8125rem; font-weight: 500; color: #FFFFFF; cursor: pointer; white-space: nowrap; transition: background-color 140ms cubic-bezier(0.22, 1, 0.36, 1), border-color 140ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-primary:hover { background-color: var(--accent-cobalt-dark, #1544A6); border-color: var(--accent-cobalt-dark, #1544A6); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent-cobalt, #1D5BD6); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Control Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined paper button for clearing channel focus or linking to the upstream GitHub repository.",
+      "html": "<button class=\"ds-btn-secondary\" type=\"button\">Show all 20 disciplines</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.7rem; border: 1px solid var(--rule-strong, #B6C2D4); border-radius: var(--radius-sm, 4px); background-color: var(--bg-paper, #FFFFFF); font-family: var(--font-sans, \"Public Sans\", system-ui, sans-serif); font-size: 0.8125rem; font-weight: 500; color: var(--ink-navy, #0F1F3D); cursor: pointer; white-space: nowrap; transition: background-color 140ms cubic-bezier(0.22, 1, 0.36, 1), border-color 140ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-secondary:hover { background-color: var(--bg-tint, #EFF2F7); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent-cobalt, #1D5BD6); outline-offset: 2px; }"
+    },
+    {
+      "name": "Row Action Icon Button",
+      "kind": "button",
+      "refersTo": "action-button",
+      "description": "Compact 30px copy-URL and open-site trigger inside specification rows, transitioning to emerald OK confirmation on copy.",
+      "html": "<div class=\"ds-actions\"><button class=\"ds-action-btn\" type=\"button\" aria-label=\"Copy URL\"><svg viewBox=\"0 0 16 16\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"5\" width=\"8.5\" height=\"8.5\" rx=\"1\"/><path d=\"M3 10.5V3a1 1 0 0 1 1-1h7.5\"/></svg></button><button class=\"ds-action-btn is-copied\" type=\"button\" aria-label=\"Copied URL\"><svg viewBox=\"0 0 16 16\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8.5 6.3 11.8 13 4.8\"/></svg><span>OK</span></button><a class=\"ds-action-btn\" href=\"#open\" aria-label=\"Open site\"><svg viewBox=\"0 0 16 16\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5.5 3.5h7v7M12.5 3.5l-8.5 8.5\"/></svg></a></div>",
+      "css": ".ds-actions { display: inline-flex; align-items: center; gap: 0.35rem; } .ds-action-btn { height: 30px; min-width: 30px; padding: 0 0.45rem; display: inline-flex; align-items: center; justify-content: center; gap: 0.28rem; border: 1px solid var(--rule-hairline, #D8DEE8); border-radius: var(--radius-sm, 4px); background-color: var(--bg-paper, #FFFFFF); color: var(--ink-body, #25334B); text-decoration: none; font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; font-weight: 500; cursor: pointer; transition: border-color 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 140ms cubic-bezier(0.22, 1, 0.36, 1), color 140ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-action-btn:hover { border-color: var(--accent-cobalt, #1D5BD6); background-color: var(--accent-cobalt-tint, #EDF3FD); color: var(--accent-cobalt-dark, #1544A6); } .ds-action-btn.is-copied { border-color: var(--tier-free-border, #B7E4CE); background-color: var(--tier-free-bg, #EBF7F1); color: var(--tier-free-ink, #0A613E); } .ds-action-btn:focus-visible { outline: 2px solid var(--accent-cobalt, #1D5BD6); outline-offset: 2px; }"
+    },
+    {
+      "name": "Pricing & Top-Picks Filter Pill",
+      "kind": "chip",
+      "refersTo": "filter-pill",
+      "description": "Masthead control switches pairing tier dots or a star glyph with tabular counts; active pricing pills invert to navy while Top Picks turns cobalt.",
+      "html": "<div class=\"ds-filter-bar\"><button class=\"ds-filter-pill is-active\" type=\"button\" aria-pressed=\"true\">All <span class=\"ds-pill-count\">357</span></button><button class=\"ds-filter-pill\" type=\"button\" aria-pressed=\"false\"><span class=\"ds-tier-dot ds-tier-dot--free\" aria-hidden=\"true\"></span>Fully free <span class=\"ds-pill-count\">248</span></button><button class=\"ds-filter-pill ds-filter-pill--featured is-active\" type=\"button\" aria-pressed=\"true\"><svg viewBox=\"0 0 16 16\" width=\"13\" height=\"13\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M8 1.25 10.1 5.5l4.7.68-3.4 3.32.8 4.68L8 11.97l-4.2 2.21.8-4.68-3.4-3.32 4.7-.68L8 1.25Z\"/></svg>Top picks <span class=\"ds-pill-count\">100</span></button></div>",
+      "css": ".ds-filter-bar { display: flex; align-items: center; gap: 0.35rem; flex-wrap: wrap; } .ds-filter-pill { display: inline-flex; align-items: center; gap: 0.4rem; height: 30px; padding: 0 0.625rem; border: 1px solid var(--rule-hairline, #D8DEE8); border-radius: var(--radius-sm, 4px); background-color: var(--bg-paper, #FFFFFF); font-family: var(--font-sans, \"Public Sans\", system-ui, sans-serif); font-size: 0.8125rem; font-weight: 500; color: var(--ink-body, #25334B); cursor: pointer; white-space: nowrap; transition: background-color 140ms cubic-bezier(0.22, 1, 0.36, 1), border-color 140ms cubic-bezier(0.22, 1, 0.36, 1), color 140ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-filter-pill:hover { border-color: var(--rule-strong, #B6C2D4); background-color: var(--bg-tint, #EFF2F7); } .ds-filter-pill.is-active { background-color: var(--ink-navy, #0F1F3D); border-color: var(--ink-navy, #0F1F3D); color: #FFFFFF; } .ds-filter-pill--featured svg { color: var(--star-amber, #C47600); } .ds-filter-pill--featured.is-active { background-color: var(--accent-cobalt, #1D5BD6); border-color: var(--accent-cobalt, #1D5BD6); color: #FFFFFF; } .ds-filter-pill--featured.is-active svg { color: #FFFFFF; } .ds-pill-count { font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; opacity: 0.85; font-variant-numeric: tabular-nums; } .ds-tier-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; } .ds-tier-dot--free { background-color: var(--tier-free-dot, #0F8B59); } .ds-filter-pill.is-active .ds-tier-dot { box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.85); } .ds-filter-pill:focus-visible { outline: 2px solid var(--accent-cobalt, #1D5BD6); outline-offset: 2px; }"
+    },
+    {
+      "name": "Keyboard Search Input",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "36px search input on blueprint vellum with slash keycap indicator, shifting to white paper and a 2px cobalt outline on focus.",
+      "html": "<label class=\"ds-search-field\"><svg class=\"ds-search-icon\" viewBox=\"0 0 16 16\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"7\" r=\"4.8\"/><path d=\"m11 11 3.2 3.2\"/></svg><input type=\"search\" placeholder=\"Search 357 sites, hosts, or crafts...\" aria-label=\"Search repositories\"><kbd class=\"ds-search-kbd\" aria-hidden=\"true\">/</kbd></label>",
+      "css": ".ds-search-field { position: relative; display: flex; align-items: center; width: 100%; max-width: 360px; background-color: var(--bg-vellum, #F7F8FA); border: 1px solid var(--rule-hairline, #D8DEE8); border-radius: var(--radius-sm, 4px); transition: border-color 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 140ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-search-field:focus-within { border-color: var(--accent-cobalt, #1D5BD6); background-color: var(--bg-paper, #FFFFFF); outline: 2px solid var(--accent-cobalt, #1D5BD6); outline-offset: 1px; } .ds-search-icon { position: absolute; left: 0.65rem; color: var(--ink-muted, #4B5B75); pointer-events: none; } .ds-search-field input { width: 100%; height: 36px; padding: 0 3.2rem 0 2.05rem; border: 0; background: transparent; font-family: var(--font-sans, \"Public Sans\", system-ui, sans-serif); font-size: 0.875rem; color: var(--ink-navy, #0F1F3D); caret-color: var(--accent-cobalt, #1D5BD6); } .ds-search-field input::placeholder { color: var(--ink-muted, #4B5B75); } .ds-search-field input:focus { outline: none; } .ds-search-kbd { position: absolute; right: 0.5rem; padding: 0.08rem 0.36rem; border: 1px solid var(--rule-hairline, #D8DEE8); border-radius: 3px; background-color: var(--bg-paper, #FFFFFF); font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; color: var(--ink-muted, #4B5B75); pointer-events: none; }"
+    },
+    {
+      "name": "Pricing Tier Status Badges",
+      "kind": "chip",
+      "refersTo": "pricing-badge-free",
+      "description": "Four semantic status tags pairing 7px circular dots with tinted backgrounds, 1px rules, and high-contrast ink.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-pricing-badge ds-pricing-badge--free\"><span class=\"ds-dot ds-dot--free\" aria-hidden=\"true\"></span>Fully free</span><span class=\"ds-pricing-badge ds-pricing-badge--mostly\"><span class=\"ds-dot ds-dot--mostly\" aria-hidden=\"true\"></span>Mostly free</span><span class=\"ds-pricing-badge ds-pricing-badge--freemium\"><span class=\"ds-dot ds-dot--freemium\" aria-hidden=\"true\"></span>Freemium</span><span class=\"ds-pricing-badge ds-pricing-badge--paid\"><span class=\"ds-dot ds-dot--paid\" aria-hidden=\"true\"></span>Paid</span></div>",
+      "css": ".ds-badges { display: flex; flex-wrap: wrap; gap: 0.45rem; } .ds-pricing-badge { display: inline-flex; align-items: center; gap: 0.38rem; padding: 0.22rem 0.52rem; border-radius: 3px; border: 1px solid transparent; font-family: var(--font-sans, \"Public Sans\", system-ui, sans-serif); font-size: 0.75rem; font-weight: 600; white-space: nowrap; } .ds-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; } .ds-pricing-badge--free { background-color: var(--tier-free-bg, #EBF7F1); border-color: var(--tier-free-border, #B7E4CE); color: var(--tier-free-ink, #0A613E); } .ds-dot--free { background-color: var(--tier-free-dot, #0F8B59); } .ds-pricing-badge--mostly { background-color: var(--tier-mostly-bg, #EDF3FD); border-color: var(--tier-mostly-border, #BDD2FA); color: var(--tier-mostly-ink, #14429E); } .ds-dot--mostly { background-color: var(--tier-mostly-dot, #1D5BD6); } .ds-pricing-badge--freemium { background-color: var(--tier-freemium-bg, #FDF4E3); border-color: var(--tier-freemium-border, #F2D399); color: var(--tier-freemium-ink, #7A4500); } .ds-dot--freemium { background-color: var(--tier-freemium-dot, #B86B00); } .ds-pricing-badge--paid { background-color: var(--tier-paid-bg, #FDF0EF); border-color: var(--tier-paid-border, #F3C2BE); color: var(--tier-paid-ink, #8C1A11); } .ds-dot--paid { background-color: var(--tier-paid-dot, #B42318); }"
+    },
+    {
+      "name": "Specification Category Sheet & Row",
+      "kind": "card",
+      "refersTo": "spec-section-card",
+      "description": "Flat 1px-ruled datasheet module featuring a channel code badge, discipline SVG, table column headers, and 5-column part rows.",
+      "html": "<section class=\"ds-spec-section\"><div class=\"ds-spec-header\"><div class=\"ds-spec-title-row\"><span class=\"ds-spec-code\">01</span><h2 class=\"ds-spec-title\">Component Libraries &amp; Design Systems</h2></div><span class=\"ds-spec-meta\">45 VERIFIED</span></div><div class=\"ds-spec-head\" aria-hidden=\"true\"><span>PART ID</span><span>REPOSITORY</span><span>SPECIFICATION</span><span>PRICING</span><span style=\"text-align:right\">ACTION</span></div><div class=\"ds-spec-row is-featured\"><div class=\"ds-cell-part\"><span>PART 01-01</span><svg class=\"ds-star\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M8 1.25 10.1 5.5l4.7.68-3.4 3.32.8 4.68L8 11.97l-4.2 2.21.8-4.68-3.4-3.32 4.7-.68L8 1.25Z\"/></svg></div><div class=\"ds-cell-repo\"><a class=\"ds-repo-link\" href=\"#ui-shadcn\">shadcn/ui</a><span class=\"ds-repo-host\">ui.shadcn.com</span></div><p class=\"ds-cell-desc\">Accessible copy-paste React components built on Radix primitives and Tailwind CSS.</p><div class=\"ds-cell-pricing\"><span class=\"ds-pricing-chip\">Fully free</span></div><div class=\"ds-cell-actions\"><button class=\"ds-mini-btn\" type=\"button\" aria-label=\"Copy URL\"><svg viewBox=\"0 0 16 16\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><rect x=\"5\" y=\"5\" width=\"8.5\" height=\"8.5\" rx=\"1\"/><path d=\"M3 10.5V3a1 1 0 0 1 1-1h7.5\"/></svg></button></div></div></section>",
+      "css": ".ds-spec-section { background-color: var(--bg-paper, #FFFFFF); border: 1px solid var(--rule-hairline, #D8DEE8); border-radius: var(--radius-sm, 4px); overflow: hidden; font-family: var(--font-sans, \"Public Sans\", system-ui, sans-serif); } .ds-spec-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.95rem 1.1rem; border-bottom: 1px solid var(--rule-hairline, #D8DEE8); } .ds-spec-title-row { display: flex; align-items: center; gap: 0.65rem; } .ds-spec-code { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; height: 24px; padding: 0 0.4rem; background-color: var(--ink-navy, #0F1F3D); color: #FFFFFF; border-radius: 3px; font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; font-weight: 600; font-variant-numeric: tabular-nums; } .ds-spec-title { margin: 0; font-family: var(--font-display, \"Archivo\", system-ui, sans-serif); font-size: 1.125rem; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; color: var(--ink-navy, #0F1F3D); } .ds-spec-meta { padding: 0.22rem 0.55rem; background-color: var(--bg-vellum, #F7F8FA); border: 1px solid var(--rule-hairline, #D8DEE8); border-radius: 3px; font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; font-weight: 500; color: var(--ink-body, #25334B); font-variant-numeric: tabular-nums; } .ds-spec-head, .ds-spec-row { display: grid; grid-template-columns: 100px minmax(150px, 1.05fr) minmax(180px, 2.15fr) 110px 64px; gap: 0.75rem; align-items: center; padding: 0.48rem 1.1rem; } .ds-spec-head { background-color: var(--bg-vellum, #F7F8FA); border-bottom: 1px solid var(--rule-hairline, #D8DEE8); font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.04em; color: var(--ink-muted, #4B5B75); } .ds-spec-row { padding-top: 0.72rem; padding-bottom: 0.72rem; background-color: #FCFDFE; transition: background-color 120ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-spec-row:hover { background-color: #F5F8FE; } .ds-cell-part { display: flex; align-items: center; gap: 0.4rem; font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; font-weight: 500; color: var(--ink-muted, #4B5B75); font-variant-numeric: tabular-nums; } .ds-star { color: var(--star-amber, #C47600); } .ds-cell-repo { display: flex; flex-direction: column; gap: 0.12rem; min-width: 0; } .ds-repo-link { font-weight: 600; font-size: 0.9375rem; color: var(--ink-navy, #0F1F3D); text-decoration: none; } .ds-repo-link:hover { color: var(--accent-cobalt, #1D5BD6); text-decoration: underline; } .ds-repo-host { font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; color: var(--ink-muted, #4B5B75); } .ds-cell-desc { margin: 0; font-size: 0.875rem; line-height: 1.48; color: var(--ink-body, #25334B); } .ds-pricing-chip { display: inline-flex; padding: 0.22rem 0.52rem; border-radius: 3px; border: 1px solid var(--tier-free-border, #B7E4CE); background-color: var(--tier-free-bg, #EBF7F1); color: var(--tier-free-ink, #0A613E); font-size: 0.75rem; font-weight: 600; } .ds-cell-actions { display: flex; justify-content: flex-end; } .ds-mini-btn { height: 30px; min-width: 30px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--rule-hairline, #D8DEE8); border-radius: var(--radius-sm, 4px); background-color: var(--bg-paper, #FFFFFF); color: var(--ink-body, #25334B); cursor: pointer; } .ds-mini-btn:hover { border-color: var(--accent-cobalt, #1D5BD6); background-color: var(--accent-cobalt-tint, #EDF3FD); color: var(--accent-cobalt-dark, #1544A6); }"
+    },
+    {
+      "name": "20-Channel Schematic Bus Rail",
+      "kind": "nav",
+      "refersTo": "nav-rail-item",
+      "description": "Unboxed vertical discipline index sitting directly on blueprint vellum beside a 2px bus line and sliding 12px cobalt pin.",
+      "html": "<div class=\"ds-rail-wrap\"><div class=\"ds-rail-header\"><span>CATEGORY INDEX</span><span>20 CH</span></div><div class=\"ds-rail-track\"><div class=\"ds-rail-bus\" aria-hidden=\"true\"></div><div class=\"ds-rail-pin\" aria-hidden=\"true\"></div><ul class=\"ds-rail-list\"><li><button class=\"ds-rail-btn is-active\" type=\"button\"><span class=\"ds-rail-label\"><span class=\"ds-rail-code\">00</span><span>All Disciplines</span></span><span class=\"ds-rail-count\">357</span></button></li><li><button class=\"ds-rail-btn\" type=\"button\"><span class=\"ds-rail-label\"><span class=\"ds-rail-code\">01</span><span>Components</span></span><span class=\"ds-rail-count\">45</span></button></li><li><button class=\"ds-rail-btn is-dimmed\" type=\"button\"><span class=\"ds-rail-label\"><span class=\"ds-rail-code\">02</span><span>Spinners</span></span><span class=\"ds-rail-count\">0</span></button></li></ul></div></div>",
+      "css": ".ds-rail-wrap { width: 292px; padding: 0.4rem; background-color: var(--bg-vellum, #F7F8FA); font-family: var(--font-sans, \"Public Sans\", system-ui, sans-serif); } .ds-rail-header { display: flex; align-items: center; justify-content: space-between; padding: 0 0.35rem 0.45rem 1.25rem; border-bottom: 1px solid var(--rule-hairline, #D8DEE8); margin-bottom: 0.38rem; font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; color: var(--ink-muted, #4B5B75); } .ds-rail-track { position: relative; padding-left: 18px; } .ds-rail-bus { position: absolute; left: 6px; top: 8px; bottom: 8px; width: 2px; background-color: var(--rule-strong, #B6C2D4); border-radius: 1px; } .ds-rail-pin { position: absolute; left: 1px; top: 8px; width: 12px; height: 12px; border-radius: 50%; background-color: var(--accent-cobalt, #1D5BD6); border: 2px solid var(--bg-vellum, #F7F8FA); box-shadow: 0 0 0 1.5px var(--accent-cobalt, #1D5BD6); transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-rail-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1px; } .ds-rail-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 0.4rem; padding: 0.28rem 0.5rem; border: 1px solid transparent; border-radius: var(--radius-sm, 4px); background: transparent; font-size: 0.8125rem; line-height: 1.3; color: var(--ink-body, #25334B); text-align: left; cursor: pointer; transition: background-color 120ms cubic-bezier(0.22, 1, 0.36, 1), color 120ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-rail-btn:hover { background-color: var(--bg-paper, #FFFFFF); color: var(--ink-navy, #0F1F3D); } .ds-rail-btn.is-active { background-color: var(--bg-paper, #FFFFFF); border-color: var(--tier-mostly-border, #BDD2FA); color: var(--accent-cobalt-dark, #1544A6); font-weight: 600; } .ds-rail-btn.is-dimmed { opacity: 0.45; } .ds-rail-label { display: inline-flex; align-items: center; gap: 0.42rem; } .ds-rail-code, .ds-rail-count { font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; color: var(--ink-muted, #4B5B75); font-variant-numeric: tabular-nums; } .ds-rail-btn.is-active .ds-rail-code { color: var(--accent-cobalt, #1D5BD6); } .ds-rail-btn:focus-visible { outline: 2px solid var(--accent-cobalt, #1D5BD6); outline-offset: 2px; }"
+    },
+    {
+      "name": "Fold-Out Telemetry Summary Band",
+      "kind": "custom",
+      "refersTo": "foldout-summary-band",
+      "description": "Collapsible gutter index combining a 6px four-tier pricing distribution meter with an expanding quick-jump discipline drawer.",
+      "html": "<section class=\"ds-summary-band\"><button class=\"ds-foldout-bar\" type=\"button\" aria-expanded=\"false\"><span class=\"ds-foldout-left\"><span class=\"ds-telemetry-label\">20-CRAFT INDEX</span><span class=\"ds-telemetry-bar\" aria-hidden=\"true\"><span class=\"ds-seg ds-seg--free\" style=\"width:69%\"></span><span class=\"ds-seg ds-seg--mostly\" style=\"width:17%\"></span><span class=\"ds-seg ds-seg--freemium\" style=\"width:10%\"></span><span class=\"ds-seg ds-seg--paid\" style=\"width:4%\"></span></span></span><span class=\"ds-foldout-right\"><span>Expand index</span><svg viewBox=\"0 0 16 16\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m4 6 4 4 4-4\"/></svg></span></button></section>",
+      "css": ".ds-summary-band { background-color: var(--bg-paper, #FFFFFF); border: 1px solid var(--rule-hairline, #D8DEE8); border-radius: var(--radius-sm, 4px); } .ds-foldout-bar { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 0.85rem; padding: 0.45rem 0.9rem; border: 0; background: transparent; cursor: pointer; text-align: left; transition: background-color 140ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-foldout-bar:hover { background-color: var(--bg-vellum, #F7F8FA); } .ds-foldout-left { display: flex; align-items: center; gap: 0.85rem; flex: 1 1 auto; min-width: 0; } .ds-telemetry-label { font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.04em; color: var(--ink-navy, #0F1F3D); white-space: nowrap; } .ds-telemetry-bar { flex: 1 1 180px; max-width: 520px; height: 6px; display: flex; border-radius: 2px; overflow: hidden; background-color: var(--bg-tint, #EFF2F7); gap: 1px; } .ds-seg { height: 100%; transition: width 200ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-seg--free { background-color: var(--tier-free-dot, #0F8B59); } .ds-seg--mostly { background-color: var(--tier-mostly-dot, #1D5BD6); } .ds-seg--freemium { background-color: var(--tier-freemium-dot, #B86B00); } .ds-seg--paid { background-color: var(--tier-paid-dot, #B42318); } .ds-foldout-right { display: inline-flex; align-items: center; gap: 0.4rem; font-family: var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); font-size: 0.75rem; font-weight: 500; color: var(--accent-cobalt-dark, #1544A6); white-space: nowrap; } .ds-foldout-bar:focus-visible { outline: 2px solid var(--accent-cobalt, #1D5BD6); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Parametric Spec Book",
+    "overview": "Web Element Repositories documents frontend libraries, generators, icon packs, and inspiration archives with the rigor of an electronic component datasheet. A cool blueprint vellum canvas grounds crisp white specification sheets bounded by 1px hairline rules, tabular monospace part identifiers (`PART 01-01`), and a vertical 20-channel schematic bus rail pinned directly onto the drafting plane.\n\nDensity is intentionally high and scannable so engineers can locate, verify, and launch tools without wading through marketing chrome. The system explicitly rejects dark-mode SaaS pill-card grids, ambient drop shadows, decorative gradients, and vague \"free\" labels in favor of flat keyline containment, honest four-tier pricing badges, and detented mechanical state changes (`140ms cubic-bezier(0.22, 1, 0.36, 1)`).",
+    "keyCharacteristics": [
+      "Blueprint vellum ground (`#F7F8FA`) layered strictly beneath crisp white specification paper (`#FFFFFF`) without drop shadows.",
+      "Razor-sharp `1px` hairline borders (`#D8DEE8`) and `4px` rectilinear corners across masthead, summary drawer, and category ledgers.",
+      "Self-hosted grotesque display headings (`Archivo`), high-legibility UI body text (`Public Sans`), and tabular monospace codes (`JetBrains Mono`).",
+      "Semantic four-tier pricing signals pairing `7px` status dots with tinted badges and high-contrast ink (`#0A613E`, `#14429E`, `#7A4500`, `#8C1A11`).",
+      "Interactive 20-channel schematic category rail with a sliding `12px` cobalt bus pin and a collapsible fold-out telemetry index."
+    ],
+    "rules": [
+      {
+        "name": "The Blueprint Plane Separation Rule",
+        "body": "Keep the outer page and right-hand category rail on Blueprint Vellum (`#F7F8FA`) and reserve Spec Paper (`#FFFFFF`) strictly for bounded specification sheets, the sticky masthead, and interactive controls so foreground surfaces read cleanly without shadows.",
+        "section": "colors"
+      },
+      {
+        "name": "The Honest Tier Signal Rule",
+        "body": "Reserve Emerald (`#0F8B59`), Cobalt (`#1D5BD6`), Amber (`#B86B00`), and Coral (`#B42318`) solely for pricing tiers and verification stamps, always pairing indicator dots with explicit tier text and accessible ink (`#0A613E`, `#14429E`, `#7A4500`, `#8C1A11`).",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Registration Rule",
+        "body": "Apply `JetBrains Mono` with `font-variant-numeric: tabular-nums` on every part number, channel code, verification counter, and live filter count so columns align vertically and counts never shift layout width during typing or filtering.",
+        "section": "typography"
+      },
+      {
+        "name": "The Foreground Ledger Priority Rule",
+        "body": "Give the five-column specification ledger the flexible `minmax(0, 1fr)` main track and anchor the `292px` schematic rail directly onto Blueprint Vellum (`#F7F8FA`) without an enclosing card container so the rail acts as a drafting index rather than a competing panel.",
+        "section": "layout"
+      },
+      {
+        "name": "The Zero-Shadow Sheet Rule",
+        "body": "Never apply drop shadows to specification sheets, rows, popovers, or controls; separate planes with `#FFFFFF` paper against `#F7F8FA` vellum, `1px` `#D8DEE8` rules, and `1.5px` concentric registration rings only where a dot or pin needs crisp edge separation.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Mechanical Keyline Rule",
+        "body": "Keep every box, button, badge, and input within `2px`–`4px` corners and `1px` hairline borders; never introduce pill (`9999px`) cards or rounded blob chips that dilute the datasheet silhouette.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do separate blueprint ground (`#F7F8FA`) from datasheet containers (`#FFFFFF`) using `1px solid #D8DEE8` rules and zero drop shadows.",
+      "Do format every part number (`PART 01-01`), category index code (`01`–`20`), and live count in `JetBrains Mono` with `font-variant-numeric: tabular-nums`.",
+      "Do load all headings, body copy, and monospace labels from the self-hosted `Archivo`, `Public Sans`, and `JetBrains Mono` WOFF2 font files.",
+      "Do keep every pricing badge paired with its `7px` status dot, semantic background tint, border, and high-contrast ink (`#0A613E`, `#14429E`, `#7A4500`, `#8C1A11`).",
+      "Do preserve `140ms cubic-bezier(0.22, 1, 0.36, 1)` detented transitions and snap transitions to `0.01ms` under `prefers-reduced-motion: reduce`."
+    ],
+    "donts": [
+      "Don't replace hairline specification rows with rounded pill-card grids, dark-mode surfaces, or ambient `box-shadow` elevations.",
+      "Don't wrap the right-hand 20-channel schematic rail inside a bordered white card; let it sit directly on Blueprint Vellum (`#F7F8FA`) alongside its `2px` bus track.",
+      "Don't introduce emoji or Unicode symbol glyphs where inline `1.5px`-stroke vector SVGs belong (`CATEGORY_PATHS`, stars, copy/visit icons).",
+      "Don't fall back to unstyled `system-ui` or external font CDNs on new or ancillary pages when self-hosted `Archivo`, `Public Sans`, and `JetBrains Mono` exist locally.",
+      "Don't invent decorative gradient washes, marketing eyebrows above headings, or unverified counter numbers outside the shared JSON catalog."
+    ]
+  }
+}
