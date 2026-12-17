@@ -28,7 +28,9 @@
     animations: '<path d="M3 11.5C5.2 4.5 7.2 4.5 8 8s2.8 3.5 5-3.5"/>',
     charts: '<path d="M2.5 13.5h11M4.5 13.5V9M8 13.5V5.5M11.5 13.5V3.5"/>',
     minimalcss: '<path d="M5.5 2.5v3.2L3 11.2a1.6 1.6 0 0 0 1.4 2.3h7.2a1.6 1.6 0 0 0 1.4-2.3l-2.5-5.5V2.5M4.5 2.5h7"/>',
-    aggregators: '<rect x="2.5" y="2.8" width="11" height="3" rx="0.7"/><rect x="2.5" y="6.8" width="11" height="3" rx="0.7"/><rect x="2.5" y="10.8" width="11" height="2.6" rx="0.7"/>'
+    aggregators: '<rect x="2.5" y="2.8" width="11" height="3" rx="0.7"/><rect x="2.5" y="6.8" width="11" height="3" rx="0.7"/><rect x="2.5" y="10.8" width="11" height="2.6" rx="0.7"/>',
+    webgl3d: '<path d="M8 1.8 13.5 5v6L8 14.2 2.5 11V5L8 1.8Z"/><path d="M8 8v6.2M8 8l5.5-3M8 8 2.5 5"/>',
+    "agentic-ui": '<rect x="2.5" y="3.5" width="11" height="8.5" rx="2"/><path d="M8 1.8v1.7M5.5 7.5h.01M10.5 7.5h.01M5.5 10h5"/>'
   };
 
   const state = {
@@ -73,7 +75,13 @@
     catalogLedger: document.getElementById("catalog-ledger"),
     ledgerContent: document.getElementById("ledger-content"),
     emptyState: document.getElementById("empty-state"),
-    emptyResetBtn: document.getElementById("empty-reset-btn")
+    emptyResetBtn: document.getElementById("empty-reset-btn"),
+    railTotalCount: document.getElementById("rail-total-count"),
+    starModal: document.getElementById("star-modal"),
+    starModalBadge: document.getElementById("star-modal-badge"),
+    starModalCta: document.getElementById("star-modal-cta"),
+    starModalAlready: document.getElementById("star-modal-already"),
+    starModalClose: document.getElementById("star-modal-close")
   };
 
   function makeSvg(pathsMarkup, size, cls) {
@@ -218,6 +226,8 @@
     els.countFeatured.textContent = String(counts.featured);
     els.auditStampText.textContent =
       state.catalog.meta.revision + " · " + counts.all + " SITES · " + state.catalog.categories.length + " CRAFTS";
+    if (els.railTotalCount) els.railTotalCount.textContent = state.catalog.categories.length + " CH";
+    if (els.searchInput) els.searchInput.placeholder = "Search " + counts.all + " sites, hosts, or crafts...";
   }
 
   function updateTelemetry(visibleItems) {
@@ -558,7 +568,19 @@
       visitLink.title = "Open site";
       visitLink.appendChild(makeSvg('<path d="M5.5 3.5h7v7M12.5 3.5l-8.5 8.5"/>', 13));
 
-      actions.append(copyBtn, visitLink);
+      if (item.readmePath && state.catalog && state.catalog.meta && state.catalog.meta.repository) {
+        const readmeLink = document.createElement("a");
+        readmeLink.className = "action-btn";
+        readmeLink.href = state.catalog.meta.repository + "/blob/main/" + item.readmePath;
+        readmeLink.target = "_blank";
+        readmeLink.rel = "noopener noreferrer";
+        readmeLink.setAttribute("aria-label", "Agent README for " + item.name);
+        readmeLink.title = "Agent README";
+        readmeLink.appendChild(makeSvg('<path d="M4 2.5h5.5L13 6v7.5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1Z"/><path d="M9.5 2.5V6H13M5.5 9h5M5.5 11.5h3.5"/>', 13));
+        actions.append(readmeLink, copyBtn, visitLink);
+      } else {
+        actions.append(copyBtn, visitLink);
+      }
 
       li.append(partCell, repoCell, desc, pricingCell, actions);
       list.appendChild(li);
@@ -596,7 +618,7 @@
       const activeCat = state.catalog.categories.find(function (c) { return c.slug === state.activeCategory; });
       els.activeFilterBar.hidden = false;
       els.activeFilterLabel.textContent = "Focused on Channel " + (activeCat ? activeCat.code + " — " + activeCat.name : state.activeCategory);
-      els.resetFiltersBtn.textContent = "Show all 20 disciplines";
+      els.resetFiltersBtn.textContent = "Show all " + state.catalog.categories.length + " disciplines";
     } else if (hasNarrowing) {
       els.activeFilterBar.hidden = false;
       els.activeFilterLabel.textContent = "Filtered ledger (" + visibleItems.length + " matching entries)";
@@ -694,6 +716,10 @@
         ev.preventDefault();
         els.searchInput.focus();
       } else if (ev.key === "Escape") {
+        if (els.starModal && !els.starModal.hidden) {
+          closeStarModal();
+          return;
+        }
         if (document.activeElement === els.searchInput && state.query) {
           state.query = "";
           els.searchInput.value = "";
@@ -706,6 +732,79 @@
     });
   }
 
+  function isPrime(n) {
+    if (n < 2) return false;
+    if (n === 2) return true;
+    if (n % 2 === 0) return false;
+    for (let i = 3; i * i <= n; i += 2) {
+      if (n % i === 0) return false;
+    }
+    return true;
+  }
+
+  function shouldShowStarPopup(visitCount) {
+    // Show on 1st visit, 3rd visit, 5th visit, 7th, 11th, 13th, ... (1 and all odd prime visits)
+    return visitCount === 1 || (visitCount > 2 && isPrime(visitCount));
+  }
+
+  function openStarModal(visitCount) {
+    if (!els.starModal) return;
+    if (els.starModalBadge) {
+      els.starModalBadge.textContent = "VISIT #" + visitCount + " · PRIME PROMPT";
+    }
+    els.starModal.hidden = false;
+    requestAnimationFrame(function () {
+      els.starModal.classList.add("is-visible");
+      if (els.starModalCta) els.starModalCta.focus();
+    });
+  }
+
+  function closeStarModal() {
+    if (!els.starModal || els.starModal.hidden) return;
+    els.starModal.classList.remove("is-visible");
+    window.setTimeout(function () {
+      if (els.starModal) els.starModal.hidden = true;
+    }, 220);
+  }
+
+  function markRepoStarred() {
+    try {
+      localStorage.setItem("wer-repo-starred", "1");
+    } catch (_) {}
+    closeStarModal();
+  }
+
+  function initStarPrompt() {
+    if (!els.starModal) return;
+
+    els.starModal.querySelectorAll("[data-star-dismiss]").forEach(function (node) {
+      node.addEventListener("click", closeStarModal);
+    });
+    if (els.starModalCta) {
+      els.starModalCta.addEventListener("click", markRepoStarred);
+    }
+    if (els.starModalAlready) {
+      els.starModalAlready.addEventListener("click", markRepoStarred);
+    }
+
+    let visitCount = 1;
+    let alreadyStarred = false;
+    try {
+      alreadyStarred = localStorage.getItem("wer-repo-starred") === "1";
+      const prev = parseInt(localStorage.getItem("wer-visit-count") || "0", 10);
+      visitCount = (Number.isFinite(prev) && prev > 0 ? prev : 0) + 1;
+      localStorage.setItem("wer-visit-count", String(visitCount));
+    } catch (_) {
+      visitCount = 1;
+    }
+
+    if (!alreadyStarred && shouldShowStarPopup(visitCount)) {
+      window.setTimeout(function () {
+        openStarModal(visitCount);
+      }, 1200);
+    }
+  }
+
   async function init() {
     initTheme();
     state.catalog = await loadCatalog();
@@ -716,6 +815,7 @@
     updateCounts();
     bindEvents();
     render();
+    initStarPrompt();
   }
 
   init().catch(function (err) {

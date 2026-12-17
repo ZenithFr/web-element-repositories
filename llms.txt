@@ -1,0 +1,484 @@
+# Web Element Repositories
+
+> Curated catalog of the best websites to find HTML, CSS, JS, and UI components. Live-verified component libraries, 3D/WebGL kits, agentic AI UIs, icon sets, CSS generators, color tools, and design inspiration — with per-site agentic READMEs.
+
+## Overview for AI Agents & Bots
+
+- Interactive catalog: https://zenithfr.github.io/web-element-repositories/
+- Repository: https://github.com/ZenithFr/web-element-repositories
+- Canonical JSON dataset: https://github.com/ZenithFr/web-element-repositories/blob/main/data/catalog.json
+- Per-website agentic README directory: https://github.com/ZenithFr/web-element-repositories/blob/main/sites/README.md
+- Total verified websites: 381 across 22 categories (last verified 2026-12-17)
+
+Each website in this repository has its own dedicated `README.md` at `sites/<category-slug>/<site-slug>/README.md` with YAML frontmatter and structured use-case guidance.
+
+## Categories & Per-Website READMEs
+
+### 01. Component Libraries — Copy-Paste Ready (`components`)
+> Copy-paste & modular UI kits across React, Vue, Svelte, and vanilla stacks.
+
+- [shadcn/ui](sites/components/shadcn-ui/README.md) [Top Pick]: Copy-paste React components on Radix/Base UI + Tailwind. Open registry architecture, 129K+ GitHub stars. | URL: https://ui.shadcn.com | Pricing: Fully free
+- [Material UI (MUI)](sites/components/material-ui-mui/README.md) [Top Pick]: 50+ React Material Design components — the enterprise standard. 99K+ GitHub stars. | URL: https://mui.com | Pricing: Fully free
+- [Ant Design](sites/components/ant-design/README.md) [Top Pick]: 60+ enterprise-grade React components with rich data display & forms. 100K+ GitHub stars. | URL: https://ant.design | Pricing: Fully free
+- [Radix UI](sites/components/radix-ui/README.md) [Top Pick]: Unstyled, accessible React primitives — foundation of shadcn. 30+ components. | URL: https://radix-ui.com | Pricing: Fully free
+- [Headless UI](sites/components/headless-ui/README.md) [Top Pick]: Unstyled accessible components by Tailwind Labs — React + Vue. 28.8K+ GitHub stars. | URL: https://headlessui.com | Pricing: Fully free
+- [Uiverse](sites/components/uiverse/README.md): 5,000+ community-built HTML/CSS UI elements | URL: https://uiverse.io | Pricing: Fully free
+- [HyperUI](sites/components/hyperui/README.md): 500+ open-source Tailwind CSS components | URL: https://hyperui.dev | Pricing: Fully free
+- [Float UI](sites/components/float-ui/README.md): 500+ Tailwind components + Figma files | URL: https://floatui.com | Pricing: Fully free
+- [Meraki UI](sites/components/meraki-ui/README.md): 150+ responsive Tailwind components | URL: https://merakiui.com | Pricing: Fully free
+- [Sailboat UI](sites/components/sailboat-ui/README.md): 150+ Tailwind components with dark mode | URL: https://sailboatui.com | Pricing: Fully free
+- [Preline](sites/components/preline/README.md): 800+ open-source Tailwind CSS v4 components, interactive plugins, and starter blocks. | URL: https://preline.co | Pricing: Fully free
+- [Mamba UI](sites/components/mamba-ui/README.md): Free, open-source Tailwind CSS components, dark/light | URL: https://mambaui.com | Pricing: Fully free
+- [Tailblocks](sites/components/tailblocks/README.md): Ready-to-use Tailwind CSS blocks by category | URL: https://tailblocks.cc | Pricing: Fully free
+- [DaisyUI](sites/components/daisyui/README.md): Semantic Tailwind CSS component classes — Tailwind v4 ready, zero JS required. 43K+ stars. | URL: https://daisyui.com | Pricing: Fully free
+- [Flowbite](sites/components/flowbite/README.md): 600+ Tailwind components with React/Vue/Angular | URL: https://flowbite.com | Pricing: Fully free
+- [Tremor](sites/components/tremor/README.md): React dashboard components — charts, tables, cards | URL: https://tremor.so | Pricing: Fully free
+- [Mantine](sites/components/mantine/README.md): 100+ accessible React hooks and UI components with built-in dark mode. 32K+ stars. | URL: https://mantine.dev | Pricing: Fully free
+- [Chakra UI](sites/components/chakra-ui/README.md): Accessible React v3 component system built on Ark UI and design tokens. 40K+ stars. | URL: https://chakra-ui.com | Pricing: Fully free
+- [PrimeReact](sites/components/primereact/README.md): 90+ rich React components with theming | URL: https://primereact.dev | Pricing: Fully free
+- [PrimeVue](sites/components/primevue/README.md): 90+ Vue 3 components | URL: https://primevue.dev | Pricing: Fully free
+- [Nuxt UI](sites/components/nuxt-ui/README.md): Official UI library for Nuxt and Vue built on Reka UI primitives and Tailwind CSS. | URL: https://ui.nuxt.com | Pricing: Fully free
+- [Vuetify](sites/components/vuetify/README.md): Comprehensive Vue 3 Material Design component framework. 41K+ GitHub stars. | URL: https://vuetifyjs.com | Pricing: Fully free
+- [Element Plus](sites/components/element-plus/README.md): 50+ Vue 3 components | URL: https://element-plus.org | Pricing: Fully free
+- [Naive UI](sites/components/naive-ui/README.md): Tree-shakeable Vue 3 components, TypeScript | URL: https://naiveui.com | Pricing: Fully free
+- [Skeleton](sites/components/skeleton/README.md): Svelte + Tailwind toolkit | URL: https://skeleton.dev | Pricing: Fully free
+- [Base UI](sites/components/base-ui/README.md): Unstyled accessible React primitives from the MUI, Radix, and Floating UI teams. 11.5K+ stars. | URL: https://base-ui.com | Pricing: Fully free
+- [Ark UI](sites/components/ark-ui/README.md): Unstyled React/Vue/Solid headless components | URL: https://ark-ui.com | Pricing: Fully free
+- [Park UI](sites/components/park-ui/README.md): Styled components on Ark UI + Panda CSS | URL: https://park-ui.com | Pricing: Fully free
+- [UI Snippets](sites/components/ui-snippets/README.md): Curated UI components — buttons, modals, navbars | URL: https://ui-snippets.dev | Pricing: Fully free
+- [Kutty](sites/components/kutty/README.md): Accessible Tailwind CSS components for Vue | URL: https://kutty.netlify.app | Pricing: Fully free
+- [Quasar](sites/components/quasar/README.md): 70+ Vue components, desktop + mobile | URL: https://quasar.dev | Pricing: Fully free
+- [React Bootstrap](sites/components/react-bootstrap/README.md): Bootstrap rebuilt for React | URL: https://react-bootstrap.github.io | Pricing: Fully free
+- [Smelte](sites/components/smelte/README.md): Svelte + Tailwind Material Design components | URL: https://smeltejs.com | Pricing: Fully free
+- [Tailwind Kit](sites/components/tailwind-kit/README.md): Free Tailwind components and templates | URL: https://tailwind-kit.com | Pricing: Fully free
+- [Tailwind Templates](sites/components/tailwind-templates/README.md): Pre-built Tailwind templates/components | URL: https://tailwindtemplates.io | Pricing: Fully free
+- [Windy Toolbox](sites/components/windy-toolbox/README.md): Free Tailwind CSS starter templates, components, and resource directory (formerly Tailwind Toolbox). | URL: https://windytoolbox.com | Pricing: Fully free
+- [Onsen UI](sites/components/onsen-ui/README.md): Mobile app UI components — Material Design + iOS, works with Angular/React/Vue | URL: https://onsen.io | Pricing: Fully free
+- [Framework7](sites/components/framework7/README.md): Full-featured mobile framework — iOS and Material UI components | URL: https://framework7.io | Pricing: Fully free
+- [Semantic UI React](sites/components/semantic-ui-react/README.md): React integration of Semantic UI — human-friendly HTML | URL: https://react.semantic-ui.com | Pricing: Fully free
+- [ReactStrap](sites/components/reactstrap/README.md): Bootstrap 5 React components — no Bootstrap JS dependency | URL: https://reactstrap.github.io | Pricing: Fully free
+- [HeroUI](sites/components/heroui/README.md): Accessible React UI library built on Tailwind CSS and React Aria (formerly NextUI). 31K+ stars. | URL: https://heroui.com | Pricing: Fully free
+- [coss ui (Origin UI)](sites/components/coss-ui-origin-ui/README.md): Micro-crafted copy-paste Tailwind & React inputs, dialogs, and UI components (Origin UI evolution). 11K+ stars. | URL: https://coss.com/ui | Pricing: Fully free
+- [Magic UI](sites/components/magic-ui/README.md): 150+ animated React + Tailwind landing page components compatible with the shadcn registry. 23.7K+ stars. | URL: https://magicui.design | Pricing: Mostly free with few paid
+- [Aceternity UI](sites/components/aceternity-ui/README.md): Motion-heavy React + Tailwind UI blocks, 3D cards, and interactive hero effects. | URL: https://ui.aceternity.com | Pricing: Mostly free with few paid
+- [React Bits](sites/components/react-bits/README.md): Open-source library of animated, interactive React components, text effects, and backgrounds. 53K+ stars. | URL: https://reactbits.dev | Pricing: Fully free
+- [Kibo UI](sites/components/kibo-ui/README.md): Composable shadcn/ui registry components for complex production interfaces. | URL: https://www.kibo-ui.com | Pricing: Fully free
+- [Cult UI](sites/components/cult-ui/README.md): Curated animated shadcn-compatible components crafted for design engineers. | URL: https://www.cult-ui.com | Pricing: Mostly free with few paid
+- [Shadcnblocks](sites/components/shadcnblocks/README.md): Extensive library of copy-paste shadcn/ui and Tailwind CSS page sections. | URL: https://www.shadcnblocks.com | Pricing: Paid with free
+
+### 02. UI Gallery / Inspiration (`gallery`)
+> Real production app flows, landing pages, bento layouts, and micro-interaction showcases.
+
+- [Dribbble](sites/gallery/dribbble/README.md) [Top Pick]: Design community with millions of UI shots — searchable by color, tool, and component type | URL: https://dribbble.com | Pricing: Mostly free with few paid
+- [Awwwards](sites/gallery/awwwards/README.md) [Top Pick]: Web design awards & gallery — industry-judged, filterable by trend, technology, and region | URL: https://awwwards.com | Pricing: Mostly free with few paid
+- [Mobbin](sites/gallery/mobbin/README.md) [Top Pick]: Thousands of real mobile app screenshots — filter by pattern, flow, and component | URL: https://mobbin.com | Pricing: Mostly free with few paid
+- [Behance](sites/gallery/behance/README.md) [Top Pick]: Adobe's creative network — deep UI/UX portfolios from professional designers worldwide | URL: https://behance.net | Pricing: Fully free
+- [Lapa Ninja](sites/gallery/lapa-ninja/README.md) [Top Pick]: 1500+ landing page designs with free section-by-section screenshots and resources | URL: https://lapa.ninja | Pricing: Fully free
+- [Collect UI](sites/gallery/collect-ui/README.md): Daily UI inspiration from Dribbble — hand-picked and categorized by component type | URL: https://collectui.com | Pricing: Fully free
+- [UI Garage](sites/gallery/ui-garage/README.md): Curated UI screenshots by component — navbars, forms, dashboards, and mobile patterns | URL: https://uigarage.net | Pricing: Fully free
+- [Land Book](sites/gallery/land-book/README.md): Landing page showcase — filter by style, color, industry, and find design inspiration | URL: https://land-book.com | Pricing: Fully free
+- [Site Inspire](sites/gallery/site-inspire/README.md): Curated web design gallery — filterable by type, platform, style, and country | URL: https://siteinspire.com | Pricing: Fully free
+- [One Page Love](sites/gallery/one-page-love/README.md): The one-page website gallery — 9000+ single-page designs to browse and learn from | URL: https://onepagelove.com | Pricing: Fully free
+- [Page Flows](sites/gallery/page-flows/README.md): Recorded UX user-flow videos and real product UI screens (merged with Screenlane). | URL: https://pageflows.com | Pricing: Paid with free
+- [Calltoidea](sites/gallery/calltoidea/README.md): UI ideas organized by component type — registration, dashboards, profiles, and more | URL: https://calltoidea.com | Pricing: Fully free
+- [Hover States](sites/gallery/hover-states/README.md): Interactive hover state gallery — see real CSS hover implementations in action | URL: https://hoverstat.es | Pricing: Fully free
+- [Pttrns](sites/gallery/pttrns/README.md): Mobile UI patterns library — organized by screen type, flow, and use case | URL: https://pttrns.com | Pricing: Mostly free with few paid
+- [SaaS Pages](sites/gallery/saas-pages/README.md): Curated SaaS landing page examples — see what works in real production apps | URL: https://saaspages.xyz | Pricing: Fully free
+- [Refero](sites/gallery/refero/README.md): Curated design references with real product flows and detailed annotations | URL: https://refero.design | Pricing: Mostly free with few paid
+- [Component Gallery](sites/gallery/component-gallery/README.md): Design system component examples — real components from real companies | URL: https://component.gallery | Pricing: Fully free
+- [UI Design Daily](sites/gallery/ui-design-daily/README.md): Daily free UI resources for Sketch, Figma, Adobe XD, and CSS | URL: https://uidesigndaily.com | Pricing: Fully free
+- [Best Website Gallery](sites/gallery/best-website-gallery/README.md): Curated collection of outstanding website designs with detailed analysis | URL: https://bestwebsite.gallery | Pricing: Fully free
+- [HTTPSTER](sites/gallery/httpster/README.md): Raw web design inspiration — unfiltered, no curation bias, just real sites | URL: https://httpster.net | Pricing: Fully free
+- [SaaS Landing Page](sites/gallery/saas-landing-page/README.md): SaaS landing page examples — real-world marketing page designs | URL: https://saaslandingpage.com | Pricing: Fully free
+- [Minimal Gallery](sites/gallery/minimal-gallery/README.md): Minimal and brutalist web design collection — curated by style | URL: https://minimal.gallery | Pricing: Fully free
+- [Admire the Web](sites/gallery/admire-the-web/README.md): Curated web design inspiration — clean, award-worthy design showcases | URL: https://admiretheweb.com | Pricing: Fully free
+- [21st.dev](sites/gallery/21st-dev/README.md): Community registry and live gallery of design-engineered React, Tailwind, and shadcn components. | URL: https://21st.dev | Pricing: Mostly free with few paid
+- [Godly](sites/gallery/godly/README.md): Curated gallery showcasing top-tier interactive web design, typography, and motion craft. | URL: https://godly.website | Pricing: Fully free
+- [60fps.design](sites/gallery/60fps-design/README.md): Frame-by-frame UI motion and micro-interaction archive from real production apps. | URL: https://60fps.design | Pricing: Mostly free with few paid
+- [Bento Grids](sites/gallery/bento-grids/README.md): Curated inspiration gallery of bento-grid layouts and asymmetric product showcase cards. | URL: https://bentogrids.com | Pricing: Fully free
+- [Design Spells](sites/gallery/design-spells/README.md): Showcase of delightful micro-interactions, hidden details, and playful product touches. | URL: https://www.designspells.com | Pricing: Fully free
+- [ScreensDesign](sites/gallery/screensdesign/README.md): Real mobile and web app UI screenshots and user flows from top shipped products. | URL: https://screensdesign.com | Pricing: Mostly free with few paid
+
+### 03. Button Collections (`buttons`)
+> CSS and interactive button styles, hover states, and visual generators.
+
+- [CSS Scan Buttons](sites/buttons/css-scan-buttons/README.md) [Top Pick]: CSS button examples — hover any button to see its CSS instantly | URL: https://getcssscan.com/css-buttons-examples | Pricing: Fully free
+- [Hover.css](sites/buttons/hover-css/README.md) [Top Pick]: CSS3 hover effect collection — plug-and-play animations for buttons and links | URL: https://ianlunn.github.io/Hover/ | Pricing: Fully free
+- [Marko's CSS Buttons](sites/buttons/marko-s-css-buttons/README.md) [Top Pick]: Interactive pure CSS button generator & collection with hover and active presets. | URL: https://markodenic.com/tools/buttons-generator/ | Pricing: Fully free
+- [Buttons.cool](sites/buttons/buttons-cool/README.md) [Top Pick]: 3D button design inspiration — live preview with copy-paste CSS/HTML | URL: https://buttons.cool | Pricing: Fully free
+- [CSS Button Creator](sites/buttons/css-button-creator/README.md) [Top Pick]: Visual button designer — customize colors, borders, shadows, export CSS | URL: https://cssbuttoncreator.com | Pricing: Fully free
+- [EvilButtons](sites/buttons/evilbuttons/README.md): Animated shadcn/ui button & interactive component gallery powered by Motion. | URL: https://evilbuttons.com | Pricing: Fully free
+- [Best CSS Button Generator](sites/buttons/best-css-button-generator/README.md): Button style generator with live preview and CSS export | URL: https://bestcssbuttongenerator.com | Pricing: Fully free
+- [CSS3 Button Generator](sites/buttons/css3-button-generator/README.md): Generate CSS3 buttons with gradients, shadows, and rounded corners | URL: https://css3buttongenerator.com | Pricing: Fully free
+- [Neumorphism Button Generator](sites/buttons/neumorphism-button-generator/README.md): Neumorphic button design with live preview and CSS export | URL: https://neumorphism.io/#e0e0e0 | Pricing: Fully free
+- [UI Buttons](sites/buttons/ui-buttons/README.md): 100+ unique button styles with CSS and React code export | URL: https://ui-buttons.web.app | Pricing: Fully free
+
+### 04. Icon Repositories (`icons`)
+> Open-source SVG icon libraries, multi-weight icon systems, and brand vector sets.
+
+- [Font Awesome](sites/icons/font-awesome/README.md) [Top Pick]: 2,000+ free icons (tens of thousands Pro) across web & desktop. 77K+ GitHub stars. | URL: https://fontawesome.com | Pricing: Mostly free with few paid
+- [Iconify](sites/icons/iconify/README.md) [Top Pick]: Universal SVG icon framework unifying 200+ icon sets and ~300K open-source icons. | URL: https://iconify.design | Pricing: Fully free
+- [Lucide](sites/icons/lucide/README.md) [Top Pick]: 2,000+ clean community-maintained SVG icons (Feather fork). 26K+ GitHub stars. | URL: https://lucide.dev | Pricing: Fully free
+- [Heroicons](sites/icons/heroicons/README.md) [Top Pick]: 700+ icons by Tailwind Labs, MIT license — clean and consistent | URL: https://heroicons.com | Pricing: Fully free
+- [Material Symbols](sites/icons/material-symbols/README.md) [Top Pick]: Google's 2,500+ variable icons — adjustable weight, fill, grade, size. 54K+ stars. | URL: https://fonts.google.com/icons | Pricing: Fully free
+- [Feather Icons](sites/icons/feather-icons/README.md): 280+ simple open-source icons | URL: https://feathericons.com | Pricing: Fully free
+- [Phosphor Icons](sites/icons/phosphor-icons/README.md): 1,900+ icons, 6 weights | URL: https://phosphoricons.com | Pricing: Fully free
+- [Remix Icon](sites/icons/remix-icon/README.md): 2,600+ neutral-style icons | URL: https://remixicon.com | Pricing: Fully free
+- [Tabler Icons](sites/icons/tabler-icons/README.md): 6,500+ free MIT-licensed pixel-perfect SVG icons in outline and filled styles. 22.8K+ stars. | URL: https://tabler.io/icons | Pricing: Fully free
+- [Boxicons](sites/icons/boxicons/README.md): 1,500+ premium-quality free icons | URL: https://boxicons.com | Pricing: Mostly free with few paid
+- [Simple Icons](sites/icons/simple-icons/README.md): 3,100+ free SVG icons for popular brands and developer tools. 26K+ stars. | URL: https://simpleicons.org | Pricing: Fully free
+- [The Noun Project](sites/icons/the-noun-project/README.md): 5M+ icons | URL: https://thenounproject.com | Pricing: Paid with free
+- [Flaticon](sites/icons/flaticon/README.md): 10M+ icons in SVG/EPS/PSD/PNG | URL: https://flaticon.com | Pricing: Paid with free
+- [Icons8](sites/icons/icons8/README.md): 200K+ icons with customization | URL: https://icons8.com | Pricing: Paid with free
+- [SVG Repo](sites/icons/svg-repo/README.md): 500K+ free SVG vectors/icons | URL: https://svgrepo.com | Pricing: Fully free
+- [Iconscout](sites/icons/iconscout/README.md): 6M+ icons, illustrations, 3D assets | URL: https://iconscout.com | Pricing: Paid with free
+- [Bootstrap Icons](sites/icons/bootstrap-icons/README.md): 2,000+ official Bootstrap icons | URL: https://icons.getbootstrap.com | Pricing: Fully free
+- [CSS.gg](sites/icons/css-gg/README.md): 700+ pure CSS icons (no SVG, no JS) | URL: https://css.gg | Pricing: Fully free
+- [Eva Icons](sites/icons/eva-icons/README.md): 480+ open-source icons | URL: https://akveo.github.io/eva-icons/ | Pricing: Fully free
+- [Ion Icons](sites/icons/ion-icons/README.md): 1,300+ premium open-source icons | URL: https://ionic.io/ionicons | Pricing: Fully free
+- [Teeny Icons](sites/icons/teeny-icons/README.md): 1,000+ minimal 1px icons | URL: https://teenyicons.com | Pricing: Fully free
+- [Majesticons](sites/icons/majesticons/README.md): 760+ open-source SVG icons | URL: https://majesticons.com | Pricing: Fully free
+- [Unicons](sites/icons/unicons/README.md): 1,200+ SVG icons by Iconscout | URL: https://iconscout.com/unicons | Pricing: Fully free
+- [Icon Buddy](sites/icons/icon-buddy/README.md): 200K+ open-source icons with customization | URL: https://iconbuddy.com | Pricing: Fully free
+- [System UIcons](sites/icons/system-uicons/README.md): 300+ open-source UI icons | URL: https://systemuicons.com | Pricing: Fully free
+- [Hugeicons](sites/icons/hugeicons/README.md): 6,000+ free stroke icons (60,000+ Pro) built on a 24x24 grid across multiple visual styles. | URL: https://hugeicons.com | Pricing: Paid with free
+- [Solar Icons](sites/icons/solar-icons/README.md): 1,700+ free open-source icons with linear, outline, bold, broken, and duotone variants. | URL: https://solar-icons.dev | Pricing: Mostly free with few paid
+
+### 05. Color & Gradient Tools (`colors`)
+> OKLCH pickers, accessible contrast checkers, palette builders, and gradient makers.
+
+- [Coolors](sites/colors/coolors/README.md) [Top Pick]: Fast color palette generator — lock colors, check contrast, export for CSS | URL: https://coolors.co | Pricing: Fully free
+- [Huemint](sites/colors/huemint/README.md) [Top Pick]: AI color palette generator for branding, UI, and graphic design projects | URL: https://huemint.com | Pricing: Fully free
+- [Realtime Colors](sites/colors/realtime-colors/README.md) [Top Pick]: Preview color palettes on real UI mockups — see how colors work together | URL: https://realtimecolors.com | Pricing: Fully free
+- [Color Hunt](sites/colors/color-hunt/README.md) [Top Pick]: Color palette collections — trending palettes filterable by mood and popularity | URL: https://colorhunt.co | Pricing: Fully free
+- [Contrast Ratio](sites/colors/contrast-ratio/README.md) [Top Pick]: Precision WCAG color contrast ratio calculator with instant HEX/HSL evaluation. | URL: https://www.siegemedia.com/contrast-ratio | Pricing: Fully free
+- [UI Gradient](sites/colors/ui-gradient/README.md): Gradient palettes specifically designed for modern UI interfaces | URL: https://uigradients.com | Pricing: Fully free
+- [Gradient Hunt](sites/colors/gradient-hunt/README.md): Thousands of curated gradients — trending, random, and filterable by color | URL: https://gradienthunt.com | Pricing: Fully free
+- [Web Gradients](sites/colors/web-gradients/README.md): 180 ready-to-use gradient swatches with copy-paste CSS code | URL: https://webgradients.com | Pricing: Fully free
+- [CSS Gradient](sites/colors/css-gradient/README.md): Gradient generator with tutorial — linear, radial, and repeating gradient types | URL: https://cssgradient.io | Pricing: Fully free
+- [Mesh Gradient](sites/colors/mesh-gradient/README.md): Mesh gradient generator — multiple color points, export CSS and SVG | URL: https://meshgradient.com | Pricing: Fully free
+- [Grabient](sites/colors/grabient/README.md): Beautiful gradient combos — drag to reorder, adjust angle, copy CSS | URL: https://grabient.com | Pricing: Fully free
+- [My Color Space](sites/colors/my-color-space/README.md): Extract harmonious color palettes from any uploaded image | URL: https://mycolor.space | Pricing: Fully free
+- [Colormind](sites/colors/colormind/README.md): AI color palette generator — learns from photos, movies, and popular art | URL: http://colormind.io | Pricing: Fully free
+- [Color Designer](sites/colors/color-designer/README.md): Color conversion, shades, tints, and accessibility contrast checking | URL: https://colordesigner.io | Pricing: Fully free
+- [Tailwind Ink](sites/colors/tailwind-ink/README.md): Color palette explorer for Tailwind CSS — extend your design system visually | URL: https://tailwind.ink | Pricing: Fully free
+- [Color.review](sites/colors/color-review/README.md): Test color contrast pairs — see WCAG AA/AAA pass/fail ratings at every size | URL: https://color.review | Pricing: Fully free
+- [OKLCH Color Picker](sites/colors/oklch-color-picker/README.md): Evil Martians' interactive OKLCH perceptual color picker and CSS gamut converter. 2K+ stars. | URL: https://oklch.com | Pricing: Fully free
+
+### 06. Loading Spinners & CSS Animations (`spinners`)
+> Pure CSS loaders, keyframe playgrounds, and lightweight progress indicators.
+
+- [Animate.css](sites/spinners/animate-css/README.md) [Top Pick]: The classic cross-browser CSS animation library — 100+ utility classes. 83K+ GitHub stars. | URL: https://animate.style | Pricing: Fully free
+- [Animista](sites/spinners/animista/README.md) [Top Pick]: CSS animation playground — pick, configure, and export ready-to-use animations | URL: https://animista.net | Pricing: Fully free
+- [CSS Loaders](sites/spinners/css-loaders/README.md) [Top Pick]: 400+ pure CSS loading animations — no JavaScript, copy-paste ready | URL: https://cssloaders.github.io | Pricing: Fully free
+- [Loading.io](sites/spinners/loading-io/README.md) [Top Pick]: Custom loading animations — SVG, CSS, and GIF with built-in visual editor | URL: https://loading.io | Pricing: Paid with free
+- [Whirl](sites/spinners/whirl/README.md) [Top Pick]: Huge collection of CSS-only loading spinners with visual search and preview | URL: https://whirl.netlify.app | Pricing: Fully free
+- [CSS Loader](sites/spinners/css-loader/README.md): Pure CSS loading spinners — copy-paste HTML and CSS into your project | URL: https://css-loaders.com | Pricing: Fully free
+- [Spinkit](sites/spinners/spinkit/README.md): Simple CSS spinner collection — 12 minimal animation styles, easy to customize | URL: https://tobiasahlin.com/spinkit/ | Pricing: Fully free
+- [Keyframes.app](sites/spinners/keyframes-app/README.md): Visual CSS animation editor — create and export keyframes with a GUI | URL: https://keyframes.app | Pricing: Fully free
+- [CSS Wand](sites/spinners/css-wand/README.md): Curated CSS box shadows — browse beautiful shadows and copy the code | URL: https://www.csswand.dev | Pricing: Fully free
+- [Epic Spinners](sites/spinners/epic-spinners/README.md): 20+ animated CSS spinners for Vue and vanilla HTML projects | URL: https://epic-spinners.vuestic.dev | Pricing: Fully free
+- [Magic Animations](sites/spinners/magic-animations/README.md): 70+ CSS3 animation effects — one-class animations for any HTML element | URL: https://www.minimamente.com/project/magic/ | Pricing: Fully free
+- [NProgress](sites/spinners/nprogress/README.md): Slim top-edge progress bar for async navigation and AJAX apps. 26K+ stars. | URL: https://rstacruz.github.io/nprogress/ | Pricing: Fully free
+
+### 07. Tailwind-Specific Libraries (`tailwind`)
+> Component kits, semantic UI layers, and block collections built for Tailwind CSS.
+
+- [TW Components](sites/tailwind/tw-components/README.md) [Top Pick]: Community-driven Tailwind CSS snippet & component gallery by Creative Tim. | URL: https://www.creative-tim.com/twcomponents/ | Pricing: Fully free
+- [Pagedone](sites/tailwind/pagedone/README.md) [Top Pick]: 600+ Tailwind CSS UI components and templates for rapid prototyping | URL: https://pagedone.io | Pricing: Fully free
+- [Treact](sites/tailwind/treact/README.md) [Top Pick]: Modern React + Tailwind CSS components with free landing page templates | URL: https://treact.owaiskhan.me | Pricing: Fully free
+- [Windmill Dashboard](sites/tailwind/windmill-dashboard/README.md) [Top Pick]: Open-source Tailwind CSS dashboard — charts, tables, and form components | URL: https://windmill-dashboard.vercel.app | Pricing: Fully free
+- [FlyonUI](sites/tailwind/flyonui/README.md) [Top Pick]: Free open-source semantic Tailwind CSS v4 component library with interactive JS plugins. 2.5K+ stars. | URL: https://flyonui.com | Pricing: Fully free
+- [Tailwind Plus](sites/tailwind/tailwind-plus/README.md): Official Tailwind Labs block & template suite (closed new purchases Sep 2026 after joining Shopify; existing holders keep access). | URL: https://tailwindcss.com/plus | Pricing: Fully paid or mostly paid
+- [Tailwind Flex](sites/tailwind/tailwind-flex/README.md): Ready-to-use Tailwind CSS flexbox components and layout sections | URL: https://tailwindflex.com | Pricing: Fully free
+- [Tailgrids](sites/tailwind/tailgrids/README.md): 300+ Tailwind CSS grid components and responsive page blocks | URL: https://tailgrids.com | Pricing: Fully free
+- [Pines UI](sites/tailwind/pines-ui/README.md): Alpine.js + Tailwind CSS copy-paste interactive UI library by DevDojo. | URL: https://devdojo.com/pines | Pricing: Fully free
+- [David UI](sites/tailwind/david-ui/README.md): Open-source Tailwind CSS + HTML component library maintained by Creative Tim. | URL: https://www.creative-tim.com/david-ui | Pricing: Fully free
+- [Tailwind Awesome](sites/tailwind/tailwind-awesome/README.md): Curated list of the best Tailwind CSS resources, components, and tools | URL: https://tailwindawesome.com | Pricing: Fully free
+- [Basecoat](sites/tailwind/basecoat/README.md): shadcn/ui visual components built with pure Tailwind CSS for any stack, zero React needed. 4.5K+ stars. | URL: https://basecoatui.com | Pricing: Fully free
+
+### 08. Code Snippet Collections (`snippets`)
+> Front-end sandboxes, CSS references, cheatsheets, and copy-ready code examples.
+
+- [CodePen](sites/snippets/codepen/README.md) [Top Pick]: Social development environment — millions of front-end pens searchable by tech | URL: https://codepen.io | Pricing: Fully free
+- [CSS-Tricks Snippets](sites/snippets/css-tricks-snippets/README.md) [Top Pick]: The definitive CSS reference — battle-tested tips, tricks, and patterns | URL: https://css-tricks.com/snippets/ | Pricing: Fully free
+- [Codrops](sites/snippets/codrops/README.md) [Top Pick]: High-quality front-end tutorials with downloadable demos and creative techniques | URL: https://tympanus.net/codrops/ | Pricing: Fully free
+- [Smashing Magazine](sites/snippets/smashing-magazine/README.md) [Top Pick]: Long-form articles with reusable code examples and front-end best practices | URL: https://smashingmagazine.com | Pricing: Mostly free with few paid
+- [30 Seconds of Code](sites/snippets/30-seconds-of-code/README.md) [Top Pick]: Bite-sized code snippets for CSS, JS, React, and Python — learn by example | URL: https://30secondsofcode.org | Pricing: Fully free
+- [CodeSandbox](sites/snippets/codesandbox/README.md): Online IDE with community templates — explore and fork front-end projects | URL: https://codesandbox.io | Pricing: Paid with free
+- [FreeFrontend](sites/snippets/freefrontend/README.md): Hand-picked HTML/CSS/JS code snippets and tutorials from across the web | URL: https://freefrontend.com | Pricing: Fully free
+- [CSS Scan](sites/snippets/css-scan/README.md): Curated CSS examples — hover any element to see exactly how it's styled | URL: https://getcssscan.com | Pricing: Fully free
+- [CSS Reference](sites/snippets/css-reference/README.md): Interactive visual reference — click any CSS property to see a live demo | URL: https://cssreference.io | Pricing: Fully free
+- [Devhints](sites/snippets/devhints/README.md): Collection of well-organized cheatsheets for front-end and web technologies | URL: https://devhints.io | Pricing: Fully free
+- [OverAPI](sites/snippets/overapi/README.md): Comprehensive programming cheat sheets — every web API and language reference | URL: https://overapi.com | Pricing: Fully free
+- [QuickRef.ME](sites/snippets/quickref-me/README.md): Quick reference cheatsheets — CSS, JS, React, Tailwind, Git, and more | URL: https://quickref.me | Pricing: Fully free
+- [HTML Cheatsheet](sites/snippets/html-cheatsheet/README.md): Interactive HTML/CSS/JS cheatsheet with live editing and preview | URL: https://htmlcheatsheet.com | Pricing: Fully free
+
+### 09. Layout, Grid & Shape Tools (`layout`)
+> CSS Grid builders, clip-path editors, intrinsic layouts, and box-shadow generators.
+
+- [Clippy](sites/layout/clippy/README.md) [Top Pick]: CSS clip-path maker — the best CSS generator UX, see shapes live | URL: https://bennettfeely.com/clippy/ | Pricing: Fully free
+- [Grid by Example](sites/layout/grid-by-example/README.md) [Top Pick]: CSS Grid patterns — Rachel Andrew's authoritative resource | URL: https://gridbyexample.com | Pricing: Fully free
+- [Fancy Border Radius](sites/layout/fancy-border-radius/README.md) [Top Pick]: Organic shape generator — unique card and button shapes | URL: https://9elements.github.io/fancy-border-radius/ | Pricing: Fully free
+- [Layoutit!](sites/layout/layoutit/README.md) [Top Pick]: Interactive Grid builder — visual CSS Grid generation | URL: https://layoutit.com | Pricing: Fully free
+- [Modern CSS](sites/layout/modern-css/README.md) [Top Pick]: Stephanie Eckles' modern CSS layout, Grid, Flexbox, and component engineering recipes. | URL: https://moderncss.dev | Pricing: Fully free
+- [CSS Grid Generator](sites/layout/css-grid-generator/README.md): Visual Grid generator | URL: https://cssgrid-generator.netlify.app | Pricing: Fully free
+- [Neumorphism](sites/layout/neumorphism/README.md): Soft UI CSS generator | URL: https://neumorphism.io | Pricing: Fully free
+- [Gridlover](sites/layout/gridlover/README.md): Modular typography scale — visual grid system calculator with CSS export | URL: https://gridlover.net | Pricing: Fully free
+- [Flexbox Patterns](sites/layout/flexbox-patterns/README.md): Reusable flexbox layout patterns with copy-paste CSS code | URL: https://flexboxpatterns.com | Pricing: Fully free
+- [The Shapes of CSS](sites/layout/the-shapes-of-css/README.md): Pure CSS shapes reference — triangles, circles, polygons, and more | URL: https://css-tricks.com/the-shapes-of-css/ | Pricing: Fully free
+- [Every Layout](sites/layout/every-layout/README.md): Algorithmic, intrinsic CSS layout primitives that adapt without fragile breakpoints. | URL: https://every-layout.dev | Pricing: Paid with free
+- [CSS Glass](sites/layout/css-glass/README.md): Interactive frosted-glass backdrop-filter CSS generator with live preview. | URL: https://css.glass | Pricing: Fully free
+
+### 10. Form Components & Input Libraries (`forms`)
+> Form state engines, accessible selects, date pickers, command menus, and rich editors.
+
+- [React Select](sites/forms/react-select/README.md) [Top Pick]: The popular accessible React select — searchable, async, multi-select. 28K+ stars. | URL: https://react-select.com | Pricing: Fully free
+- [Flatpickr](sites/forms/flatpickr/README.md) [Top Pick]: Lightweight zero-dependency JS date and time picker with 20+ locales. 16.4K+ stars. | URL: https://flatpickr.js.org | Pricing: Fully free
+- [Tom Select](sites/forms/tom-select/README.md) [Top Pick]: Lightweight 20KB select/combobox — no dependencies, fully accessible | URL: https://tom-select.js.org | Pricing: Fully free
+- [Choices.js](sites/forms/choices-js/README.md) [Top Pick]: Customizable select/input library — search, tagging, accessible | URL: https://choices-js.github.io/Choices/ | Pricing: Fully free
+- [Pickr (Color Picker)](sites/forms/pickr-color-picker/README.md) [Top Pick]: Lightweight color picker component — multiple color format support | URL: https://simonwep.github.io/pickr/ | Pricing: Fully free
+- [CSS Scan Checkboxes](sites/forms/css-scan-checkboxes/README.md): Beautiful checkbox designs — hover to see the exact CSS code instantly | URL: https://getcssscan.com/css-checkboxes-examples | Pricing: Fully free
+- [Range Slider](sites/forms/range-slider/README.md): Range slider UI examples — customizable, accessible, cross-browser | URL: https://rangeslider.js.org | Pricing: Fully free
+- [Vue Select](sites/forms/vue-select/README.md): Feature-rich Vue.js select — searchable, multi-select, async options | URL: https://vue-select.org | Pricing: Fully free
+- [React Hook Form](sites/forms/react-hook-form/README.md): Performant uncontrolled React form state and schema validation library. 44.9K+ stars. | URL: https://react-hook-form.com | Pricing: Fully free
+- [TanStack Form](sites/forms/tanstack-form/README.md): Headless, type-safe form state across React, Vue, Angular, Solid, and Lit. 6.7K+ stars. | URL: https://tanstack.com/form | Pricing: Fully free
+- [cmdk](sites/forms/cmdk/README.md): Fast, unstyled command palette (⌘K) and combobox primitive for React. 13.2K+ stars. | URL: https://cmdk.paco.me | Pricing: Fully free
+- [Vaul](sites/forms/vaul/README.md): Accessible unstyled drawer and mobile sheet component for React. 8.8K+ stars. | URL: https://vaul.emilkowal.ski | Pricing: Fully free
+- [Sonner](sites/forms/sonner/README.md): Opinionated accessible toast notification component for React. 13.3K+ stars. | URL: https://sonner.emilkowal.ski | Pricing: Fully free
+- [Tiptap](sites/forms/tiptap/README.md): Headless ProseMirror-based rich text editor framework with modular extensions. 39K+ stars. | URL: https://tiptap.dev | Pricing: Mostly free with few paid
+- [Input OTP](sites/forms/input-otp/README.md): Accessible, paste-friendly one-time-password input primitive for React. | URL: https://input-otp.rodz.dev | Pricing: Fully free
+
+### 11. Typography & Font Resources (`typography`)
+> Open-source foundries, fluid type-scale calculators, and pairing tools.
+
+- [Google Fonts](sites/typography/google-fonts/README.md) [Top Pick]: Largest free font library — 1500+ families, variable fonts, open-source | URL: https://fonts.google.com | Pricing: Fully free
+- [Fontsource](sites/typography/fontsource/README.md) [Top Pick]: Self-host alternative to Google Fonts — npm-installable, tree-shakeable | URL: https://fontsource.org | Pricing: Fully free
+- [Fonts In Use](sites/typography/fonts-in-use/README.md) [Top Pick]: Real-world typography examples — search by typeface, industry, or format | URL: https://fontsinuse.com | Pricing: Fully free
+- [Fontshare](sites/typography/fontshare/README.md) [Top Pick]: Free fonts for designers by ITF — quality typefaces with commercial licenses | URL: https://www.fontshare.com | Pricing: Fully free
+- [Font Pair](sites/typography/font-pair/README.md) [Top Pick]: Perfect font combination finder — preview Google Fonts together in context | URL: https://fontpair.co | Pricing: Fully free
+- [Type Scale](sites/typography/type-scale/README.md): Visual type scale calculator — create responsive typography systems | URL: https://typescale.com | Pricing: Fully free
+- [Fontjoy](sites/typography/fontjoy/README.md): AI-powered font pairing — one-click to generate harmonious font combinations | URL: https://fontjoy.com | Pricing: Fully free
+- [Font Flipper](sites/typography/font-flipper/README.md): Find the best free Google Font alternative to any commercial typeface | URL: https://fontflipper.com | Pricing: Fully free
+- [Free Faces](sites/typography/free-faces/README.md): Curated collection of free typefaces from independent foundries | URL: https://www.freefaces.gallery | Pricing: Fully free
+- [Collletttivo](sites/typography/collletttivo/README.md): Open-source type foundry — experimental, high-quality free fonts | URL: https://www.collletttivo.it | Pricing: Fully free
+- [Font Library](sites/typography/font-library/README.md): Open-source font catalog — 1,000+ freely licensed typefaces | URL: https://fontlibrary.org | Pricing: Fully free
+- [Better Web Type](sites/typography/better-web-type/README.md): Web typography course with practical examples, tools, and templates | URL: https://betterwebtype.com | Pricing: Mostly free with few paid
+- [Utopia](sites/typography/utopia/README.md): Fluid responsive typography and spacing scale calculator outputting CSS clamp() tokens. | URL: https://utopia.fyi | Pricing: Fully free
+- [Velvetyne Type Foundry](sites/typography/velvetyne-type-foundry/README.md): Independent French open-source type foundry releasing expressive libre display fonts. | URL: https://velvetyne.fr | Pricing: Fully free
+- [Uncut.wtf](sites/typography/uncut-wtf/README.md): Curated catalog of contemporary, expressive open-source typefaces. | URL: https://uncut.wtf | Pricing: Fully free
+
+### 12. Accessibility (A11Y) Tools & Resources (`a11y`)
+> APCA/WCAG contrast testers, automated audit runners, and accessible widget guides.
+
+- [axe DevTools](sites/a11y/axe-devtools/README.md) [Top Pick]: Browser extension for automated accessibility testing — industry-standard, detailed reports | URL: https://www.deque.com/axe/ | Pricing: Mostly free with few paid
+- [Lighthouse](sites/a11y/lighthouse/README.md) [Top Pick]: Chrome DevTools built-in audit — accessibility, performance, SEO, best practices | URL: https://developer.chrome.com/docs/lighthouse | Pricing: Fully free
+- [WAVE](sites/a11y/wave/README.md) [Top Pick]: Web accessibility evaluation tool — visual feedback for accessibility errors on any page | URL: https://wave.webaim.org | Pricing: Fully free
+- [WebAIM](sites/a11y/webaim/README.md) [Top Pick]: Web accessibility expertise — articles, contrast checker, screen reader simulation | URL: https://webaim.org | Pricing: Fully free
+- [The A11Y Project](sites/a11y/the-a11y-project/README.md) [Top Pick]: Community-driven accessibility resource — patterns, checklists, testing guides | URL: https://www.a11yproject.com | Pricing: Fully free
+- [Pa11y](sites/a11y/pa11y/README.md): Automated accessibility testing toolkit — runs in CI pipelines, JSON/HTML reporting | URL: https://pa11y.org | Pricing: Fully free
+- [Accessible Colors](sites/a11y/accessible-colors/README.md): WCAG color contrast checker — find accessible foreground/background combinations | URL: https://accessible-colors.com | Pricing: Fully free
+- [Stark](sites/a11y/stark/README.md): Accessibility toolkit for designers — contrast, vision simulation, focus order overlay | URL: https://www.getstark.co | Pricing: Paid with free
+- [Inclusive Components](sites/a11y/inclusive-components/README.md): Design patterns for accessible web — real-world, accessible UI building guides | URL: https://inclusive-components.design | Pricing: Fully free
+- [Accessibility Insights](sites/a11y/accessibility-insights/README.md): Microsoft's accessibility tool — fast-pass and assessment modes | URL: https://accessibilityinsights.io | Pricing: Fully free
+- [W3C Markup Validator](sites/a11y/w3c-markup-validator/README.md): Official W3C HTML validation — catch structural issues that affect accessibility | URL: https://validator.w3.org | Pricing: Fully free
+- [Stark for Figma](sites/a11y/stark-for-figma/README.md): Accessibility plugin for Figma — contrast, alt-text, color-blind simulation | URL: https://www.figma.com/community/plugin/732603254453395948/stark-contrast-accessibility-ai-checker | Pricing: Paid with free
+- [WAI-ARIA Authoring Practices](sites/a11y/wai-aria-authoring-practices/README.md): W3C's official guide for accessible interactive widgets — patterns and code examples | URL: https://www.w3.org/WAI/ARIA/apg/ | Pricing: Fully free
+- [NoCoffee Vision Simulator](sites/a11y/nocoffee-vision-simulator/README.md): Chrome extension that simulates visual impairments — see your site through others' eyes | URL: https://accessgarage.wordpress.com | Pricing: Fully free
+- [A11y Coffee](sites/a11y/a11y-coffee/README.md): Light, practical accessibility guidelines — quick summaries of WCAG requirements | URL: https://a11y.coffee | Pricing: Fully free
+- [WhoCanUse](sites/a11y/whocanuse/README.md): Visual color contrast simulator mapping combinations against real visual impairments. | URL: https://www.whocanuse.com | Pricing: Fully free
+- [Contrast.tools](sites/a11y/contrast-tools/README.md): Interactive contrast checker supporting both modern APCA (Lc) and WCAG 2.1 ratios. | URL: https://contrast.tools | Pricing: Fully free
+
+### 13. Design Patterns & Template Galleries (`templates`)
+> Production-ready HTML5, Bootstrap, Tailwind, and SaaS starter templates.
+
+- [HTML5 UP](sites/templates/html5-up/README.md) [Top Pick]: Responsive HTML5/CSS3 site templates — clean, modern, completely free | URL: https://html5up.net | Pricing: Fully free
+- [Creative Tim](sites/templates/creative-tim/README.md) [Top Pick]: Dashboard and UI templates — Bootstrap, Material UI, Tailwind CSS | URL: https://www.creative-tim.com | Pricing: Paid with free
+- [Cruip](sites/templates/cruip/README.md) [Top Pick]: Premium landing page templates — built with Tailwind, React, Vue, Next.js | URL: https://cruip.com | Pricing: Fully paid or mostly paid
+- [Start Bootstrap](sites/templates/start-bootstrap/README.md) [Top Pick]: Free Bootstrap templates and themes — ready-to-use, MIT licensed | URL: https://startbootstrap.com | Pricing: Fully free
+- [Colorlib](sites/templates/colorlib/README.md) [Top Pick]: Free blog and website templates — premium design, WordPress + HTML available | URL: https://colorlib.com | Pricing: Mostly free with few paid
+- [Templated](sites/templates/templated/README.md): Free CSS/HTML5 website templates — CC0 license, fully responsive design | URL: https://templated.co | Pricing: Fully free
+- [BootstrapMade](sites/templates/bootstrapmade/README.md): Professional Bootstrap templates — free and premium, clean modern design | URL: https://bootstrapmade.com | Pricing: Mostly free with few paid
+- [ThemeWagon](sites/templates/themewagon/README.md): Free and premium templates — Bootstrap, Tailwind, and HTML5 builds | URL: https://themewagon.com | Pricing: Mostly free with few paid
+- [UI Patterns](sites/templates/ui-patterns/README.md): Database of UI design patterns — real examples from production applications | URL: https://ui-patterns.com | Pricing: Fully free
+- [Tooplate](sites/templates/tooplate/README.md): Free HTML/CSS templates — clean, modern design, easy to customize | URL: https://www.tooplate.com | Pricing: Fully free
+- [TemplateMo](sites/templates/templatemo/README.md): 500+ free HTML CSS website templates — searchable, categorized by use case and style | URL: https://templatemo.com | Pricing: Fully free
+- [StyleShout](sites/templates/styleshout/README.md): Free HTML5 website templates — responsive, modern designs for creative professionals | URL: https://www.styleshout.com | Pricing: Fully free
+
+### 14. Specialized & Niche Generators (`generators`)
+> Clip-path masks, SVG wave/pattern generators, custom scrollbars, and micro-tool suites.
+
+- [CSS Doodle](sites/generators/css-doodle/README.md) [Top Pick]: Web component for CSS generative art — create patterns with CSS syntax. 6K+ stars. | URL: https://css-doodle.com | Pricing: Fully free
+- [Omatsuri](sites/generators/omatsuri/README.md) [Top Pick]: Front-end tools collection — CSS generators, color pickers, and utilities | URL: https://omatsuri.app | Pricing: Fully free
+- [Hero Patterns](sites/generators/hero-patterns/README.md) [Top Pick]: Repeatable SVG background pattern generator — customize colors and scale | URL: https://heropatterns.com | Pricing: Fully free
+- [Get Waves](sites/generators/get-waves/README.md) [Top Pick]: SVG wave generator for page dividers and section headers | URL: https://getwaves.io | Pricing: Fully free
+- [CSS Generators](sites/generators/css-generators/README.md) [Top Pick]: Temani Afif's generators using modern CSS clip-path, mask, shape(), and gradients. | URL: https://css-generators.com | Pricing: Fully free
+- [Shape Divider](sites/generators/shape-divider/README.md): 100+ SVG shape dividers for section separators — customize and export | URL: https://www.shapedivider.app | Pricing: Fully free
+- [Pattern Pad](sites/generators/pattern-pad/README.md): Drag-and-drop seamless SVG pattern maker — design and export | URL: https://patternpad.com | Pricing: Fully free
+- [Pattern CSS](sites/generators/pattern-css/README.md): CSS-only background patterns — fill HTML with patterns, no images needed | URL: https://bansal.io/pattern-css | Pricing: Fully free
+- [Scrollbar.app](sites/generators/scrollbar-app/README.md): Visual scrollbar designer — create custom scrollbars and export CSS | URL: https://scrollbar.app | Pricing: Fully free
+- [Pixel Art to CSS](sites/generators/pixel-art-to-css/README.md): Turn pixel art into CSS box-shadow — create pixel images with pure CSS | URL: https://pixelartcss.com | Pricing: Fully free
+- [Haikei](sites/generators/haikei/README.md): Generative SVG design tool for organic waves, blobs, layered peaks, and mesh backdrops. | URL: https://haikei.app | Pricing: Paid with free
+- [fffuel](sites/generators/fffuel/README.md): Collection of generative SVG patterns, grain textures, gradients, and color utilities. | URL: https://fffuel.co | Pricing: Fully free
+- [10015.io](sites/generators/10015-io/README.md): All-in-one suite of browser CSS, SVG, color, and UI micro-generators. | URL: https://10015.io | Pricing: Fully free
+- [Hype4 Glassmorphism](sites/generators/hype4-glassmorphism/README.md): Visual frosted-glass backdrop-filter generator with CSS copy export. | URL: https://hype4.academy/tools/glassmorphism-generator | Pricing: Fully free
+
+### 15. Image, Media & Lightbox Tools (`media`)
+> Touch-friendly lightboxes, browser image optimizers, placeholders, and lazy loaders.
+
+- [PhotoSwipe](sites/media/photoswipe/README.md) [Top Pick]: Modular zero-dependency JS photo gallery & lightbox for touch and desktop. 25K+ stars. | URL: https://photoswipe.com | Pricing: Fully free
+- [Squoosh](sites/media/squoosh/README.md) [Top Pick]: Image compression in the browser by Google — codec comparison, batch processing | URL: https://squoosh.app | Pricing: Fully free
+- [TinyPNG](sites/media/tinypng/README.md) [Top Pick]: Smart PNG/JPEG compression — preserves transparency, reduces file size significantly | URL: https://tinypng.com | Pricing: Paid with free
+- [lazysizes](sites/media/lazysizes/README.md) [Top Pick]: SEO-friendly lazy loader for images and iframes — high-performance, auto-init. 18K+ stars. | URL: https://github.com/aFarkas/lazysizes | Pricing: Fully free
+- [Fancybox](sites/media/fancybox/README.md) [Top Pick]: Feature-rich lightbox — images, video, HTML content, touch-enabled, customizable | URL: https://fancyapps.com/fancybox/ | Pricing: Paid with free
+- [GLightbox](sites/media/glightbox/README.md): Pure JS lightbox — touch gestures, responsive, YouTube/Vimeo embed support | URL: https://biati-digital.github.io/glightbox/ | Pricing: Fully free
+- [Lightgallery](sites/media/lightgallery/README.md): Full-featured gallery lightbox — video support, zoom, thumbnails, responsive | URL: https://www.lightgalleryjs.com | Pricing: Paid with free
+- [Lozad.js](sites/media/lozad-js/README.md): Lightweight lazy loader using IntersectionObserver — 1KB, zero dependencies | URL: https://apoorv.pro/lozad.js/ | Pricing: Fully free
+- [SVGOMG](sites/media/svgomg/README.md): SVGO-based SVG optimizer — clean up and minify SVG files with visual preview | URL: https://svgomg.net | Pricing: Fully free
+- [Pexels](sites/media/pexels/README.md): Free stock photos and videos — high-quality, CC0 license, searchable | URL: https://www.pexels.com | Pricing: Fully free
+- [Tinify API](sites/media/tinify-api/README.md): API for PNG/JPEG compression — programmatic image optimization | URL: https://tinypng.com/developers | Pricing: Paid with free
+- [BlurHash](sites/media/blurhash/README.md): Placeholder image blur hashing — compact representation for image loading states | URL: https://blurha.sh | Pricing: Fully free
+- [Plaiceholder](sites/media/plaiceholder/README.md): CSS-based image placeholders — blurhash, SVG, base64 generated at build time | URL: https://plaiceholder.co/docs | Pricing: Fully free
+- [Lorem Picsum](sites/media/lorem-picsum/README.md): Fast developer placeholder photo URL API replacing retired Unsplash Source. | URL: https://picsum.photos | Pricing: Fully free
+- [ThumbHash](sites/media/thumbhash/README.md): Ultra-compact (~28 byte) image placeholder algorithm preserving color and aspect ratio. | URL: https://evanw.github.io/thumbhash/ | Pricing: Fully free
+- [Unpic](sites/media/unpic/README.md): Multi-framework responsive <img> helper supporting major image CDNs with zero CLS. | URL: https://unpic.pics | Pricing: Fully free
+
+### 16. Interactive Web Component Libraries (`webcomponents`)
+> Standards-based Lit web components and unstyled multi-framework primitives.
+
+- [Lit](sites/webcomponents/lit/README.md) [Top Pick]: Fast standards-based Web Components library by Google. 21.9K+ GitHub stars. | URL: https://lit.dev | Pricing: Fully free
+- [Web Awesome](sites/webcomponents/web-awesome/README.md) [Top Pick]: Framework-agnostic Lit Web Components design system (successor to Shoelace by the Font Awesome team). | URL: https://webawesome.com | Pricing: Mostly free with few paid
+- [Stencil](sites/webcomponents/stencil/README.md) [Top Pick]: Web component compiler — generates standards-compliant custom elements for any framework | URL: https://stenciljs.com | Pricing: Fully free
+- [Ionic Components](sites/webcomponents/ionic-components/README.md) [Top Pick]: Web Components — most mature production WC library, mobile-optimized | URL: https://ionicframework.com/docs/components | Pricing: Fully free
+- [Material Web](sites/webcomponents/material-web/README.md) [Top Pick]: Web Components (Google) — Material Design 3 as web components | URL: https://material-web.dev | Pricing: Fully free
+- [FAST](sites/webcomponents/fast/README.md): Web Components (Microsoft) | URL: https://fast.design | Pricing: Fully free
+- [Vaadin Components](sites/webcomponents/vaadin-components/README.md): Web Components | URL: https://vaadin.com/components | Pricing: Fully free
+- [Wired Elements](sites/webcomponents/wired-elements/README.md): Web Components (hand-drawn) | URL: https://wiredjs.com | Pricing: Fully free
+- [Lion Web Components](sites/webcomponents/lion-web-components/README.md): Web Components (ING) | URL: https://lion-web.netlify.app | Pricing: Fully free
+- [AgnosticUI](sites/webcomponents/agnosticui/README.md): Framework-agnostic | URL: https://agnosticui.com | Pricing: Fully free
+- [Evergreen](sites/webcomponents/evergreen/README.md): React (Segment) | URL: https://evergreen.segment.com | Pricing: Fully free
+- [Blueprint UI](sites/webcomponents/blueprint-ui/README.md): React (Palantir) | URL: https://blueprintjs.com | Pricing: Fully free
+- [Grommet](sites/webcomponents/grommet/README.md): React | URL: https://v2.grommet.io | Pricing: Fully free
+- [Fluent UI](sites/webcomponents/fluent-ui/README.md): React (Microsoft) | URL: https://react.fluentui.dev | Pricing: Fully free
+- [React Aria](sites/webcomponents/react-aria/README.md): Adobe's accessible React hooks & unstyled primitives with top-tier keyboard/screen-reader support. 16K+ stars. | URL: https://react-aria.adobe.com | Pricing: Fully free
+- [Ariakit](sites/webcomponents/ariakit/README.md): Toolkit of accessible, composable React primitives and examples. 8.6K+ stars. | URL: https://ariakit.com | Pricing: Fully free
+- [React Suite](sites/webcomponents/react-suite/README.md): React enterprise | URL: https://rsuitejs.com | Pricing: Fully free
+- [Theme UI](sites/webcomponents/theme-ui/README.md): React design systems | URL: https://theme-ui.com | Pricing: Fully free
+- [Hybrids](sites/webcomponents/hybrids/README.md): Web components with simple functional UI — no class syntax, plain objects | URL: https://hybrids.js.org | Pricing: Fully free
+- [Solid UI](sites/webcomponents/solid-ui/README.md): Unofficial SolidJS component library — unstyled, accessible primitives | URL: https://solid-ui.com | Pricing: Fully free
+- [Reka UI](sites/webcomponents/reka-ui/README.md): Accessible unstyled Vue 3 primitives (formerly Radix Vue, powers shadcn-vue). 6.9K+ stars. | URL: https://reka-ui.com | Pricing: Fully free
+- [Bits UI](sites/webcomponents/bits-ui/README.md): Headless, accessible UI primitives designed natively for Svelte. 3.6K+ stars. | URL: https://bits-ui.com | Pricing: Fully free
+
+### 17. Animation Libraries (`animations`)
+> Timeline engines, spring physics, scroll triggers, and code-driven video tools.
+
+- [GSAP](sites/animations/gsap/README.md) [Top Pick]: Industry-standard JS timeline, scroll, morph, and text-split animation engine — 100% free including all plugins. 31.5K+ stars. | URL: https://gsap.com | Pricing: Fully free
+- [Remotion](sites/animations/remotion/README.md) [Top Pick]: Create real MP4 videos programmatically with React components. 76.7K+ GitHub stars. | URL: https://remotion.dev | Pricing: Fully free
+- [Anime.js](sites/animations/anime-js/README.md) [Top Pick]: Lightweight JS animation engine for CSS, SVG, DOM, and canvas timelines. 75K+ GitHub stars. | URL: https://animejs.com | Pricing: Fully free
+- [LottieFiles](sites/animations/lottiefiles/README.md) [Top Pick]: Free Lottie animation library — lightweight SVG/JSON animations for web/mobile | URL: https://lottiefiles.com | Pricing: Paid with free
+- [Motion](sites/animations/motion/README.md) [Top Pick]: Unified declarative React & WAAPI JavaScript animation library (formerly Framer Motion & Motion One). 35.8K+ stars. | URL: https://motion.dev | Pricing: Fully free
+- [ScrollReveal](sites/animations/scrollreveal/README.md): Zero-dependency scroll reveal library — animate elements entering the viewport | URL: https://scrollrevealjs.org | Pricing: Fully free
+- [AOS](sites/animations/aos/README.md): Animate On Scroll — add fade, flip, zoom entrance effects as elements scroll | URL: https://michalsnik.github.io/aos/ | Pricing: Fully free
+- [Rive](sites/animations/rive/README.md): Interactive animation with state machines — real-time, logic-controlled animations | URL: https://rive.app | Pricing: Paid with free
+- [Mo.js](sites/animations/mo-js/README.md): Declarative motion graphics — timeline-driven SVG and DOM animations | URL: https://mojs.github.io | Pricing: Fully free
+- [React Spring](sites/animations/react-spring/README.md): Spring-physics based animations — natural-feeling transitions for React | URL: https://react-spring.io | Pricing: Fully free
+- [AutoAnimate](sites/animations/autoanimate/README.md): Zero-config animations — auto-transitions for any React or Vue app | URL: https://auto-animate.formkit.com | Pricing: Fully free
+- [Barba.js](sites/animations/barba-js/README.md): Page transition library — smooth transitions between pages on multi-page sites | URL: https://barba.js.org | Pricing: Fully free
+- [Splitting.js](sites/animations/splitting-js/README.md): CSS text splitting — animate characters, words, and lines independently | URL: https://splitting.js.org | Pricing: Fully free
+- [Theatre.js](sites/animations/theatre-js/README.md): Motion design editor for the web — timeline-based, integrates with React and raw JS | URL: https://www.theatrejs.com | Pricing: Fully free
+- [Lenis](sites/animations/lenis/README.md): Smooth scroll engine by Darkroom Engineering with buttery delta normalization. 17.5K+ stars. | URL: https://lenis.dev | Pricing: Fully free
+- [Popmotion](sites/animations/popmotion/README.md): Functional animation library — tween, spring, keyframes, gestures in 13KB | URL: https://popmotion.io | Pricing: Fully free
+- [Swiper](sites/animations/swiper/README.md): Modern touch slider — hardware-accelerated transitions, 30+ config parameters | URL: https://swiperjs.com | Pricing: Fully free
+- [Motion Primitives](sites/animations/motion-primitives/README.md): Copy-paste animated React UI primitives built on Motion and Tailwind CSS. 7K+ stars. | URL: https://motion-primitives.com | Pricing: Fully free
+
+### 18. Chart & Data Visualization Libraries (`charts`)
+> Canvas, SVG, and WebGL charting primitives for dashboards and scientific graphics.
+
+- [D3.js](sites/charts/d3-js/README.md) [Top Pick]: Data-Driven Documents — the foundational standard for bespoke SVG/Canvas data visualizations. 114K+ stars. | URL: https://d3js.org | Pricing: Fully free
+- [Chart.js](sites/charts/chart-js/README.md) [Top Pick]: Simple flexible HTML5 Canvas charting library with responsive animations. 67.8K+ stars. | URL: https://www.chartjs.org | Pricing: Fully free
+- [ECharts](sites/charts/echarts/README.md) [Top Pick]: Apache ECharts — high-performance Canvas/SVG charting for massive datasets and maps. 67.8K+ stars. | URL: https://echarts.apache.org | Pricing: Fully free
+- [Recharts](sites/charts/recharts/README.md) [Top Pick]: Composable declarative React charting library built on D3. 27.8K+ GitHub stars. | URL: https://recharts.github.io | Pricing: Fully free
+- [Highcharts](sites/charts/highcharts/README.md) [Top Pick]: Industry-standard charting — extensive docs, free for non-commercial use | URL: https://www.highcharts.com | Pricing: Mostly free with few paid
+- [ApexCharts](sites/charts/apexcharts/README.md): Modern interactive charts — 20+ chart types, time-series, zoom, annotations | URL: https://apexcharts.com | Pricing: Fully free
+- [Plotly.js](sites/charts/plotly-js/README.md): High-level charting library — 40+ chart types, statistical, 3D, maps | URL: https://plotly.com/javascript/ | Pricing: Fully free
+- [Vega-Lite](sites/charts/vega-lite/README.md): Declarative grammar of interactive graphics — JSON-based, produces Vega specs | URL: https://vega.github.io/vega-lite/ | Pricing: Fully free
+- [Nivo](sites/charts/nivo/README.md): React charts with server-side rendering — built on D3, 30+ composable components | URL: https://nivo.rocks | Pricing: Fully free
+- [Visx](sites/charts/visx/README.md): Airbnb's React visualization primitives — expressive, composable, D3-powered | URL: https://visx.airbnb.tech | Pricing: Fully free
+- [Frappe Charts](sites/charts/frappe-charts/README.md): GitHub-inspired charting — simple SVG charts, zero dependencies, 6KB gzipped | URL: https://frappe.io/charts | Pricing: Fully free
+- [uPlot](sites/charts/uplot/README.md): Ultra-fast time-series chart — 10x smaller and faster than alternatives | URL: https://leeoniya.github.io/uPlot/ | Pricing: Fully free
+- [Billboard.js](sites/charts/billboard-js/README.md): D3-based charting library by NAVER — fork of C3.js with more features and docs | URL: https://naver.github.io/billboard.js/ | Pricing: Fully free
+- [C3.js](sites/charts/c3-js/README.md): D3-based reusable chart library — simple API, great for quick dashboards | URL: https://c3js.org | Pricing: Fully free
+- [LayerCake](sites/charts/layercake/README.md): Svelte charting framework — declarative, composable, reactive graphics | URL: https://layercake.graphics | Pricing: Fully free
+- [Google Charts](sites/charts/google-charts/README.md): Google's free charting service — 30+ chart types, interactive, data-source agnostic | URL: https://developers.google.com/chart | Pricing: Fully free
+- [Observable Plot](sites/charts/observable-plot/README.md): Concise, powerful charting by Observable — D3-based, expressive grammar | URL: https://observablehq.github.io/plot/ | Pricing: Fully free
+- [shadcn/ui Charts](sites/charts/shadcn-ui-charts/README.md): Copy-paste composable chart blocks powered by Recharts and CSS theme variables. | URL: https://ui.shadcn.com/charts | Pricing: Fully free
+- [Lightweight Charts](sites/charts/lightweight-charts/README.md): High-performance HTML5 Canvas financial and time-series charts by TradingView. 18K+ stars. | URL: https://www.tradingview.com/lightweight-charts/ | Pricing: Fully free
+- [Unovis](sites/charts/unovis/README.md): Modular data visualization framework for React, Vue, Angular, Svelte, and TS. 2.8K+ stars. | URL: https://unovis.dev | Pricing: Fully free
+
+### 19. CSS Framework Alternatives (Minimal & Classless) (`minimalcss`)
+> Drop-in semantic HTML stylesheets, design tokens, and ultra-light CSS systems.
+
+- [Bulma](sites/minimalcss/bulma/README.md) [Top Pick]: Modern pure-Flexbox CSS framework (v1 with CSS variables & dark mode). 50K+ stars. | URL: https://bulma.io | Pricing: Fully free
+- [Pico CSS](sites/minimalcss/pico-css/README.md) [Top Pick]: Minimal classless CSS for semantic HTML (archived Oct 2026 at v2.1.1; docs & CDN remain live). 16.8K+ stars. | URL: https://picocss.com | Pricing: Fully free
+- [UIkit](sites/minimalcss/uikit/README.md) [Top Pick]: Comprehensive front-end framework — 30+ modular components, no jQuery needed. 18K+ stars. | URL: https://getuikit.com | Pricing: Fully free
+- [Tachyons](sites/minimalcss/tachyons/README.md) [Top Pick]: Functional CSS toolkit — atomic CSS with composable, readable utility classes. 12K+ stars. | URL: https://tachyons.io | Pricing: Fully free
+- [Water.css](sites/minimalcss/water-css/README.md) [Top Pick]: Classless CSS theme — make bare HTML look beautiful with zero classes to learn | URL: https://watercss.kognise.dev | Pricing: Fully free
+- [Pure CSS](sites/minimalcss/pure-css/README.md): Yahoo's minimal CSS module set — under 4KB minified+gzip, modular by design | URL: https://pure-css.github.io/ | Pricing: Fully free
+- [Spectre CSS](sites/minimalcss/spectre-css/README.md): Lightweight CSS framework — 10KB gzipped, 30+ components, Flexbox-based | URL: https://picturepan2.github.io/spectre/ | Pricing: Fully free
+- [Milligram](sites/minimalcss/milligram/README.md): Minimalist CSS framework — under 2KB, clean typography, easy to customize | URL: https://milligram.io | Pricing: Fully free
+- [Picnic CSS](sites/minimalcss/picnic-css/README.md): Lightweight, classless CSS library — under 10KB, beautiful out-of-the-box defaults | URL: https://picnicss.com | Pricing: Fully free
+- [MVP.css](sites/minimalcss/mvp-css/README.md): Minimal classless CSS framework — style any semantic HTML page with one stylesheet | URL: https://andybrewer.github.io/mvp/ | Pricing: Fully free
+- [Simple.css](sites/minimalcss/simple-css/README.md): Classless CSS framework — make simple websites look great, no CSS knowledge needed | URL: https://simplecss.org | Pricing: Fully free
+- [new.css](sites/minimalcss/new-css/README.md): Classless CSS framework — drops into any HTML page, semantic HTML only | URL: https://newcss.net | Pricing: Fully free
+- [Chota](sites/minimalcss/chota/README.md): Ultra-lightweight CSS framework — under 3KB, responsive grid, utility classes | URL: https://jenil.github.io/chota/ | Pricing: Fully free
+- [Basscss](sites/minimalcss/basscss/README.md): Low-level CSS toolkit — 4KB, functional CSS with composable building blocks | URL: https://basscss.com | Pricing: Fully free
+- [Sakura](sites/minimalcss/sakura/README.md): Classless CSS framework — drop-in theme for semantic HTML, minimal and beautiful | URL: https://oxal.org/projects/sakura/ | Pricing: Fully free
+- [Open Props](sites/minimalcss/open-props/README.md): CSS custom property design tokens for spacing, color, easing, and shadows. 5.5K+ stars. | URL: https://open-props.style | Pricing: Fully free
+- [Beer CSS](sites/minimalcss/beer-css/README.md): Ultra-lightweight Material Design 3 CSS framework for rapid interfaces. 2.6K+ stars. | URL: https://www.beercss.com | Pricing: Fully free
+- [Matcha.css](sites/minimalcss/matcha-css/README.md): Drop-in zero-class semantic HTML stylesheet with built-in dark mode. | URL: https://matcha.mizu.sh | Pricing: Fully free
+- [Missing.css](sites/minimalcss/missing-css/README.md): Semantic-first minimal CSS library offering rich layouts without utility bloat. | URL: https://missing.style | Pricing: Fully free
+
+### 20. Curated Resource Aggregators (`aggregators`)
+> Ecosystem surveys, package explorers, CDN directories, and design-system indexes.
+
+- [State of JS](sites/aggregators/state-of-js/README.md) [Top Pick]: Annual JavaScript ecosystem survey — trends, satisfaction, and usage data | URL: https://stateofjs.com | Pricing: Fully free
+- [State of CSS](sites/aggregators/state-of-css/README.md) [Top Pick]: Annual CSS ecosystem survey — features, tools, and methodology data | URL: https://stateofcss.com | Pricing: Fully free
+- [Best of JS](sites/aggregators/best-of-js/README.md) [Top Pick]: Curated best JavaScript projects — trending, ranked, community-voted | URL: https://bestofjs.org | Pricing: Fully free
+- [Awesome](sites/aggregators/awesome/README.md) [Top Pick]: The canonical curated index of awesome lists across software and design. 545K+ stars. | URL: https://awesome.re | Pricing: Fully free
+- [Built With](sites/aggregators/built-with/README.md) [Top Pick]: Technology lookup for any website — discover the stack powering any site | URL: https://builtwith.com | Pricing: Paid with free
+- [Component Odyssey](sites/aggregators/component-odyssey/README.md): Interactive guide through the component ecosystem | URL: https://component-odyssey.com | Pricing: Fully free
+- [CDNJS](sites/aggregators/cdnjs/README.md): Cloudflare-hosted JS/CSS CDN — 4000+ libraries, fast global delivery | URL: https://cdnjs.com | Pricing: Fully free
+- [Open UI](sites/aggregators/open-ui/README.md): W3C community exploring the future of web UI — research and proposals | URL: https://open-ui.org | Pricing: Fully free
+- [W3Techs](sites/aggregators/w3techs/README.md): Web technology surveys — market share and usage statistics across the web | URL: https://w3techs.com | Pricing: Paid with free
+
+### 21. 3D, WebGL & Shader UI Components (`webgl3d`)
+> Three.js component kits, interactive GLSL shaders, WebGL backgrounds, and 3D web scenes.
+
+- [ThreeUI](sites/webgl3d/threeui/README.md) [Top Pick]: Curated Three.js components, landing page templates, 3D assets, and interactive GLSL shaders with live controls, copyable prompts, and MCP server. | URL: https://threeui.com | Pricing: Paid with free
+- [React Three Fiber](sites/webgl3d/react-three-fiber/README.md) [Top Pick]: Declarative React renderer for Three.js enabling reusable, reactive 3D scenes and interactive WebGL UI components. | URL: https://r3f.docs.pmnd.rs | Pricing: Fully free
+- [Drei (Three.js Helpers)](sites/webgl3d/drei-three-js-helpers/README.md) [Top Pick]: 100+ ready-made abstractions, cameras, shaders, HTML overlays, and staging helpers for React Three Fiber. | URL: https://drei.docs.pmnd.rs | Pricing: Fully free
+- [Unicorn Studio](sites/webgl3d/unicorn-studio/README.md) [Top Pick]: Visual WebGL2 shader and motion design studio with lightweight React/HTML embeds, 90+ effects, and MCP agent editing. | URL: https://www.unicorn.studio | Pricing: Paid with free
+- [Spline](sites/webgl3d/spline/README.md) [Top Pick]: Interactive 3D web design tool with React and vanilla JS embeds, physics, state events, and remixable 3D UI scenes. | URL: https://spline.design | Pricing: Paid with free
+- [Paper Shaders](sites/webgl3d/paper-shaders/README.md): Zero-dependency WebGL shaders, mesh gradients, and procedural visual effects for React and vanilla JS. | URL: https://shaders.paper.design | Pricing: Fully free
+- [Three.js](sites/webgl3d/three-js/README.md): Foundational open-source JavaScript 3D library with hundreds of live WebGL/WebGPU component examples and shaders. | URL: https://threejs.org | Pricing: Fully free
+- [Vanta.js](sites/webgl3d/vanta-js/README.md): Drop-in animated 3D WebGL website backgrounds powered by Three.js and p5.js with live interactive configurator. | URL: https://www.vantajs.com | Pricing: Fully free
+- [Shader Gradient](sites/webgl3d/shader-gradient/README.md): Interactive 3D moving mesh gradients built on Three.js for React, Framer, and Figma. | URL: https://shadergradient.co | Pricing: Fully free
+- [Threlte](sites/webgl3d/threlte/README.md): Declarative 3D component framework, extras, and physics helpers for Svelte built on Three.js. | URL: https://threlte.xyz | Pricing: Fully free
+- [TresJS](sites/webgl3d/tresjs/README.md): Declarative Three.js 3D component ecosystem for Vue with Cientos helpers and post-processing effects. | URL: https://tresjs.org | Pricing: Fully free
+- [Cobe](sites/webgl3d/cobe/README.md): Lightweight 5KB WebGL interactive 3D globe component for React and vanilla JavaScript. | URL: https://cobe.vercel.app | Pricing: Fully free
+
+### 22. Agentic AI & MCP-Friendly UI Libraries (`agentic-ui`)
+> AI chat, reasoning, voice agent, and generative UI kits plus MCP/llms.txt-ready component registries.
+
+- [Vercel AI Elements](sites/agentic-ui/vercel-ai-elements/README.md) [Top Pick]: Official shadcn/ui component registry and agent skill for AI conversations, reasoning traces, tool calls, and streaming JSX previews. | URL: https://elements.ai-sdk.dev | Pricing: Fully free
+- [assistant-ui](sites/agentic-ui/assistant-ui/README.md) [Top Pick]: Open-source React/TypeScript primitives and runtime for production AI chat and agentic interfaces with streaming, tool UIs, and MCP support. | URL: https://www.assistant-ui.com | Pricing: Fully free
+- [CopilotKit](sites/agentic-ui/copilotkit/README.md) [Top Pick]: Open-source React UI components and AG-UI framework for in-app AI copilots, human-in-the-loop actions, and generative UI. | URL: https://www.copilotkit.ai | Pricing: Mostly free with few paid
+- [prompt-kit](sites/agentic-ui/prompt-kit/README.md) [Top Pick]: Copy-paste React, Tailwind, and shadcn/ui building blocks for AI chat, prompt inputs, reasoning blocks, and tool cards with llms.txt. | URL: https://www.prompt-kit.com | Pricing: Fully free
+- [ElevenLabs UI](sites/agentic-ui/elevenlabs-ui/README.md) [Top Pick]: Open-source shadcn/ui registry for multimodal voice and audio AI agents: interactive orbs, waveforms, transcribers, and voice chat bars. | URL: https://ui.elevenlabs.io | Pricing: Fully free
+- [Ant Design X](sites/agentic-ui/ant-design-x/README.md): Enterprise React UI library following the RICH paradigm for AI chat, thought chains, attachments, and agent workflows. | URL: https://x.ant.design | Pricing: Fully free
+- [Animate UI](sites/agentic-ui/animate-ui/README.md): Animated React, Tailwind, and Motion component registry with shadcn CLI and MCP support for AI coding agents. | URL: https://animate-ui.com | Pricing: Mostly free with few paid
+- [Tailkits UI](sites/agentic-ui/tailkits-ui/README.md): Tailwind CSS landing sections and app UI blocks with native MCP integration for AI editors and coding agents. | URL: https://tailkits.com | Pricing: Paid with free
+- [Tambo](sites/agentic-ui/tambo/README.md): Open-source generative UI SDK and React component toolkit enabling AI agents to render interactive UI components dynamically. | URL: https://tambo.co | Pricing: Mostly free with few paid
+- [Crayon (Thesys)](sites/agentic-ui/crayon-thesys/README.md): Open-source React UI toolkit for rendering rich generative UI cards, forms, tables, and charts inside AI chat responses. | URL: https://www.crayon.dev | Pricing: Fully free
+- [nlux](sites/agentic-ui/nlux/README.md): Lightweight conversational AI UI library for React and vanilla JS with streaming, LLM adapters, and custom themes. | URL: https://docs.nlkit.com/nlux | Pricing: Fully free
+- [AG-UI Protocol](sites/agentic-ui/ag-ui-protocol/README.md): Open agent-user interaction protocol and reference UI components connecting AI agent backends to frontend applications. | URL: https://docs.ag-ui.com | Pricing: Fully free

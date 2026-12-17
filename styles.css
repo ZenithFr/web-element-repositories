@@ -1521,6 +1521,189 @@ a {
   }
 }
 
+
+/* Prime-number visit GitHub Star popup */
+.star-modal[hidden] {
+  display: none;
+}
+
+.star-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.star-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 17, 27, 0.56);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  transition: opacity 0.22s var(--ease-detent);
+}
+
+.star-modal.is-visible .star-modal__backdrop {
+  opacity: 1;
+}
+
+.star-modal__card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 440px;
+  background: var(--bg-paper);
+  color: var(--ink-body);
+  border: 1px solid var(--rule-strong);
+  border-radius: 10px;
+  box-shadow: 0 22px 48px rgba(15, 31, 61, 0.24);
+  padding: 1.15rem 1.25rem 1.25rem;
+  transform: translateY(10px) scale(0.98);
+  opacity: 0;
+  transition: transform 0.24s var(--ease-detent), opacity 0.22s var(--ease-detent);
+}
+
+.star-modal.is-visible .star-modal__card {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.star-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.star-modal__badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent-cobalt);
+  background: var(--accent-cobalt-tint);
+  border: 1px solid var(--rule-hairline);
+  border-radius: 999px;
+  padding: 0.22rem 0.6rem;
+}
+
+.star-modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--rule-hairline);
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.star-modal__close:hover,
+.star-modal__close:focus-visible {
+  background: var(--bg-tint);
+  color: var(--ink-navy);
+  border-color: var(--rule-strong);
+}
+
+.star-modal__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.star-modal__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--tier-freemium-bg);
+  border: 1px solid var(--tier-freemium-border);
+  color: var(--star-amber);
+}
+
+.star-modal__title {
+  margin: 0.1rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  line-height: 1.25;
+  color: var(--ink-navy);
+}
+
+.star-modal__desc {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
+.star-modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 1.15rem;
+}
+
+.star-modal__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+  height: 36px;
+  padding: 0 0.9rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.star-modal__btn--primary {
+  background: var(--btn-primary-bg);
+  color: #FFFFFF;
+}
+
+.star-modal__btn--primary:hover,
+.star-modal__btn--primary:focus-visible {
+  background: var(--btn-primary-hover);
+}
+
+.star-modal__btn--ghost {
+  background: var(--bg-tint);
+  border-color: var(--rule-hairline);
+  color: var(--ink-navy);
+}
+
+.star-modal__btn--ghost:hover,
+.star-modal__btn--ghost:focus-visible {
+  background: var(--bg-tint-hover);
+  border-color: var(--rule-strong);
+}
+
+.star-modal__btn--subtle {
+  background: transparent;
+  color: var(--ink-muted);
+  margin-left: auto;
+  padding: 0 0.45rem;
+}
+
+.star-modal__btn--subtle:hover,
+.star-modal__btn--subtle:focus-visible {
+  color: var(--ink-navy);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
