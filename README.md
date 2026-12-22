@@ -1,7 +1,7 @@
 # Web Element Repositories
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Sites-381-blue?style=for-the-badge&logo=web&logoColor=white" alt="381 Sites">
+  <img src="https://img.shields.io/badge/Sites-382-blue?style=for-the-badge&logo=web&logoColor=white" alt="382 Sites">
   <img src="https://img.shields.io/badge/Categories-22-green?style=for-the-badge&logo=grid&logoColor=white" alt="22 Categories">
   <img src="https://img.shields.io/badge/Agentic_READMEs-llms.txt-purple?style=for-the-badge&logo=robot&logoColor=white" alt="Agentic AI Friendly">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge&logo=opensource&logoColor=white" alt="MIT License">
@@ -93,6 +93,7 @@
 | 46 | [Kibo UI](https://www.kibo-ui.com) | Composable shadcn/ui registry components for complex production interfaces. | Fully free | [README](sites/components/kibo-ui/README.md) |
 | 47 | [Cult UI](https://www.cult-ui.com) | Curated animated shadcn-compatible components crafted for design engineers. | Mostly free with few paid | [README](sites/components/cult-ui/README.md) |
 | 48 | [Shadcnblocks](https://www.shadcnblocks.com) | Extensive library of copy-paste shadcn/ui and Tailwind CSS page sections. | Paid with free | [README](sites/components/shadcnblocks/README.md) |
+| 49 | [Overprint](https://github.com/vincentkoc/overprint) | SolidJS components and scoped HTML and CSS examples for data tables, charts and timelines. | Fully free | [README](sites/components/overprint/README.md) |
 
 ---
 
