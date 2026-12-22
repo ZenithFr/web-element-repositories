@@ -1,6 +1,6 @@
 # Per-Website Agentic README Directory
 
-> Machine-readable and LLM-friendly documentation for all **381 websites** across **22 categories**.
+> Machine-readable and LLM-friendly documentation for all **382 websites** across **22 categories**.
 > Every file includes YAML frontmatter (`name`, `url`, `category`, `pricing`, `featured`, `tags`, `agent_friendly`) plus structured guidance on what the website is used for.
 
 For a single-file manifest, see [`llms.txt`](../llms.txt) or [`data/catalog.json`](../data/catalog.json).
@@ -57,6 +57,7 @@ _Copy-paste & modular UI kits across React, Vue, Svelte, and vanilla stacks._
 - `01-46` [**Kibo UI**](components/kibo-ui/README.md) ([site](https://www.kibo-ui.com)) — Composable shadcn/ui registry components for complex production interfaces. (`Fully free`)
 - `01-47` [**Cult UI**](components/cult-ui/README.md) ([site](https://www.cult-ui.com)) — Curated animated shadcn-compatible components crafted for design engineers. (`Mostly free with few paid`)
 - `01-48` [**Shadcnblocks**](components/shadcnblocks/README.md) ([site](https://www.shadcnblocks.com)) — Extensive library of copy-paste shadcn/ui and Tailwind CSS page sections. (`Paid with free`)
+- `01-49` [**Overprint**](components/overprint/README.md) ([site](https://github.com/vincentkoc/overprint)) — SolidJS components and scoped HTML and CSS examples for data tables, charts and timelines. (`Fully free`)
 
 ## 02 — 🎨 UI Gallery / Inspiration
 
