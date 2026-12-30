@@ -74,7 +74,7 @@
 | 27 | [Ark UI](https://ark-ui.com) | Unstyled React/Vue/Solid headless components | Fully free | [README](sites/components/ark-ui/README.md) |
 | 28 | [Park UI](https://park-ui.com) | Styled components on Ark UI + Panda CSS | Fully free | [README](sites/components/park-ui/README.md) |
 | 29 | [UI Snippets](https://ui-snippets.dev) | Curated UI components — buttons, modals, navbars | Fully free | [README](sites/components/ui-snippets/README.md) |
-| 30 | [Kutty](https://kutty.netlify.app) | Accessible Tailwind CSS components for Vue | Fully free | [README](sites/components/kutty/README.md) |
+| 30 | [Kutty](https://github.com/praveenjuge/kutty) | Accessible Tailwind CSS components for Vue | Fully free | [README](sites/components/kutty/README.md) |
 | 31 | [Quasar](https://quasar.dev) | 70+ Vue components, desktop + mobile | Fully free | [README](sites/components/quasar/README.md) |
 | 32 | [React Bootstrap](https://react-bootstrap.github.io) | Bootstrap rebuilt for React | Fully free | [README](sites/components/react-bootstrap/README.md) |
 | 33 | [Smelte](https://smeltejs.com) | Svelte + Tailwind Material Design components | Fully free | [README](sites/components/smelte/README.md) |

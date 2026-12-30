@@ -372,9 +372,9 @@
           "rank": 30,
           "featured": false,
           "name": "Kutty",
-          "url": "https://kutty.netlify.app",
-          "host": "kutty.netlify.app",
-          "description": "Accessible Tailwind CSS components for Vue",
+          "url": "https://github.com/praveenjuge/kutty",
+          "host": "github.com",
+          "description": "Accessible Tailwind CSS components for Vue \u2014 GitHub repo (official site down)",
           "pricing": "Fully free",
           "slug": "kutty",
           "readmePath": "sites/components/kutty/README.md"

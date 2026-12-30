@@ -46,7 +46,7 @@ Each website in this repository has its own dedicated `README.md` at `sites/<cat
 - [Ark UI](sites/components/ark-ui/README.md): Unstyled React/Vue/Solid headless components | URL: https://ark-ui.com | Pricing: Fully free
 - [Park UI](sites/components/park-ui/README.md): Styled components on Ark UI + Panda CSS | URL: https://park-ui.com | Pricing: Fully free
 - [UI Snippets](sites/components/ui-snippets/README.md): Curated UI components — buttons, modals, navbars | URL: https://ui-snippets.dev | Pricing: Fully free
-- [Kutty](sites/components/kutty/README.md): Accessible Tailwind CSS components for Vue | URL: https://kutty.netlify.app | Pricing: Fully free
+- [Kutty](sites/components/kutty/README.md): Accessible Tailwind CSS components for Vue | URL: https://github.com/praveenjuge/kutty | Pricing: Fully free
 - [Quasar](sites/components/quasar/README.md): 70+ Vue components, desktop + mobile | URL: https://quasar.dev | Pricing: Fully free
 - [React Bootstrap](sites/components/react-bootstrap/README.md): Bootstrap rebuilt for React | URL: https://react-bootstrap.github.io | Pricing: Fully free
 - [Smelte](sites/components/smelte/README.md): Svelte + Tailwind Material Design components | URL: https://smeltejs.com | Pricing: Fully free
