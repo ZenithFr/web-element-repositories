@@ -2,9 +2,9 @@
   "meta": {
     "title": "Web Element Repositories",
     "tagline": "Curated catalog of the best websites to find HTML, CSS, JS, and UI components.",
-    "subtitle": "Live-verified component libraries, 3D/WebGL kits, agentic AI UIs, icon sets, CSS generators, color tools, and design inspiration — with per-site agentic READMEs.",
+    "subtitle": "Live-verified component libraries, 3D/WebGL kits, agentic AI UIs, icon sets, CSS generators, color tools, and design inspiration \u2014 with per-site agentic READMEs.",
     "revision": "REV 2026.12",
-    "lastUpdated": "2026-12-17",
+    "lastUpdated": "2026-12-30",
     "license": "MIT",
     "repository": "https://github.com/ZenithFr/web-element-repositories",
     "pagesUrl": "https://zenithfr.github.io/web-element-repositories/"
@@ -13,8 +13,8 @@
     {
       "code": "01",
       "slug": "components",
-      "emoji": "🧩",
-      "name": "Component Libraries — Copy-Paste Ready",
+      "emoji": "\ud83e\udde9",
+      "name": "Component Libraries \u2014 Copy-Paste Ready",
       "shortName": "Component Libraries",
       "anchor": "-component-libraries--copy-paste-ready",
       "summary": "Copy-paste & modular UI kits across React, Vue, Svelte, and vanilla stacks.",
@@ -38,7 +38,7 @@
           "name": "Material UI (MUI)",
           "url": "https://mui.com",
           "host": "mui.com",
-          "description": "50+ React Material Design components — the enterprise standard. 99K+ GitHub stars.",
+          "description": "50+ React Material Design components \u2014 the enterprise standard. 99K+ GitHub stars.",
           "pricing": "Fully free",
           "slug": "material-ui-mui",
           "readmePath": "sites/components/material-ui-mui/README.md"
@@ -62,7 +62,7 @@
           "name": "Radix UI",
           "url": "https://radix-ui.com",
           "host": "radix-ui.com",
-          "description": "Unstyled, accessible React primitives — foundation of shadcn. 30+ components.",
+          "description": "Unstyled, accessible React primitives \u2014 foundation of shadcn. 30+ components.",
           "pricing": "Fully free",
           "slug": "radix-ui",
           "readmePath": "sites/components/radix-ui/README.md"
@@ -74,7 +74,7 @@
           "name": "Headless UI",
           "url": "https://headlessui.com",
           "host": "headlessui.com",
-          "description": "Unstyled accessible components by Tailwind Labs — React + Vue. 28.8K+ GitHub stars.",
+          "description": "Unstyled accessible components by Tailwind Labs \u2014 React + Vue. 28.8K+ GitHub stars.",
           "pricing": "Fully free",
           "slug": "headless-ui",
           "readmePath": "sites/components/headless-ui/README.md"
@@ -182,7 +182,7 @@
           "name": "DaisyUI",
           "url": "https://daisyui.com",
           "host": "daisyui.com",
-          "description": "Semantic Tailwind CSS component classes — Tailwind v4 ready, zero JS required. 43K+ stars.",
+          "description": "Semantic Tailwind CSS component classes \u2014 Tailwind v4 ready, zero JS required. 43K+ stars.",
           "pricing": "Fully free",
           "slug": "daisyui",
           "readmePath": "sites/components/daisyui/README.md"
@@ -206,7 +206,7 @@
           "name": "Tremor",
           "url": "https://tremor.so",
           "host": "tremor.so",
-          "description": "React dashboard components — charts, tables, cards",
+          "description": "React dashboard components \u2014 charts, tables, cards",
           "pricing": "Fully free",
           "slug": "tremor",
           "readmePath": "sites/components/tremor/README.md"
@@ -362,7 +362,7 @@
           "name": "UI Snippets",
           "url": "https://ui-snippets.dev",
           "host": "ui-snippets.dev",
-          "description": "Curated UI components — buttons, modals, navbars",
+          "description": "Curated UI components \u2014 buttons, modals, navbars",
           "pricing": "Fully free",
           "slug": "ui-snippets",
           "readmePath": "sites/components/ui-snippets/README.md"
@@ -458,7 +458,7 @@
           "name": "Onsen UI",
           "url": "https://onsen.io",
           "host": "onsen.io",
-          "description": "Mobile app UI components — Material Design + iOS, works with Angular/React/Vue",
+          "description": "Mobile app UI components \u2014 Material Design + iOS, works with Angular/React/Vue",
           "pricing": "Fully free",
           "slug": "onsen-ui",
           "readmePath": "sites/components/onsen-ui/README.md"
@@ -470,7 +470,7 @@
           "name": "Framework7",
           "url": "https://framework7.io",
           "host": "framework7.io",
-          "description": "Full-featured mobile framework — iOS and Material UI components",
+          "description": "Full-featured mobile framework \u2014 iOS and Material UI components",
           "pricing": "Fully free",
           "slug": "framework7",
           "readmePath": "sites/components/framework7/README.md"
@@ -482,7 +482,7 @@
           "name": "Semantic UI React",
           "url": "https://react.semantic-ui.com",
           "host": "react.semantic-ui.com",
-          "description": "React integration of Semantic UI — human-friendly HTML",
+          "description": "React integration of Semantic UI \u2014 human-friendly HTML",
           "pricing": "Fully free",
           "slug": "semantic-ui-react",
           "readmePath": "sites/components/semantic-ui-react/README.md"
@@ -494,7 +494,7 @@
           "name": "ReactStrap",
           "url": "https://reactstrap.github.io",
           "host": "reactstrap.github.io",
-          "description": "Bootstrap 5 React components — no Bootstrap JS dependency",
+          "description": "Bootstrap 5 React components \u2014 no Bootstrap JS dependency",
           "pricing": "Fully free",
           "slug": "reactstrap",
           "readmePath": "sites/components/reactstrap/README.md"
@@ -600,7 +600,7 @@
     {
       "code": "02",
       "slug": "gallery",
-      "emoji": "🎨",
+      "emoji": "\ud83c\udfa8",
       "name": "UI Gallery / Inspiration",
       "shortName": "UI Gallery & Inspiration",
       "anchor": "-ui-gallery--inspiration",
@@ -613,7 +613,7 @@
           "name": "Dribbble",
           "url": "https://dribbble.com",
           "host": "dribbble.com",
-          "description": "Design community with millions of UI shots — searchable by color, tool, and component type",
+          "description": "Design community with millions of UI shots \u2014 searchable by color, tool, and component type",
           "pricing": "Mostly free with few paid",
           "slug": "dribbble",
           "readmePath": "sites/gallery/dribbble/README.md"
@@ -625,7 +625,7 @@
           "name": "Awwwards",
           "url": "https://awwwards.com",
           "host": "awwwards.com",
-          "description": "Web design awards & gallery — industry-judged, filterable by trend, technology, and region",
+          "description": "Web design awards & gallery \u2014 industry-judged, filterable by trend, technology, and region",
           "pricing": "Mostly free with few paid",
           "slug": "awwwards",
           "readmePath": "sites/gallery/awwwards/README.md"
@@ -637,7 +637,7 @@
           "name": "Mobbin",
           "url": "https://mobbin.com",
           "host": "mobbin.com",
-          "description": "Thousands of real mobile app screenshots — filter by pattern, flow, and component",
+          "description": "Thousands of real mobile app screenshots \u2014 filter by pattern, flow, and component",
           "pricing": "Mostly free with few paid",
           "slug": "mobbin",
           "readmePath": "sites/gallery/mobbin/README.md"
@@ -649,7 +649,7 @@
           "name": "Behance",
           "url": "https://behance.net",
           "host": "behance.net",
-          "description": "Adobe's creative network — deep UI/UX portfolios from professional designers worldwide",
+          "description": "Adobe's creative network \u2014 deep UI/UX portfolios from professional designers worldwide",
           "pricing": "Fully free",
           "slug": "behance",
           "readmePath": "sites/gallery/behance/README.md"
@@ -673,7 +673,7 @@
           "name": "Collect UI",
           "url": "https://collectui.com",
           "host": "collectui.com",
-          "description": "Daily UI inspiration from Dribbble — hand-picked and categorized by component type",
+          "description": "Daily UI inspiration from Dribbble \u2014 hand-picked and categorized by component type",
           "pricing": "Fully free",
           "slug": "collect-ui",
           "readmePath": "sites/gallery/collect-ui/README.md"
@@ -685,7 +685,7 @@
           "name": "UI Garage",
           "url": "https://uigarage.net",
           "host": "uigarage.net",
-          "description": "Curated UI screenshots by component — navbars, forms, dashboards, and mobile patterns",
+          "description": "Curated UI screenshots by component \u2014 navbars, forms, dashboards, and mobile patterns",
           "pricing": "Fully free",
           "slug": "ui-garage",
           "readmePath": "sites/gallery/ui-garage/README.md"
@@ -697,7 +697,7 @@
           "name": "Land Book",
           "url": "https://land-book.com",
           "host": "land-book.com",
-          "description": "Landing page showcase — filter by style, color, industry, and find design inspiration",
+          "description": "Landing page showcase \u2014 filter by style, color, industry, and find design inspiration",
           "pricing": "Fully free",
           "slug": "land-book",
           "readmePath": "sites/gallery/land-book/README.md"
@@ -709,7 +709,7 @@
           "name": "Site Inspire",
           "url": "https://siteinspire.com",
           "host": "siteinspire.com",
-          "description": "Curated web design gallery — filterable by type, platform, style, and country",
+          "description": "Curated web design gallery \u2014 filterable by type, platform, style, and country",
           "pricing": "Fully free",
           "slug": "site-inspire",
           "readmePath": "sites/gallery/site-inspire/README.md"
@@ -721,7 +721,7 @@
           "name": "One Page Love",
           "url": "https://onepagelove.com",
           "host": "onepagelove.com",
-          "description": "The one-page website gallery — 9000+ single-page designs to browse and learn from",
+          "description": "The one-page website gallery \u2014 9000+ single-page designs to browse and learn from",
           "pricing": "Fully free",
           "slug": "one-page-love",
           "readmePath": "sites/gallery/one-page-love/README.md"
@@ -745,7 +745,7 @@
           "name": "Calltoidea",
           "url": "https://calltoidea.com",
           "host": "calltoidea.com",
-          "description": "UI ideas organized by component type — registration, dashboards, profiles, and more",
+          "description": "UI ideas organized by component type \u2014 registration, dashboards, profiles, and more",
           "pricing": "Fully free",
           "slug": "calltoidea",
           "readmePath": "sites/gallery/calltoidea/README.md"
@@ -757,7 +757,7 @@
           "name": "Hover States",
           "url": "https://hoverstat.es",
           "host": "hoverstat.es",
-          "description": "Interactive hover state gallery — see real CSS hover implementations in action",
+          "description": "Interactive hover state gallery \u2014 see real CSS hover implementations in action",
           "pricing": "Fully free",
           "slug": "hover-states",
           "readmePath": "sites/gallery/hover-states/README.md"
@@ -769,7 +769,7 @@
           "name": "Pttrns",
           "url": "https://pttrns.com",
           "host": "pttrns.com",
-          "description": "Mobile UI patterns library — organized by screen type, flow, and use case",
+          "description": "Mobile UI patterns library \u2014 organized by screen type, flow, and use case",
           "pricing": "Mostly free with few paid",
           "slug": "pttrns",
           "readmePath": "sites/gallery/pttrns/README.md"
@@ -781,7 +781,7 @@
           "name": "SaaS Pages",
           "url": "https://saaspages.xyz",
           "host": "saaspages.xyz",
-          "description": "Curated SaaS landing page examples — see what works in real production apps",
+          "description": "Curated SaaS landing page examples \u2014 see what works in real production apps",
           "pricing": "Fully free",
           "slug": "saas-pages",
           "readmePath": "sites/gallery/saas-pages/README.md"
@@ -805,7 +805,7 @@
           "name": "Component Gallery",
           "url": "https://component.gallery",
           "host": "component.gallery",
-          "description": "Design system component examples — real components from real companies",
+          "description": "Design system component examples \u2014 real components from real companies",
           "pricing": "Fully free",
           "slug": "component-gallery",
           "readmePath": "sites/gallery/component-gallery/README.md"
@@ -841,7 +841,7 @@
           "name": "HTTPSTER",
           "url": "https://httpster.net",
           "host": "httpster.net",
-          "description": "Raw web design inspiration — unfiltered, no curation bias, just real sites",
+          "description": "Raw web design inspiration \u2014 unfiltered, no curation bias, just real sites",
           "pricing": "Fully free",
           "slug": "httpster",
           "readmePath": "sites/gallery/httpster/README.md"
@@ -853,7 +853,7 @@
           "name": "SaaS Landing Page",
           "url": "https://saaslandingpage.com",
           "host": "saaslandingpage.com",
-          "description": "SaaS landing page examples — real-world marketing page designs",
+          "description": "SaaS landing page examples \u2014 real-world marketing page designs",
           "pricing": "Fully free",
           "slug": "saas-landing-page",
           "readmePath": "sites/gallery/saas-landing-page/README.md"
@@ -865,7 +865,7 @@
           "name": "Minimal Gallery",
           "url": "https://minimal.gallery",
           "host": "minimal.gallery",
-          "description": "Minimal and brutalist web design collection — curated by style",
+          "description": "Minimal and brutalist web design collection \u2014 curated by style",
           "pricing": "Fully free",
           "slug": "minimal-gallery",
           "readmePath": "sites/gallery/minimal-gallery/README.md"
@@ -877,7 +877,7 @@
           "name": "Admire the Web",
           "url": "https://admiretheweb.com",
           "host": "admiretheweb.com",
-          "description": "Curated web design inspiration — clean, award-worthy design showcases",
+          "description": "Curated web design inspiration \u2014 clean, award-worthy design showcases",
           "pricing": "Fully free",
           "slug": "admire-the-web",
           "readmePath": "sites/gallery/admire-the-web/README.md"
@@ -959,7 +959,7 @@
     {
       "code": "03",
       "slug": "buttons",
-      "emoji": "🎯",
+      "emoji": "\ud83c\udfaf",
       "name": "Button Collections",
       "shortName": "Button Collections",
       "anchor": "-button-collections",
@@ -972,7 +972,7 @@
           "name": "CSS Scan Buttons",
           "url": "https://getcssscan.com/css-buttons-examples",
           "host": "getcssscan.com",
-          "description": "CSS button examples — hover any button to see its CSS instantly",
+          "description": "CSS button examples \u2014 hover any button to see its CSS instantly",
           "pricing": "Fully free",
           "slug": "css-scan-buttons",
           "readmePath": "sites/buttons/css-scan-buttons/README.md"
@@ -984,7 +984,7 @@
           "name": "Hover.css",
           "url": "https://ianlunn.github.io/Hover/",
           "host": "ianlunn.github.io",
-          "description": "CSS3 hover effect collection — plug-and-play animations for buttons and links",
+          "description": "CSS3 hover effect collection \u2014 plug-and-play animations for buttons and links",
           "pricing": "Fully free",
           "slug": "hover-css",
           "readmePath": "sites/buttons/hover-css/README.md"
@@ -1008,7 +1008,7 @@
           "name": "Buttons.cool",
           "url": "https://buttons.cool",
           "host": "buttons.cool",
-          "description": "3D button design inspiration — live preview with copy-paste CSS/HTML",
+          "description": "3D button design inspiration \u2014 live preview with copy-paste CSS/HTML",
           "pricing": "Fully free",
           "slug": "buttons-cool",
           "readmePath": "sites/buttons/buttons-cool/README.md"
@@ -1020,7 +1020,7 @@
           "name": "CSS Button Creator",
           "url": "https://cssbuttoncreator.com",
           "host": "cssbuttoncreator.com",
-          "description": "Visual button designer — customize colors, borders, shadows, export CSS",
+          "description": "Visual button designer \u2014 customize colors, borders, shadows, export CSS",
           "pricing": "Fully free",
           "slug": "css-button-creator",
           "readmePath": "sites/buttons/css-button-creator/README.md"
@@ -1090,7 +1090,7 @@
     {
       "code": "04",
       "slug": "icons",
-      "emoji": "🖼️",
+      "emoji": "\ud83d\uddbc\ufe0f",
       "name": "Icon Repositories",
       "shortName": "Icon Repositories",
       "anchor": "%EF%B8%8F-icon-repositories",
@@ -1139,7 +1139,7 @@
           "name": "Heroicons",
           "url": "https://heroicons.com",
           "host": "heroicons.com",
-          "description": "700+ icons by Tailwind Labs, MIT license — clean and consistent",
+          "description": "700+ icons by Tailwind Labs, MIT license \u2014 clean and consistent",
           "pricing": "Fully free",
           "slug": "heroicons",
           "readmePath": "sites/icons/heroicons/README.md"
@@ -1151,7 +1151,7 @@
           "name": "Material Symbols",
           "url": "https://fonts.google.com/icons",
           "host": "fonts.google.com",
-          "description": "Google's 2,500+ variable icons — adjustable weight, fill, grade, size. 54K+ stars.",
+          "description": "Google's 2,500+ variable icons \u2014 adjustable weight, fill, grade, size. 54K+ stars.",
           "pricing": "Fully free",
           "slug": "material-symbols",
           "readmePath": "sites/icons/material-symbols/README.md"
@@ -1425,7 +1425,7 @@
     {
       "code": "05",
       "slug": "colors",
-      "emoji": "🌈",
+      "emoji": "\ud83c\udf08",
       "name": "Color & Gradient Tools",
       "shortName": "Color & Gradient Tools",
       "anchor": "-color--gradient-tools",
@@ -1438,7 +1438,7 @@
           "name": "Coolors",
           "url": "https://coolors.co",
           "host": "coolors.co",
-          "description": "Fast color palette generator — lock colors, check contrast, export for CSS",
+          "description": "Fast color palette generator \u2014 lock colors, check contrast, export for CSS",
           "pricing": "Fully free",
           "slug": "coolors",
           "readmePath": "sites/colors/coolors/README.md"
@@ -1462,7 +1462,7 @@
           "name": "Realtime Colors",
           "url": "https://realtimecolors.com",
           "host": "realtimecolors.com",
-          "description": "Preview color palettes on real UI mockups — see how colors work together",
+          "description": "Preview color palettes on real UI mockups \u2014 see how colors work together",
           "pricing": "Fully free",
           "slug": "realtime-colors",
           "readmePath": "sites/colors/realtime-colors/README.md"
@@ -1474,7 +1474,7 @@
           "name": "Color Hunt",
           "url": "https://colorhunt.co",
           "host": "colorhunt.co",
-          "description": "Color palette collections — trending palettes filterable by mood and popularity",
+          "description": "Color palette collections \u2014 trending palettes filterable by mood and popularity",
           "pricing": "Fully free",
           "slug": "color-hunt",
           "readmePath": "sites/colors/color-hunt/README.md"
@@ -1510,7 +1510,7 @@
           "name": "Gradient Hunt",
           "url": "https://gradienthunt.com",
           "host": "gradienthunt.com",
-          "description": "Thousands of curated gradients — trending, random, and filterable by color",
+          "description": "Thousands of curated gradients \u2014 trending, random, and filterable by color",
           "pricing": "Fully free",
           "slug": "gradient-hunt",
           "readmePath": "sites/colors/gradient-hunt/README.md"
@@ -1534,7 +1534,7 @@
           "name": "CSS Gradient",
           "url": "https://cssgradient.io",
           "host": "cssgradient.io",
-          "description": "Gradient generator with tutorial — linear, radial, and repeating gradient types",
+          "description": "Gradient generator with tutorial \u2014 linear, radial, and repeating gradient types",
           "pricing": "Fully free",
           "slug": "css-gradient",
           "readmePath": "sites/colors/css-gradient/README.md"
@@ -1546,7 +1546,7 @@
           "name": "Mesh Gradient",
           "url": "https://meshgradient.com",
           "host": "meshgradient.com",
-          "description": "Mesh gradient generator — multiple color points, export CSS and SVG",
+          "description": "Mesh gradient generator \u2014 multiple color points, export CSS and SVG",
           "pricing": "Fully free",
           "slug": "mesh-gradient",
           "readmePath": "sites/colors/mesh-gradient/README.md"
@@ -1558,7 +1558,7 @@
           "name": "Grabient",
           "url": "https://grabient.com",
           "host": "grabient.com",
-          "description": "Beautiful gradient combos — drag to reorder, adjust angle, copy CSS",
+          "description": "Beautiful gradient combos \u2014 drag to reorder, adjust angle, copy CSS",
           "pricing": "Fully free",
           "slug": "grabient",
           "readmePath": "sites/colors/grabient/README.md"
@@ -1582,7 +1582,7 @@
           "name": "Colormind",
           "url": "http://colormind.io",
           "host": "colormind.io",
-          "description": "AI color palette generator — learns from photos, movies, and popular art",
+          "description": "AI color palette generator \u2014 learns from photos, movies, and popular art",
           "pricing": "Fully free",
           "slug": "colormind",
           "readmePath": "sites/colors/colormind/README.md"
@@ -1606,7 +1606,7 @@
           "name": "Tailwind Ink",
           "url": "https://tailwind.ink",
           "host": "tailwind.ink",
-          "description": "Color palette explorer for Tailwind CSS — extend your design system visually",
+          "description": "Color palette explorer for Tailwind CSS \u2014 extend your design system visually",
           "pricing": "Fully free",
           "slug": "tailwind-ink",
           "readmePath": "sites/colors/tailwind-ink/README.md"
@@ -1618,7 +1618,7 @@
           "name": "Color.review",
           "url": "https://color.review",
           "host": "color.review",
-          "description": "Test color contrast pairs — see WCAG AA/AAA pass/fail ratings at every size",
+          "description": "Test color contrast pairs \u2014 see WCAG AA/AAA pass/fail ratings at every size",
           "pricing": "Fully free",
           "slug": "color-review",
           "readmePath": "sites/colors/color-review/README.md"
@@ -1640,7 +1640,7 @@
     {
       "code": "06",
       "slug": "spinners",
-      "emoji": "⏳",
+      "emoji": "\u23f3",
       "name": "Loading Spinners & CSS Animations",
       "shortName": "Spinners & CSS Animations",
       "anchor": "-loading-spinners--css-animations",
@@ -1653,7 +1653,7 @@
           "name": "Animate.css",
           "url": "https://animate.style",
           "host": "animate.style",
-          "description": "The classic cross-browser CSS animation library — 100+ utility classes. 83K+ GitHub stars.",
+          "description": "The classic cross-browser CSS animation library \u2014 100+ utility classes. 83K+ GitHub stars.",
           "pricing": "Fully free",
           "slug": "animate-css",
           "readmePath": "sites/spinners/animate-css/README.md"
@@ -1665,7 +1665,7 @@
           "name": "Animista",
           "url": "https://animista.net",
           "host": "animista.net",
-          "description": "CSS animation playground — pick, configure, and export ready-to-use animations",
+          "description": "CSS animation playground \u2014 pick, configure, and export ready-to-use animations",
           "pricing": "Fully free",
           "slug": "animista",
           "readmePath": "sites/spinners/animista/README.md"
@@ -1677,7 +1677,7 @@
           "name": "CSS Loaders",
           "url": "https://cssloaders.github.io",
           "host": "cssloaders.github.io",
-          "description": "400+ pure CSS loading animations — no JavaScript, copy-paste ready",
+          "description": "400+ pure CSS loading animations \u2014 no JavaScript, copy-paste ready",
           "pricing": "Fully free",
           "slug": "css-loaders",
           "readmePath": "sites/spinners/css-loaders/README.md"
@@ -1689,7 +1689,7 @@
           "name": "Loading.io",
           "url": "https://loading.io",
           "host": "loading.io",
-          "description": "Custom loading animations — SVG, CSS, and GIF with built-in visual editor",
+          "description": "Custom loading animations \u2014 SVG, CSS, and GIF with built-in visual editor",
           "pricing": "Paid with free",
           "slug": "loading-io",
           "readmePath": "sites/spinners/loading-io/README.md"
@@ -1713,7 +1713,7 @@
           "name": "CSS Loader",
           "url": "https://css-loaders.com",
           "host": "css-loaders.com",
-          "description": "Pure CSS loading spinners — copy-paste HTML and CSS into your project",
+          "description": "Pure CSS loading spinners \u2014 copy-paste HTML and CSS into your project",
           "pricing": "Fully free",
           "slug": "css-loader",
           "readmePath": "sites/spinners/css-loader/README.md"
@@ -1725,7 +1725,7 @@
           "name": "Spinkit",
           "url": "https://tobiasahlin.com/spinkit/",
           "host": "tobiasahlin.com",
-          "description": "Simple CSS spinner collection — 12 minimal animation styles, easy to customize",
+          "description": "Simple CSS spinner collection \u2014 12 minimal animation styles, easy to customize",
           "pricing": "Fully free",
           "slug": "spinkit",
           "readmePath": "sites/spinners/spinkit/README.md"
@@ -1737,7 +1737,7 @@
           "name": "Keyframes.app",
           "url": "https://keyframes.app",
           "host": "keyframes.app",
-          "description": "Visual CSS animation editor — create and export keyframes with a GUI",
+          "description": "Visual CSS animation editor \u2014 create and export keyframes with a GUI",
           "pricing": "Fully free",
           "slug": "keyframes-app",
           "readmePath": "sites/spinners/keyframes-app/README.md"
@@ -1749,7 +1749,7 @@
           "name": "CSS Wand",
           "url": "https://www.csswand.dev",
           "host": "csswand.dev",
-          "description": "Curated CSS box shadows — browse beautiful shadows and copy the code",
+          "description": "Curated CSS box shadows \u2014 browse beautiful shadows and copy the code",
           "pricing": "Fully free",
           "slug": "css-wand",
           "readmePath": "sites/spinners/css-wand/README.md"
@@ -1773,7 +1773,7 @@
           "name": "Magic Animations",
           "url": "https://www.minimamente.com/project/magic/",
           "host": "minimamente.com",
-          "description": "70+ CSS3 animation effects — one-class animations for any HTML element",
+          "description": "70+ CSS3 animation effects \u2014 one-class animations for any HTML element",
           "pricing": "Fully free",
           "slug": "magic-animations",
           "readmePath": "sites/spinners/magic-animations/README.md"
@@ -1795,7 +1795,7 @@
     {
       "code": "07",
       "slug": "tailwind",
-      "emoji": "🟣",
+      "emoji": "\ud83d\udfe3",
       "name": "Tailwind-Specific Libraries",
       "shortName": "Tailwind-Specific Libraries",
       "anchor": "-tailwind-specific-libraries",
@@ -1844,7 +1844,7 @@
           "name": "Windmill Dashboard",
           "url": "https://windmill-dashboard.vercel.app",
           "host": "windmill-dashboard.vercel.app",
-          "description": "Open-source Tailwind CSS dashboard — charts, tables, and form components",
+          "description": "Open-source Tailwind CSS dashboard \u2014 charts, tables, and form components",
           "pricing": "Fully free",
           "slug": "windmill-dashboard",
           "readmePath": "sites/tailwind/windmill-dashboard/README.md"
@@ -1950,7 +1950,7 @@
     {
       "code": "08",
       "slug": "snippets",
-      "emoji": "📝",
+      "emoji": "\ud83d\udcdd",
       "name": "Code Snippet Collections",
       "shortName": "Code Snippet Collections",
       "anchor": "-code-snippet-collections",
@@ -1963,7 +1963,7 @@
           "name": "CodePen",
           "url": "https://codepen.io",
           "host": "codepen.io",
-          "description": "Social development environment — millions of front-end pens searchable by tech",
+          "description": "Social development environment \u2014 millions of front-end pens searchable by tech",
           "pricing": "Fully free",
           "slug": "codepen",
           "readmePath": "sites/snippets/codepen/README.md"
@@ -1975,7 +1975,7 @@
           "name": "CSS-Tricks Snippets",
           "url": "https://css-tricks.com/snippets/",
           "host": "css-tricks.com",
-          "description": "The definitive CSS reference — battle-tested tips, tricks, and patterns",
+          "description": "The definitive CSS reference \u2014 battle-tested tips, tricks, and patterns",
           "pricing": "Fully free",
           "slug": "css-tricks-snippets",
           "readmePath": "sites/snippets/css-tricks-snippets/README.md"
@@ -2011,7 +2011,7 @@
           "name": "30 Seconds of Code",
           "url": "https://30secondsofcode.org",
           "host": "30secondsofcode.org",
-          "description": "Bite-sized code snippets for CSS, JS, React, and Python — learn by example",
+          "description": "Bite-sized code snippets for CSS, JS, React, and Python \u2014 learn by example",
           "pricing": "Fully free",
           "slug": "30-seconds-of-code",
           "readmePath": "sites/snippets/30-seconds-of-code/README.md"
@@ -2023,7 +2023,7 @@
           "name": "CodeSandbox",
           "url": "https://codesandbox.io",
           "host": "codesandbox.io",
-          "description": "Online IDE with community templates — explore and fork front-end projects",
+          "description": "Online IDE with community templates \u2014 explore and fork front-end projects",
           "pricing": "Paid with free",
           "slug": "codesandbox",
           "readmePath": "sites/snippets/codesandbox/README.md"
@@ -2047,7 +2047,7 @@
           "name": "CSS Scan",
           "url": "https://getcssscan.com",
           "host": "getcssscan.com",
-          "description": "Curated CSS examples — hover any element to see exactly how it's styled",
+          "description": "Curated CSS examples \u2014 hover any element to see exactly how it's styled",
           "pricing": "Fully free",
           "slug": "css-scan",
           "readmePath": "sites/snippets/css-scan/README.md"
@@ -2059,7 +2059,7 @@
           "name": "CSS Reference",
           "url": "https://cssreference.io",
           "host": "cssreference.io",
-          "description": "Interactive visual reference — click any CSS property to see a live demo",
+          "description": "Interactive visual reference \u2014 click any CSS property to see a live demo",
           "pricing": "Fully free",
           "slug": "css-reference",
           "readmePath": "sites/snippets/css-reference/README.md"
@@ -2083,7 +2083,7 @@
           "name": "OverAPI",
           "url": "https://overapi.com",
           "host": "overapi.com",
-          "description": "Comprehensive programming cheat sheets — every web API and language reference",
+          "description": "Comprehensive programming cheat sheets \u2014 every web API and language reference",
           "pricing": "Fully free",
           "slug": "overapi",
           "readmePath": "sites/snippets/overapi/README.md"
@@ -2095,7 +2095,7 @@
           "name": "QuickRef.ME",
           "url": "https://quickref.me",
           "host": "quickref.me",
-          "description": "Quick reference cheatsheets — CSS, JS, React, Tailwind, Git, and more",
+          "description": "Quick reference cheatsheets \u2014 CSS, JS, React, Tailwind, Git, and more",
           "pricing": "Fully free",
           "slug": "quickref-me",
           "readmePath": "sites/snippets/quickref-me/README.md"
@@ -2117,7 +2117,7 @@
     {
       "code": "09",
       "slug": "layout",
-      "emoji": "📐",
+      "emoji": "\ud83d\udcd0",
       "name": "Layout, Grid & Shape Tools",
       "shortName": "Layout, Grid & Shape Tools",
       "anchor": "-layout-grid--shape-tools",
@@ -2130,7 +2130,7 @@
           "name": "Clippy",
           "url": "https://bennettfeely.com/clippy/",
           "host": "bennettfeely.com",
-          "description": "CSS clip-path maker — the best CSS generator UX, see shapes live",
+          "description": "CSS clip-path maker \u2014 the best CSS generator UX, see shapes live",
           "pricing": "Fully free",
           "slug": "clippy",
           "readmePath": "sites/layout/clippy/README.md"
@@ -2142,7 +2142,7 @@
           "name": "Grid by Example",
           "url": "https://gridbyexample.com",
           "host": "gridbyexample.com",
-          "description": "CSS Grid patterns — Rachel Andrew's authoritative resource",
+          "description": "CSS Grid patterns \u2014 Rachel Andrew's authoritative resource",
           "pricing": "Fully free",
           "slug": "grid-by-example",
           "readmePath": "sites/layout/grid-by-example/README.md"
@@ -2154,7 +2154,7 @@
           "name": "Fancy Border Radius",
           "url": "https://9elements.github.io/fancy-border-radius/",
           "host": "9elements.github.io",
-          "description": "Organic shape generator — unique card and button shapes",
+          "description": "Organic shape generator \u2014 unique card and button shapes",
           "pricing": "Fully free",
           "slug": "fancy-border-radius",
           "readmePath": "sites/layout/fancy-border-radius/README.md"
@@ -2166,7 +2166,7 @@
           "name": "Layoutit!",
           "url": "https://layoutit.com",
           "host": "layoutit.com",
-          "description": "Interactive Grid builder — visual CSS Grid generation",
+          "description": "Interactive Grid builder \u2014 visual CSS Grid generation",
           "pricing": "Fully free",
           "slug": "layoutit",
           "readmePath": "sites/layout/layoutit/README.md"
@@ -2214,7 +2214,7 @@
           "name": "Gridlover",
           "url": "https://gridlover.net",
           "host": "gridlover.net",
-          "description": "Modular typography scale — visual grid system calculator with CSS export",
+          "description": "Modular typography scale \u2014 visual grid system calculator with CSS export",
           "pricing": "Fully free",
           "slug": "gridlover",
           "readmePath": "sites/layout/gridlover/README.md"
@@ -2238,7 +2238,7 @@
           "name": "The Shapes of CSS",
           "url": "https://css-tricks.com/the-shapes-of-css/",
           "host": "css-tricks.com",
-          "description": "Pure CSS shapes reference — triangles, circles, polygons, and more",
+          "description": "Pure CSS shapes reference \u2014 triangles, circles, polygons, and more",
           "pricing": "Fully free",
           "slug": "the-shapes-of-css",
           "readmePath": "sites/layout/the-shapes-of-css/README.md"
@@ -2272,7 +2272,7 @@
     {
       "code": "10",
       "slug": "forms",
-      "emoji": "🖌️",
+      "emoji": "\ud83d\udd8c\ufe0f",
       "name": "Form Components & Input Libraries",
       "shortName": "Form & Input Libraries",
       "anchor": "%EF%B8%8F-form-components--input-libraries",
@@ -2285,7 +2285,7 @@
           "name": "React Select",
           "url": "https://react-select.com",
           "host": "react-select.com",
-          "description": "The popular accessible React select — searchable, async, multi-select. 28K+ stars.",
+          "description": "The popular accessible React select \u2014 searchable, async, multi-select. 28K+ stars.",
           "pricing": "Fully free",
           "slug": "react-select",
           "readmePath": "sites/forms/react-select/README.md"
@@ -2309,7 +2309,7 @@
           "name": "Tom Select",
           "url": "https://tom-select.js.org",
           "host": "tom-select.js.org",
-          "description": "Lightweight 20KB select/combobox — no dependencies, fully accessible",
+          "description": "Lightweight 20KB select/combobox \u2014 no dependencies, fully accessible",
           "pricing": "Fully free",
           "slug": "tom-select",
           "readmePath": "sites/forms/tom-select/README.md"
@@ -2321,7 +2321,7 @@
           "name": "Choices.js",
           "url": "https://choices-js.github.io/Choices/",
           "host": "choices-js.github.io",
-          "description": "Customizable select/input library — search, tagging, accessible",
+          "description": "Customizable select/input library \u2014 search, tagging, accessible",
           "pricing": "Fully free",
           "slug": "choices-js",
           "readmePath": "sites/forms/choices-js/README.md"
@@ -2333,7 +2333,7 @@
           "name": "Pickr (Color Picker)",
           "url": "https://simonwep.github.io/pickr/",
           "host": "simonwep.github.io",
-          "description": "Lightweight color picker component — multiple color format support",
+          "description": "Lightweight color picker component \u2014 multiple color format support",
           "pricing": "Fully free",
           "slug": "pickr-color-picker",
           "readmePath": "sites/forms/pickr-color-picker/README.md"
@@ -2345,7 +2345,7 @@
           "name": "CSS Scan Checkboxes",
           "url": "https://getcssscan.com/css-checkboxes-examples",
           "host": "getcssscan.com",
-          "description": "Beautiful checkbox designs — hover to see the exact CSS code instantly",
+          "description": "Beautiful checkbox designs \u2014 hover to see the exact CSS code instantly",
           "pricing": "Fully free",
           "slug": "css-scan-checkboxes",
           "readmePath": "sites/forms/css-scan-checkboxes/README.md"
@@ -2357,7 +2357,7 @@
           "name": "Range Slider",
           "url": "https://rangeslider.js.org",
           "host": "rangeslider.js.org",
-          "description": "Range slider UI examples — customizable, accessible, cross-browser",
+          "description": "Range slider UI examples \u2014 customizable, accessible, cross-browser",
           "pricing": "Fully free",
           "slug": "range-slider",
           "readmePath": "sites/forms/range-slider/README.md"
@@ -2369,7 +2369,7 @@
           "name": "Vue Select",
           "url": "https://vue-select.org",
           "host": "vue-select.org",
-          "description": "Feature-rich Vue.js select — searchable, multi-select, async options",
+          "description": "Feature-rich Vue.js select \u2014 searchable, multi-select, async options",
           "pricing": "Fully free",
           "slug": "vue-select",
           "readmePath": "sites/forms/vue-select/README.md"
@@ -2405,7 +2405,7 @@
           "name": "cmdk",
           "url": "https://cmdk.paco.me",
           "host": "cmdk.paco.me",
-          "description": "Fast, unstyled command palette (⌘K) and combobox primitive for React. 13.2K+ stars.",
+          "description": "Fast, unstyled command palette (\u2318K) and combobox primitive for React. 13.2K+ stars.",
           "pricing": "Fully free",
           "slug": "cmdk",
           "readmePath": "sites/forms/cmdk/README.md"
@@ -2463,7 +2463,7 @@
     {
       "code": "11",
       "slug": "typography",
-      "emoji": "🔤",
+      "emoji": "\ud83d\udd24",
       "name": "Typography & Font Resources",
       "shortName": "Typography & Fonts",
       "anchor": "-typography--font-resources",
@@ -2476,7 +2476,7 @@
           "name": "Google Fonts",
           "url": "https://fonts.google.com",
           "host": "fonts.google.com",
-          "description": "Largest free font library — 1500+ families, variable fonts, open-source",
+          "description": "Largest free font library \u2014 1500+ families, variable fonts, open-source",
           "pricing": "Fully free",
           "slug": "google-fonts",
           "readmePath": "sites/typography/google-fonts/README.md"
@@ -2488,7 +2488,7 @@
           "name": "Fontsource",
           "url": "https://fontsource.org",
           "host": "fontsource.org",
-          "description": "Self-host alternative to Google Fonts — npm-installable, tree-shakeable",
+          "description": "Self-host alternative to Google Fonts \u2014 npm-installable, tree-shakeable",
           "pricing": "Fully free",
           "slug": "fontsource",
           "readmePath": "sites/typography/fontsource/README.md"
@@ -2500,7 +2500,7 @@
           "name": "Fonts In Use",
           "url": "https://fontsinuse.com",
           "host": "fontsinuse.com",
-          "description": "Real-world typography examples — search by typeface, industry, or format",
+          "description": "Real-world typography examples \u2014 search by typeface, industry, or format",
           "pricing": "Fully free",
           "slug": "fonts-in-use",
           "readmePath": "sites/typography/fonts-in-use/README.md"
@@ -2512,7 +2512,7 @@
           "name": "Fontshare",
           "url": "https://www.fontshare.com",
           "host": "fontshare.com",
-          "description": "Free fonts for designers by ITF — quality typefaces with commercial licenses",
+          "description": "Free fonts for designers by ITF \u2014 quality typefaces with commercial licenses",
           "pricing": "Fully free",
           "slug": "fontshare",
           "readmePath": "sites/typography/fontshare/README.md"
@@ -2524,7 +2524,7 @@
           "name": "Font Pair",
           "url": "https://fontpair.co",
           "host": "fontpair.co",
-          "description": "Perfect font combination finder — preview Google Fonts together in context",
+          "description": "Perfect font combination finder \u2014 preview Google Fonts together in context",
           "pricing": "Fully free",
           "slug": "font-pair",
           "readmePath": "sites/typography/font-pair/README.md"
@@ -2536,7 +2536,7 @@
           "name": "Type Scale",
           "url": "https://typescale.com",
           "host": "typescale.com",
-          "description": "Visual type scale calculator — create responsive typography systems",
+          "description": "Visual type scale calculator \u2014 create responsive typography systems",
           "pricing": "Fully free",
           "slug": "type-scale",
           "readmePath": "sites/typography/type-scale/README.md"
@@ -2548,7 +2548,7 @@
           "name": "Fontjoy",
           "url": "https://fontjoy.com",
           "host": "fontjoy.com",
-          "description": "AI-powered font pairing — one-click to generate harmonious font combinations",
+          "description": "AI-powered font pairing \u2014 one-click to generate harmonious font combinations",
           "pricing": "Fully free",
           "slug": "fontjoy",
           "readmePath": "sites/typography/fontjoy/README.md"
@@ -2584,7 +2584,7 @@
           "name": "Collletttivo",
           "url": "https://www.collletttivo.it",
           "host": "collletttivo.it",
-          "description": "Open-source type foundry — experimental, high-quality free fonts",
+          "description": "Open-source type foundry \u2014 experimental, high-quality free fonts",
           "pricing": "Fully free",
           "slug": "collletttivo",
           "readmePath": "sites/typography/collletttivo/README.md"
@@ -2596,7 +2596,7 @@
           "name": "Font Library",
           "url": "https://fontlibrary.org",
           "host": "fontlibrary.org",
-          "description": "Open-source font catalog — 1,000+ freely licensed typefaces",
+          "description": "Open-source font catalog \u2014 1,000+ freely licensed typefaces",
           "pricing": "Fully free",
           "slug": "font-library",
           "readmePath": "sites/typography/font-library/README.md"
@@ -2654,7 +2654,7 @@
     {
       "code": "12",
       "slug": "a11y",
-      "emoji": "🔍",
+      "emoji": "\ud83d\udd0d",
       "name": "Accessibility (A11Y) Tools & Resources",
       "shortName": "Accessibility (A11Y) Tools",
       "anchor": "-accessibility-a11y-tools--resources",
@@ -2667,7 +2667,7 @@
           "name": "axe DevTools",
           "url": "https://www.deque.com/axe/",
           "host": "deque.com",
-          "description": "Browser extension for automated accessibility testing — industry-standard, detailed reports",
+          "description": "Browser extension for automated accessibility testing \u2014 industry-standard, detailed reports",
           "pricing": "Mostly free with few paid",
           "slug": "axe-devtools",
           "readmePath": "sites/a11y/axe-devtools/README.md"
@@ -2679,7 +2679,7 @@
           "name": "Lighthouse",
           "url": "https://developer.chrome.com/docs/lighthouse",
           "host": "developer.chrome.com",
-          "description": "Chrome DevTools built-in audit — accessibility, performance, SEO, best practices",
+          "description": "Chrome DevTools built-in audit \u2014 accessibility, performance, SEO, best practices",
           "pricing": "Fully free",
           "slug": "lighthouse",
           "readmePath": "sites/a11y/lighthouse/README.md"
@@ -2691,7 +2691,7 @@
           "name": "WAVE",
           "url": "https://wave.webaim.org",
           "host": "wave.webaim.org",
-          "description": "Web accessibility evaluation tool — visual feedback for accessibility errors on any page",
+          "description": "Web accessibility evaluation tool \u2014 visual feedback for accessibility errors on any page",
           "pricing": "Fully free",
           "slug": "wave",
           "readmePath": "sites/a11y/wave/README.md"
@@ -2703,7 +2703,7 @@
           "name": "WebAIM",
           "url": "https://webaim.org",
           "host": "webaim.org",
-          "description": "Web accessibility expertise — articles, contrast checker, screen reader simulation",
+          "description": "Web accessibility expertise \u2014 articles, contrast checker, screen reader simulation",
           "pricing": "Fully free",
           "slug": "webaim",
           "readmePath": "sites/a11y/webaim/README.md"
@@ -2715,7 +2715,7 @@
           "name": "The A11Y Project",
           "url": "https://www.a11yproject.com",
           "host": "a11yproject.com",
-          "description": "Community-driven accessibility resource — patterns, checklists, testing guides",
+          "description": "Community-driven accessibility resource \u2014 patterns, checklists, testing guides",
           "pricing": "Fully free",
           "slug": "the-a11y-project",
           "readmePath": "sites/a11y/the-a11y-project/README.md"
@@ -2727,7 +2727,7 @@
           "name": "Pa11y",
           "url": "https://pa11y.org",
           "host": "pa11y.org",
-          "description": "Automated accessibility testing toolkit — runs in CI pipelines, JSON/HTML reporting",
+          "description": "Automated accessibility testing toolkit \u2014 runs in CI pipelines, JSON/HTML reporting",
           "pricing": "Fully free",
           "slug": "pa11y",
           "readmePath": "sites/a11y/pa11y/README.md"
@@ -2739,7 +2739,7 @@
           "name": "Accessible Colors",
           "url": "https://accessible-colors.com",
           "host": "accessible-colors.com",
-          "description": "WCAG color contrast checker — find accessible foreground/background combinations",
+          "description": "WCAG color contrast checker \u2014 find accessible foreground/background combinations",
           "pricing": "Fully free",
           "slug": "accessible-colors",
           "readmePath": "sites/a11y/accessible-colors/README.md"
@@ -2751,7 +2751,7 @@
           "name": "Stark",
           "url": "https://www.getstark.co",
           "host": "getstark.co",
-          "description": "Accessibility toolkit for designers — contrast, vision simulation, focus order overlay",
+          "description": "Accessibility toolkit for designers \u2014 contrast, vision simulation, focus order overlay",
           "pricing": "Paid with free",
           "slug": "stark",
           "readmePath": "sites/a11y/stark/README.md"
@@ -2763,7 +2763,7 @@
           "name": "Inclusive Components",
           "url": "https://inclusive-components.design",
           "host": "inclusive-components.design",
-          "description": "Design patterns for accessible web — real-world, accessible UI building guides",
+          "description": "Design patterns for accessible web \u2014 real-world, accessible UI building guides",
           "pricing": "Fully free",
           "slug": "inclusive-components",
           "readmePath": "sites/a11y/inclusive-components/README.md"
@@ -2775,7 +2775,7 @@
           "name": "Accessibility Insights",
           "url": "https://accessibilityinsights.io",
           "host": "accessibilityinsights.io",
-          "description": "Microsoft's accessibility tool — fast-pass and assessment modes",
+          "description": "Microsoft's accessibility tool \u2014 fast-pass and assessment modes",
           "pricing": "Fully free",
           "slug": "accessibility-insights",
           "readmePath": "sites/a11y/accessibility-insights/README.md"
@@ -2787,7 +2787,7 @@
           "name": "W3C Markup Validator",
           "url": "https://validator.w3.org",
           "host": "validator.w3.org",
-          "description": "Official W3C HTML validation — catch structural issues that affect accessibility",
+          "description": "Official W3C HTML validation \u2014 catch structural issues that affect accessibility",
           "pricing": "Fully free",
           "slug": "w3c-markup-validator",
           "readmePath": "sites/a11y/w3c-markup-validator/README.md"
@@ -2799,7 +2799,7 @@
           "name": "Stark for Figma",
           "url": "https://www.figma.com/community/plugin/732603254453395948/stark-contrast-accessibility-ai-checker",
           "host": "figma.com",
-          "description": "Accessibility plugin for Figma — contrast, alt-text, color-blind simulation",
+          "description": "Accessibility plugin for Figma \u2014 contrast, alt-text, color-blind simulation",
           "pricing": "Paid with free",
           "slug": "stark-for-figma",
           "readmePath": "sites/a11y/stark-for-figma/README.md"
@@ -2811,7 +2811,7 @@
           "name": "WAI-ARIA Authoring Practices",
           "url": "https://www.w3.org/WAI/ARIA/apg/",
           "host": "w3.org",
-          "description": "W3C's official guide for accessible interactive widgets — patterns and code examples",
+          "description": "W3C's official guide for accessible interactive widgets \u2014 patterns and code examples",
           "pricing": "Fully free",
           "slug": "wai-aria-authoring-practices",
           "readmePath": "sites/a11y/wai-aria-authoring-practices/README.md"
@@ -2823,7 +2823,7 @@
           "name": "NoCoffee Vision Simulator",
           "url": "https://accessgarage.wordpress.com",
           "host": "accessgarage.wordpress.com",
-          "description": "Chrome extension that simulates visual impairments — see your site through others' eyes",
+          "description": "Chrome extension that simulates visual impairments \u2014 see your site through others' eyes",
           "pricing": "Fully free",
           "slug": "nocoffee-vision-simulator",
           "readmePath": "sites/a11y/nocoffee-vision-simulator/README.md"
@@ -2835,7 +2835,7 @@
           "name": "A11y Coffee",
           "url": "https://a11y.coffee",
           "host": "a11y.coffee",
-          "description": "Light, practical accessibility guidelines — quick summaries of WCAG requirements",
+          "description": "Light, practical accessibility guidelines \u2014 quick summaries of WCAG requirements",
           "pricing": "Fully free",
           "slug": "a11y-coffee",
           "readmePath": "sites/a11y/a11y-coffee/README.md"
@@ -2869,7 +2869,7 @@
     {
       "code": "13",
       "slug": "templates",
-      "emoji": "📋",
+      "emoji": "\ud83d\udccb",
       "name": "Design Patterns & Template Galleries",
       "shortName": "Patterns & Templates",
       "anchor": "-design-patterns--template-galleries",
@@ -2882,7 +2882,7 @@
           "name": "HTML5 UP",
           "url": "https://html5up.net",
           "host": "html5up.net",
-          "description": "Responsive HTML5/CSS3 site templates — clean, modern, completely free",
+          "description": "Responsive HTML5/CSS3 site templates \u2014 clean, modern, completely free",
           "pricing": "Fully free",
           "slug": "html5-up",
           "readmePath": "sites/templates/html5-up/README.md"
@@ -2894,7 +2894,7 @@
           "name": "Creative Tim",
           "url": "https://www.creative-tim.com",
           "host": "creative-tim.com",
-          "description": "Dashboard and UI templates — Bootstrap, Material UI, Tailwind CSS",
+          "description": "Dashboard and UI templates \u2014 Bootstrap, Material UI, Tailwind CSS",
           "pricing": "Paid with free",
           "slug": "creative-tim",
           "readmePath": "sites/templates/creative-tim/README.md"
@@ -2906,7 +2906,7 @@
           "name": "Cruip",
           "url": "https://cruip.com",
           "host": "cruip.com",
-          "description": "Premium landing page templates — built with Tailwind, React, Vue, Next.js",
+          "description": "Premium landing page templates \u2014 built with Tailwind, React, Vue, Next.js",
           "pricing": "Fully paid or mostly paid",
           "slug": "cruip",
           "readmePath": "sites/templates/cruip/README.md"
@@ -2918,7 +2918,7 @@
           "name": "Start Bootstrap",
           "url": "https://startbootstrap.com",
           "host": "startbootstrap.com",
-          "description": "Free Bootstrap templates and themes — ready-to-use, MIT licensed",
+          "description": "Free Bootstrap templates and themes \u2014 ready-to-use, MIT licensed",
           "pricing": "Fully free",
           "slug": "start-bootstrap",
           "readmePath": "sites/templates/start-bootstrap/README.md"
@@ -2930,7 +2930,7 @@
           "name": "Colorlib",
           "url": "https://colorlib.com",
           "host": "colorlib.com",
-          "description": "Free blog and website templates — premium design, WordPress + HTML available",
+          "description": "Free blog and website templates \u2014 premium design, WordPress + HTML available",
           "pricing": "Mostly free with few paid",
           "slug": "colorlib",
           "readmePath": "sites/templates/colorlib/README.md"
@@ -2942,7 +2942,7 @@
           "name": "Templated",
           "url": "https://templated.co",
           "host": "templated.co",
-          "description": "Free CSS/HTML5 website templates — CC0 license, fully responsive design",
+          "description": "Free CSS/HTML5 website templates \u2014 CC0 license, fully responsive design",
           "pricing": "Fully free",
           "slug": "templated",
           "readmePath": "sites/templates/templated/README.md"
@@ -2954,7 +2954,7 @@
           "name": "BootstrapMade",
           "url": "https://bootstrapmade.com",
           "host": "bootstrapmade.com",
-          "description": "Professional Bootstrap templates — free and premium, clean modern design",
+          "description": "Professional Bootstrap templates \u2014 free and premium, clean modern design",
           "pricing": "Mostly free with few paid",
           "slug": "bootstrapmade",
           "readmePath": "sites/templates/bootstrapmade/README.md"
@@ -2966,7 +2966,7 @@
           "name": "ThemeWagon",
           "url": "https://themewagon.com",
           "host": "themewagon.com",
-          "description": "Free and premium templates — Bootstrap, Tailwind, and HTML5 builds",
+          "description": "Free and premium templates \u2014 Bootstrap, Tailwind, and HTML5 builds",
           "pricing": "Mostly free with few paid",
           "slug": "themewagon",
           "readmePath": "sites/templates/themewagon/README.md"
@@ -2978,7 +2978,7 @@
           "name": "UI Patterns",
           "url": "https://ui-patterns.com",
           "host": "ui-patterns.com",
-          "description": "Database of UI design patterns — real examples from production applications",
+          "description": "Database of UI design patterns \u2014 real examples from production applications",
           "pricing": "Fully free",
           "slug": "ui-patterns",
           "readmePath": "sites/templates/ui-patterns/README.md"
@@ -2990,7 +2990,7 @@
           "name": "Tooplate",
           "url": "https://www.tooplate.com",
           "host": "tooplate.com",
-          "description": "Free HTML/CSS templates — clean, modern design, easy to customize",
+          "description": "Free HTML/CSS templates \u2014 clean, modern design, easy to customize",
           "pricing": "Fully free",
           "slug": "tooplate",
           "readmePath": "sites/templates/tooplate/README.md"
@@ -3002,7 +3002,7 @@
           "name": "TemplateMo",
           "url": "https://templatemo.com",
           "host": "templatemo.com",
-          "description": "500+ free HTML CSS website templates — searchable, categorized by use case and style",
+          "description": "500+ free HTML CSS website templates \u2014 searchable, categorized by use case and style",
           "pricing": "Fully free",
           "slug": "templatemo",
           "readmePath": "sites/templates/templatemo/README.md"
@@ -3014,7 +3014,7 @@
           "name": "StyleShout",
           "url": "https://www.styleshout.com",
           "host": "styleshout.com",
-          "description": "Free HTML5 website templates — responsive, modern designs for creative professionals",
+          "description": "Free HTML5 website templates \u2014 responsive, modern designs for creative professionals",
           "pricing": "Fully free",
           "slug": "styleshout",
           "readmePath": "sites/templates/styleshout/README.md"
@@ -3024,7 +3024,7 @@
     {
       "code": "14",
       "slug": "generators",
-      "emoji": "✨",
+      "emoji": "\u2728",
       "name": "Specialized & Niche Generators",
       "shortName": "CSS & SVG Generators",
       "anchor": "-specialized--niche-generators",
@@ -3037,7 +3037,7 @@
           "name": "CSS Doodle",
           "url": "https://css-doodle.com",
           "host": "css-doodle.com",
-          "description": "Web component for CSS generative art — create patterns with CSS syntax. 6K+ stars.",
+          "description": "Web component for CSS generative art \u2014 create patterns with CSS syntax. 6K+ stars.",
           "pricing": "Fully free",
           "slug": "css-doodle",
           "readmePath": "sites/generators/css-doodle/README.md"
@@ -3049,7 +3049,7 @@
           "name": "Omatsuri",
           "url": "https://omatsuri.app",
           "host": "omatsuri.app",
-          "description": "Front-end tools collection — CSS generators, color pickers, and utilities",
+          "description": "Front-end tools collection \u2014 CSS generators, color pickers, and utilities",
           "pricing": "Fully free",
           "slug": "omatsuri",
           "readmePath": "sites/generators/omatsuri/README.md"
@@ -3061,7 +3061,7 @@
           "name": "Hero Patterns",
           "url": "https://heropatterns.com",
           "host": "heropatterns.com",
-          "description": "Repeatable SVG background pattern generator — customize colors and scale",
+          "description": "Repeatable SVG background pattern generator \u2014 customize colors and scale",
           "pricing": "Fully free",
           "slug": "hero-patterns",
           "readmePath": "sites/generators/hero-patterns/README.md"
@@ -3097,7 +3097,7 @@
           "name": "Shape Divider",
           "url": "https://www.shapedivider.app",
           "host": "shapedivider.app",
-          "description": "100+ SVG shape dividers for section separators — customize and export",
+          "description": "100+ SVG shape dividers for section separators \u2014 customize and export",
           "pricing": "Fully free",
           "slug": "shape-divider",
           "readmePath": "sites/generators/shape-divider/README.md"
@@ -3109,7 +3109,7 @@
           "name": "Pattern Pad",
           "url": "https://patternpad.com",
           "host": "patternpad.com",
-          "description": "Drag-and-drop seamless SVG pattern maker — design and export",
+          "description": "Drag-and-drop seamless SVG pattern maker \u2014 design and export",
           "pricing": "Fully free",
           "slug": "pattern-pad",
           "readmePath": "sites/generators/pattern-pad/README.md"
@@ -3121,7 +3121,7 @@
           "name": "Pattern CSS",
           "url": "https://bansal.io/pattern-css",
           "host": "bansal.io",
-          "description": "CSS-only background patterns — fill HTML with patterns, no images needed",
+          "description": "CSS-only background patterns \u2014 fill HTML with patterns, no images needed",
           "pricing": "Fully free",
           "slug": "pattern-css",
           "readmePath": "sites/generators/pattern-css/README.md"
@@ -3133,7 +3133,7 @@
           "name": "Scrollbar.app",
           "url": "https://scrollbar.app",
           "host": "scrollbar.app",
-          "description": "Visual scrollbar designer — create custom scrollbars and export CSS",
+          "description": "Visual scrollbar designer \u2014 create custom scrollbars and export CSS",
           "pricing": "Fully free",
           "slug": "scrollbar-app",
           "readmePath": "sites/generators/scrollbar-app/README.md"
@@ -3145,7 +3145,7 @@
           "name": "Pixel Art to CSS",
           "url": "https://pixelartcss.com",
           "host": "pixelartcss.com",
-          "description": "Turn pixel art into CSS box-shadow — create pixel images with pure CSS",
+          "description": "Turn pixel art into CSS box-shadow \u2014 create pixel images with pure CSS",
           "pricing": "Fully free",
           "slug": "pixel-art-to-css",
           "readmePath": "sites/generators/pixel-art-to-css/README.md"
@@ -3203,7 +3203,7 @@
     {
       "code": "15",
       "slug": "media",
-      "emoji": "🖼️",
+      "emoji": "\ud83d\uddbc\ufe0f",
       "name": "Image, Media & Lightbox Tools",
       "shortName": "Image, Media & Lightboxes",
       "anchor": "%EF%B8%8F-image-media--lightbox-tools",
@@ -3228,7 +3228,7 @@
           "name": "Squoosh",
           "url": "https://squoosh.app",
           "host": "squoosh.app",
-          "description": "Image compression in the browser by Google — codec comparison, batch processing",
+          "description": "Image compression in the browser by Google \u2014 codec comparison, batch processing",
           "pricing": "Fully free",
           "slug": "squoosh",
           "readmePath": "sites/media/squoosh/README.md"
@@ -3240,7 +3240,7 @@
           "name": "TinyPNG",
           "url": "https://tinypng.com",
           "host": "tinypng.com",
-          "description": "Smart PNG/JPEG compression — preserves transparency, reduces file size significantly",
+          "description": "Smart PNG/JPEG compression \u2014 preserves transparency, reduces file size significantly",
           "pricing": "Paid with free",
           "slug": "tinypng",
           "readmePath": "sites/media/tinypng/README.md"
@@ -3252,7 +3252,7 @@
           "name": "lazysizes",
           "url": "https://github.com/aFarkas/lazysizes",
           "host": "github.com",
-          "description": "SEO-friendly lazy loader for images and iframes — high-performance, auto-init. 18K+ stars.",
+          "description": "SEO-friendly lazy loader for images and iframes \u2014 high-performance, auto-init. 18K+ stars.",
           "pricing": "Fully free",
           "slug": "lazysizes",
           "readmePath": "sites/media/lazysizes/README.md"
@@ -3264,7 +3264,7 @@
           "name": "Fancybox",
           "url": "https://fancyapps.com/fancybox/",
           "host": "fancyapps.com",
-          "description": "Feature-rich lightbox — images, video, HTML content, touch-enabled, customizable",
+          "description": "Feature-rich lightbox \u2014 images, video, HTML content, touch-enabled, customizable",
           "pricing": "Paid with free",
           "slug": "fancybox",
           "readmePath": "sites/media/fancybox/README.md"
@@ -3276,7 +3276,7 @@
           "name": "GLightbox",
           "url": "https://biati-digital.github.io/glightbox/",
           "host": "biati-digital.github.io",
-          "description": "Pure JS lightbox — touch gestures, responsive, YouTube/Vimeo embed support",
+          "description": "Pure JS lightbox \u2014 touch gestures, responsive, YouTube/Vimeo embed support",
           "pricing": "Fully free",
           "slug": "glightbox",
           "readmePath": "sites/media/glightbox/README.md"
@@ -3288,7 +3288,7 @@
           "name": "Lightgallery",
           "url": "https://www.lightgalleryjs.com",
           "host": "lightgalleryjs.com",
-          "description": "Full-featured gallery lightbox — video support, zoom, thumbnails, responsive",
+          "description": "Full-featured gallery lightbox \u2014 video support, zoom, thumbnails, responsive",
           "pricing": "Paid with free",
           "slug": "lightgallery",
           "readmePath": "sites/media/lightgallery/README.md"
@@ -3300,7 +3300,7 @@
           "name": "Lozad.js",
           "url": "https://apoorv.pro/lozad.js/",
           "host": "apoorv.pro",
-          "description": "Lightweight lazy loader using IntersectionObserver — 1KB, zero dependencies",
+          "description": "Lightweight lazy loader using IntersectionObserver \u2014 1KB, zero dependencies",
           "pricing": "Fully free",
           "slug": "lozad-js",
           "readmePath": "sites/media/lozad-js/README.md"
@@ -3312,7 +3312,7 @@
           "name": "SVGOMG",
           "url": "https://svgomg.net",
           "host": "svgomg.net",
-          "description": "SVGO-based SVG optimizer — clean up and minify SVG files with visual preview",
+          "description": "SVGO-based SVG optimizer \u2014 clean up and minify SVG files with visual preview",
           "pricing": "Fully free",
           "slug": "svgomg",
           "readmePath": "sites/media/svgomg/README.md"
@@ -3324,7 +3324,7 @@
           "name": "Pexels",
           "url": "https://www.pexels.com",
           "host": "pexels.com",
-          "description": "Free stock photos and videos — high-quality, CC0 license, searchable",
+          "description": "Free stock photos and videos \u2014 high-quality, CC0 license, searchable",
           "pricing": "Fully free",
           "slug": "pexels",
           "readmePath": "sites/media/pexels/README.md"
@@ -3336,7 +3336,7 @@
           "name": "Tinify API",
           "url": "https://tinypng.com/developers",
           "host": "tinypng.com",
-          "description": "API for PNG/JPEG compression — programmatic image optimization",
+          "description": "API for PNG/JPEG compression \u2014 programmatic image optimization",
           "pricing": "Paid with free",
           "slug": "tinify-api",
           "readmePath": "sites/media/tinify-api/README.md"
@@ -3348,7 +3348,7 @@
           "name": "BlurHash",
           "url": "https://blurha.sh",
           "host": "blurha.sh",
-          "description": "Placeholder image blur hashing — compact representation for image loading states",
+          "description": "Placeholder image blur hashing \u2014 compact representation for image loading states",
           "pricing": "Fully free",
           "slug": "blurhash",
           "readmePath": "sites/media/blurhash/README.md"
@@ -3360,7 +3360,7 @@
           "name": "Plaiceholder",
           "url": "https://plaiceholder.co/docs",
           "host": "plaiceholder.co",
-          "description": "CSS-based image placeholders — blurhash, SVG, base64 generated at build time",
+          "description": "CSS-based image placeholders \u2014 blurhash, SVG, base64 generated at build time",
           "pricing": "Fully free",
           "slug": "plaiceholder",
           "readmePath": "sites/media/plaiceholder/README.md"
@@ -3406,7 +3406,7 @@
     {
       "code": "16",
       "slug": "webcomponents",
-      "emoji": "🧰",
+      "emoji": "\ud83e\uddf0",
       "name": "Interactive Web Component Libraries",
       "shortName": "Web Components & UI",
       "anchor": "-interactive-web-component-libraries",
@@ -3443,7 +3443,7 @@
           "name": "Stencil",
           "url": "https://stenciljs.com",
           "host": "stenciljs.com",
-          "description": "Web component compiler — generates standards-compliant custom elements for any framework",
+          "description": "Web component compiler \u2014 generates standards-compliant custom elements for any framework",
           "pricing": "Fully free",
           "slug": "stencil",
           "readmePath": "sites/webcomponents/stencil/README.md"
@@ -3455,7 +3455,7 @@
           "name": "Ionic Components",
           "url": "https://ionicframework.com/docs/components",
           "host": "ionicframework.com",
-          "description": "Web Components — most mature production WC library, mobile-optimized",
+          "description": "Web Components \u2014 most mature production WC library, mobile-optimized",
           "pricing": "Fully free",
           "slug": "ionic-components",
           "readmePath": "sites/webcomponents/ionic-components/README.md"
@@ -3467,7 +3467,7 @@
           "name": "Material Web",
           "url": "https://material-web.dev",
           "host": "material-web.dev",
-          "description": "Web Components (Google) — Material Design 3 as web components",
+          "description": "Web Components (Google) \u2014 Material Design 3 as web components",
           "pricing": "Fully free",
           "slug": "material-web",
           "readmePath": "sites/webcomponents/material-web/README.md"
@@ -3635,7 +3635,7 @@
           "name": "Hybrids",
           "url": "https://hybrids.js.org",
           "host": "hybrids.js.org",
-          "description": "Web components with simple functional UI — no class syntax, plain objects",
+          "description": "Web components with simple functional UI \u2014 no class syntax, plain objects",
           "pricing": "Fully free",
           "slug": "hybrids",
           "readmePath": "sites/webcomponents/hybrids/README.md"
@@ -3647,7 +3647,7 @@
           "name": "Solid UI",
           "url": "https://solid-ui.com",
           "host": "solid-ui.com",
-          "description": "Unofficial SolidJS component library — unstyled, accessible primitives",
+          "description": "Unofficial SolidJS component library \u2014 unstyled, accessible primitives",
           "pricing": "Fully free",
           "slug": "solid-ui",
           "readmePath": "sites/webcomponents/solid-ui/README.md"
@@ -3681,7 +3681,7 @@
     {
       "code": "17",
       "slug": "animations",
-      "emoji": "🎬",
+      "emoji": "\ud83c\udfac",
       "name": "Animation Libraries",
       "shortName": "Animation Libraries",
       "anchor": "-animation-libraries",
@@ -3694,7 +3694,7 @@
           "name": "GSAP",
           "url": "https://gsap.com",
           "host": "gsap.com",
-          "description": "Industry-standard JS timeline, scroll, morph, and text-split animation engine — 100% free including all plugins. 31.5K+ stars.",
+          "description": "Industry-standard JS timeline, scroll, morph, and text-split animation engine \u2014 100% free including all plugins. 31.5K+ stars.",
           "pricing": "Fully free",
           "slug": "gsap",
           "readmePath": "sites/animations/gsap/README.md"
@@ -3730,7 +3730,7 @@
           "name": "LottieFiles",
           "url": "https://lottiefiles.com",
           "host": "lottiefiles.com",
-          "description": "Free Lottie animation library — lightweight SVG/JSON animations for web/mobile",
+          "description": "Free Lottie animation library \u2014 lightweight SVG/JSON animations for web/mobile",
           "pricing": "Paid with free",
           "slug": "lottiefiles",
           "readmePath": "sites/animations/lottiefiles/README.md"
@@ -3754,7 +3754,7 @@
           "name": "ScrollReveal",
           "url": "https://scrollrevealjs.org",
           "host": "scrollrevealjs.org",
-          "description": "Zero-dependency scroll reveal library — animate elements entering the viewport",
+          "description": "Zero-dependency scroll reveal library \u2014 animate elements entering the viewport",
           "pricing": "Fully free",
           "slug": "scrollreveal",
           "readmePath": "sites/animations/scrollreveal/README.md"
@@ -3766,7 +3766,7 @@
           "name": "AOS",
           "url": "https://michalsnik.github.io/aos/",
           "host": "michalsnik.github.io",
-          "description": "Animate On Scroll — add fade, flip, zoom entrance effects as elements scroll",
+          "description": "Animate On Scroll \u2014 add fade, flip, zoom entrance effects as elements scroll",
           "pricing": "Fully free",
           "slug": "aos",
           "readmePath": "sites/animations/aos/README.md"
@@ -3778,7 +3778,7 @@
           "name": "Rive",
           "url": "https://rive.app",
           "host": "rive.app",
-          "description": "Interactive animation with state machines — real-time, logic-controlled animations",
+          "description": "Interactive animation with state machines \u2014 real-time, logic-controlled animations",
           "pricing": "Paid with free",
           "slug": "rive",
           "readmePath": "sites/animations/rive/README.md"
@@ -3790,7 +3790,7 @@
           "name": "Mo.js",
           "url": "https://mojs.github.io",
           "host": "mojs.github.io",
-          "description": "Declarative motion graphics — timeline-driven SVG and DOM animations",
+          "description": "Declarative motion graphics \u2014 timeline-driven SVG and DOM animations",
           "pricing": "Fully free",
           "slug": "mo-js",
           "readmePath": "sites/animations/mo-js/README.md"
@@ -3802,7 +3802,7 @@
           "name": "React Spring",
           "url": "https://react-spring.io",
           "host": "react-spring.io",
-          "description": "Spring-physics based animations — natural-feeling transitions for React",
+          "description": "Spring-physics based animations \u2014 natural-feeling transitions for React",
           "pricing": "Fully free",
           "slug": "react-spring",
           "readmePath": "sites/animations/react-spring/README.md"
@@ -3814,7 +3814,7 @@
           "name": "AutoAnimate",
           "url": "https://auto-animate.formkit.com",
           "host": "auto-animate.formkit.com",
-          "description": "Zero-config animations — auto-transitions for any React or Vue app",
+          "description": "Zero-config animations \u2014 auto-transitions for any React or Vue app",
           "pricing": "Fully free",
           "slug": "autoanimate",
           "readmePath": "sites/animations/autoanimate/README.md"
@@ -3826,7 +3826,7 @@
           "name": "Barba.js",
           "url": "https://barba.js.org",
           "host": "barba.js.org",
-          "description": "Page transition library — smooth transitions between pages on multi-page sites",
+          "description": "Page transition library \u2014 smooth transitions between pages on multi-page sites",
           "pricing": "Fully free",
           "slug": "barba-js",
           "readmePath": "sites/animations/barba-js/README.md"
@@ -3838,7 +3838,7 @@
           "name": "Splitting.js",
           "url": "https://splitting.js.org",
           "host": "splitting.js.org",
-          "description": "CSS text splitting — animate characters, words, and lines independently",
+          "description": "CSS text splitting \u2014 animate characters, words, and lines independently",
           "pricing": "Fully free",
           "slug": "splitting-js",
           "readmePath": "sites/animations/splitting-js/README.md"
@@ -3850,7 +3850,7 @@
           "name": "Theatre.js",
           "url": "https://www.theatrejs.com",
           "host": "theatrejs.com",
-          "description": "Motion design editor for the web — timeline-based, integrates with React and raw JS",
+          "description": "Motion design editor for the web \u2014 timeline-based, integrates with React and raw JS",
           "pricing": "Fully free",
           "slug": "theatre-js",
           "readmePath": "sites/animations/theatre-js/README.md"
@@ -3874,7 +3874,7 @@
           "name": "Popmotion",
           "url": "https://popmotion.io",
           "host": "popmotion.io",
-          "description": "Functional animation library — tween, spring, keyframes, gestures in 13KB",
+          "description": "Functional animation library \u2014 tween, spring, keyframes, gestures in 13KB",
           "pricing": "Fully free",
           "slug": "popmotion",
           "readmePath": "sites/animations/popmotion/README.md"
@@ -3886,7 +3886,7 @@
           "name": "Swiper",
           "url": "https://swiperjs.com",
           "host": "swiperjs.com",
-          "description": "Modern touch slider — hardware-accelerated transitions, 30+ config parameters",
+          "description": "Modern touch slider \u2014 hardware-accelerated transitions, 30+ config parameters",
           "pricing": "Fully free",
           "slug": "swiper",
           "readmePath": "sites/animations/swiper/README.md"
@@ -3908,7 +3908,7 @@
     {
       "code": "18",
       "slug": "charts",
-      "emoji": "📊",
+      "emoji": "\ud83d\udcca",
       "name": "Chart & Data Visualization Libraries",
       "shortName": "Charts & Visualization",
       "anchor": "-chart--data-visualization-libraries",
@@ -3921,7 +3921,7 @@
           "name": "D3.js",
           "url": "https://d3js.org",
           "host": "d3js.org",
-          "description": "Data-Driven Documents — the foundational standard for bespoke SVG/Canvas data visualizations. 114K+ stars.",
+          "description": "Data-Driven Documents \u2014 the foundational standard for bespoke SVG/Canvas data visualizations. 114K+ stars.",
           "pricing": "Fully free",
           "slug": "d3-js",
           "readmePath": "sites/charts/d3-js/README.md"
@@ -3945,7 +3945,7 @@
           "name": "ECharts",
           "url": "https://echarts.apache.org",
           "host": "echarts.apache.org",
-          "description": "Apache ECharts — high-performance Canvas/SVG charting for massive datasets and maps. 67.8K+ stars.",
+          "description": "Apache ECharts \u2014 high-performance Canvas/SVG charting for massive datasets and maps. 67.8K+ stars.",
           "pricing": "Fully free",
           "slug": "echarts",
           "readmePath": "sites/charts/echarts/README.md"
@@ -3969,7 +3969,7 @@
           "name": "Highcharts",
           "url": "https://www.highcharts.com",
           "host": "highcharts.com",
-          "description": "Industry-standard charting — extensive docs, free for non-commercial use",
+          "description": "Industry-standard charting \u2014 extensive docs, free for non-commercial use",
           "pricing": "Mostly free with few paid",
           "slug": "highcharts",
           "readmePath": "sites/charts/highcharts/README.md"
@@ -3981,7 +3981,7 @@
           "name": "ApexCharts",
           "url": "https://apexcharts.com",
           "host": "apexcharts.com",
-          "description": "Modern interactive charts — 20+ chart types, time-series, zoom, annotations",
+          "description": "Modern interactive charts \u2014 20+ chart types, time-series, zoom, annotations",
           "pricing": "Fully free",
           "slug": "apexcharts",
           "readmePath": "sites/charts/apexcharts/README.md"
@@ -3993,7 +3993,7 @@
           "name": "Plotly.js",
           "url": "https://plotly.com/javascript/",
           "host": "plotly.com",
-          "description": "High-level charting library — 40+ chart types, statistical, 3D, maps",
+          "description": "High-level charting library \u2014 40+ chart types, statistical, 3D, maps",
           "pricing": "Fully free",
           "slug": "plotly-js",
           "readmePath": "sites/charts/plotly-js/README.md"
@@ -4005,7 +4005,7 @@
           "name": "Vega-Lite",
           "url": "https://vega.github.io/vega-lite/",
           "host": "vega.github.io",
-          "description": "Declarative grammar of interactive graphics — JSON-based, produces Vega specs",
+          "description": "Declarative grammar of interactive graphics \u2014 JSON-based, produces Vega specs",
           "pricing": "Fully free",
           "slug": "vega-lite",
           "readmePath": "sites/charts/vega-lite/README.md"
@@ -4017,7 +4017,7 @@
           "name": "Nivo",
           "url": "https://nivo.rocks",
           "host": "nivo.rocks",
-          "description": "React charts with server-side rendering — built on D3, 30+ composable components",
+          "description": "React charts with server-side rendering \u2014 built on D3, 30+ composable components",
           "pricing": "Fully free",
           "slug": "nivo",
           "readmePath": "sites/charts/nivo/README.md"
@@ -4029,7 +4029,7 @@
           "name": "Visx",
           "url": "https://visx.airbnb.tech",
           "host": "visx.airbnb.tech",
-          "description": "Airbnb's React visualization primitives — expressive, composable, D3-powered",
+          "description": "Airbnb's React visualization primitives \u2014 expressive, composable, D3-powered",
           "pricing": "Fully free",
           "slug": "visx",
           "readmePath": "sites/charts/visx/README.md"
@@ -4041,7 +4041,7 @@
           "name": "Frappe Charts",
           "url": "https://frappe.io/charts",
           "host": "frappe.io",
-          "description": "GitHub-inspired charting — simple SVG charts, zero dependencies, 6KB gzipped",
+          "description": "GitHub-inspired charting \u2014 simple SVG charts, zero dependencies, 6KB gzipped",
           "pricing": "Fully free",
           "slug": "frappe-charts",
           "readmePath": "sites/charts/frappe-charts/README.md"
@@ -4053,7 +4053,7 @@
           "name": "uPlot",
           "url": "https://leeoniya.github.io/uPlot/",
           "host": "leeoniya.github.io",
-          "description": "Ultra-fast time-series chart — 10x smaller and faster than alternatives",
+          "description": "Ultra-fast time-series chart \u2014 10x smaller and faster than alternatives",
           "pricing": "Fully free",
           "slug": "uplot",
           "readmePath": "sites/charts/uplot/README.md"
@@ -4065,7 +4065,7 @@
           "name": "Billboard.js",
           "url": "https://naver.github.io/billboard.js/",
           "host": "naver.github.io",
-          "description": "D3-based charting library by NAVER — fork of C3.js with more features and docs",
+          "description": "D3-based charting library by NAVER \u2014 fork of C3.js with more features and docs",
           "pricing": "Fully free",
           "slug": "billboard-js",
           "readmePath": "sites/charts/billboard-js/README.md"
@@ -4077,7 +4077,7 @@
           "name": "C3.js",
           "url": "https://c3js.org",
           "host": "c3js.org",
-          "description": "D3-based reusable chart library — simple API, great for quick dashboards",
+          "description": "D3-based reusable chart library \u2014 simple API, great for quick dashboards",
           "pricing": "Fully free",
           "slug": "c3-js",
           "readmePath": "sites/charts/c3-js/README.md"
@@ -4089,7 +4089,7 @@
           "name": "LayerCake",
           "url": "https://layercake.graphics",
           "host": "layercake.graphics",
-          "description": "Svelte charting framework — declarative, composable, reactive graphics",
+          "description": "Svelte charting framework \u2014 declarative, composable, reactive graphics",
           "pricing": "Fully free",
           "slug": "layercake",
           "readmePath": "sites/charts/layercake/README.md"
@@ -4101,7 +4101,7 @@
           "name": "Google Charts",
           "url": "https://developers.google.com/chart",
           "host": "developers.google.com",
-          "description": "Google's free charting service — 30+ chart types, interactive, data-source agnostic",
+          "description": "Google's free charting service \u2014 30+ chart types, interactive, data-source agnostic",
           "pricing": "Fully free",
           "slug": "google-charts",
           "readmePath": "sites/charts/google-charts/README.md"
@@ -4113,7 +4113,7 @@
           "name": "Observable Plot",
           "url": "https://observablehq.github.io/plot/",
           "host": "observablehq.github.io",
-          "description": "Concise, powerful charting by Observable — D3-based, expressive grammar",
+          "description": "Concise, powerful charting by Observable \u2014 D3-based, expressive grammar",
           "pricing": "Fully free",
           "slug": "observable-plot",
           "readmePath": "sites/charts/observable-plot/README.md"
@@ -4159,7 +4159,7 @@
     {
       "code": "19",
       "slug": "minimalcss",
-      "emoji": "🧪",
+      "emoji": "\ud83e\uddea",
       "name": "CSS Framework Alternatives (Minimal & Classless)",
       "shortName": "Minimal & Classless CSS",
       "anchor": "-css-framework-alternatives-minimal--classless",
@@ -4196,7 +4196,7 @@
           "name": "UIkit",
           "url": "https://getuikit.com",
           "host": "getuikit.com",
-          "description": "Comprehensive front-end framework — 30+ modular components, no jQuery needed. 18K+ stars.",
+          "description": "Comprehensive front-end framework \u2014 30+ modular components, no jQuery needed. 18K+ stars.",
           "pricing": "Fully free",
           "slug": "uikit",
           "readmePath": "sites/minimalcss/uikit/README.md"
@@ -4208,7 +4208,7 @@
           "name": "Tachyons",
           "url": "https://tachyons.io",
           "host": "tachyons.io",
-          "description": "Functional CSS toolkit — atomic CSS with composable, readable utility classes. 12K+ stars.",
+          "description": "Functional CSS toolkit \u2014 atomic CSS with composable, readable utility classes. 12K+ stars.",
           "pricing": "Fully free",
           "slug": "tachyons",
           "readmePath": "sites/minimalcss/tachyons/README.md"
@@ -4220,7 +4220,7 @@
           "name": "Water.css",
           "url": "https://watercss.kognise.dev",
           "host": "watercss.kognise.dev",
-          "description": "Classless CSS theme — make bare HTML look beautiful with zero classes to learn",
+          "description": "Classless CSS theme \u2014 make bare HTML look beautiful with zero classes to learn",
           "pricing": "Fully free",
           "slug": "water-css",
           "readmePath": "sites/minimalcss/water-css/README.md"
@@ -4232,7 +4232,7 @@
           "name": "Pure CSS",
           "url": "https://pure-css.github.io/",
           "host": "pure-css.github.io",
-          "description": "Yahoo's minimal CSS module set — under 4KB minified+gzip, modular by design",
+          "description": "Yahoo's minimal CSS module set \u2014 under 4KB minified+gzip, modular by design",
           "pricing": "Fully free",
           "slug": "pure-css",
           "readmePath": "sites/minimalcss/pure-css/README.md"
@@ -4244,7 +4244,7 @@
           "name": "Spectre CSS",
           "url": "https://picturepan2.github.io/spectre/",
           "host": "picturepan2.github.io",
-          "description": "Lightweight CSS framework — 10KB gzipped, 30+ components, Flexbox-based",
+          "description": "Lightweight CSS framework \u2014 10KB gzipped, 30+ components, Flexbox-based",
           "pricing": "Fully free",
           "slug": "spectre-css",
           "readmePath": "sites/minimalcss/spectre-css/README.md"
@@ -4256,7 +4256,7 @@
           "name": "Milligram",
           "url": "https://milligram.io",
           "host": "milligram.io",
-          "description": "Minimalist CSS framework — under 2KB, clean typography, easy to customize",
+          "description": "Minimalist CSS framework \u2014 under 2KB, clean typography, easy to customize",
           "pricing": "Fully free",
           "slug": "milligram",
           "readmePath": "sites/minimalcss/milligram/README.md"
@@ -4268,7 +4268,7 @@
           "name": "Picnic CSS",
           "url": "https://picnicss.com",
           "host": "picnicss.com",
-          "description": "Lightweight, classless CSS library — under 10KB, beautiful out-of-the-box defaults",
+          "description": "Lightweight, classless CSS library \u2014 under 10KB, beautiful out-of-the-box defaults",
           "pricing": "Fully free",
           "slug": "picnic-css",
           "readmePath": "sites/minimalcss/picnic-css/README.md"
@@ -4280,7 +4280,7 @@
           "name": "MVP.css",
           "url": "https://andybrewer.github.io/mvp/",
           "host": "andybrewer.github.io",
-          "description": "Minimal classless CSS framework — style any semantic HTML page with one stylesheet",
+          "description": "Minimal classless CSS framework \u2014 style any semantic HTML page with one stylesheet",
           "pricing": "Fully free",
           "slug": "mvp-css",
           "readmePath": "sites/minimalcss/mvp-css/README.md"
@@ -4292,7 +4292,7 @@
           "name": "Simple.css",
           "url": "https://simplecss.org",
           "host": "simplecss.org",
-          "description": "Classless CSS framework — make simple websites look great, no CSS knowledge needed",
+          "description": "Classless CSS framework \u2014 make simple websites look great, no CSS knowledge needed",
           "pricing": "Fully free",
           "slug": "simple-css",
           "readmePath": "sites/minimalcss/simple-css/README.md"
@@ -4304,7 +4304,7 @@
           "name": "new.css",
           "url": "https://newcss.net",
           "host": "newcss.net",
-          "description": "Classless CSS framework — drops into any HTML page, semantic HTML only",
+          "description": "Classless CSS framework \u2014 drops into any HTML page, semantic HTML only",
           "pricing": "Fully free",
           "slug": "new-css",
           "readmePath": "sites/minimalcss/new-css/README.md"
@@ -4316,7 +4316,7 @@
           "name": "Chota",
           "url": "https://jenil.github.io/chota/",
           "host": "jenil.github.io",
-          "description": "Ultra-lightweight CSS framework — under 3KB, responsive grid, utility classes",
+          "description": "Ultra-lightweight CSS framework \u2014 under 3KB, responsive grid, utility classes",
           "pricing": "Fully free",
           "slug": "chota",
           "readmePath": "sites/minimalcss/chota/README.md"
@@ -4328,7 +4328,7 @@
           "name": "Basscss",
           "url": "https://basscss.com",
           "host": "basscss.com",
-          "description": "Low-level CSS toolkit — 4KB, functional CSS with composable building blocks",
+          "description": "Low-level CSS toolkit \u2014 4KB, functional CSS with composable building blocks",
           "pricing": "Fully free",
           "slug": "basscss",
           "readmePath": "sites/minimalcss/basscss/README.md"
@@ -4340,7 +4340,7 @@
           "name": "Sakura",
           "url": "https://oxal.org/projects/sakura/",
           "host": "oxal.org",
-          "description": "Classless CSS framework — drop-in theme for semantic HTML, minimal and beautiful",
+          "description": "Classless CSS framework \u2014 drop-in theme for semantic HTML, minimal and beautiful",
           "pricing": "Fully free",
           "slug": "sakura",
           "readmePath": "sites/minimalcss/sakura/README.md"
@@ -4398,7 +4398,7 @@
     {
       "code": "20",
       "slug": "aggregators",
-      "emoji": "🧰",
+      "emoji": "\ud83e\uddf0",
       "name": "Curated Resource Aggregators",
       "shortName": "Curated Aggregators",
       "anchor": "-curated-resource-aggregators",
@@ -4411,7 +4411,7 @@
           "name": "State of JS",
           "url": "https://stateofjs.com",
           "host": "stateofjs.com",
-          "description": "Annual JavaScript ecosystem survey — trends, satisfaction, and usage data",
+          "description": "Annual JavaScript ecosystem survey \u2014 trends, satisfaction, and usage data",
           "pricing": "Fully free",
           "slug": "state-of-js",
           "readmePath": "sites/aggregators/state-of-js/README.md"
@@ -4423,7 +4423,7 @@
           "name": "State of CSS",
           "url": "https://stateofcss.com",
           "host": "stateofcss.com",
-          "description": "Annual CSS ecosystem survey — features, tools, and methodology data",
+          "description": "Annual CSS ecosystem survey \u2014 features, tools, and methodology data",
           "pricing": "Fully free",
           "slug": "state-of-css",
           "readmePath": "sites/aggregators/state-of-css/README.md"
@@ -4435,7 +4435,7 @@
           "name": "Best of JS",
           "url": "https://bestofjs.org",
           "host": "bestofjs.org",
-          "description": "Curated best JavaScript projects — trending, ranked, community-voted",
+          "description": "Curated best JavaScript projects \u2014 trending, ranked, community-voted",
           "pricing": "Fully free",
           "slug": "best-of-js",
           "readmePath": "sites/aggregators/best-of-js/README.md"
@@ -4459,7 +4459,7 @@
           "name": "Built With",
           "url": "https://builtwith.com",
           "host": "builtwith.com",
-          "description": "Technology lookup for any website — discover the stack powering any site",
+          "description": "Technology lookup for any website \u2014 discover the stack powering any site",
           "pricing": "Paid with free",
           "slug": "built-with",
           "readmePath": "sites/aggregators/built-with/README.md"
@@ -4483,7 +4483,7 @@
           "name": "CDNJS",
           "url": "https://cdnjs.com",
           "host": "cdnjs.com",
-          "description": "Cloudflare-hosted JS/CSS CDN — 4000+ libraries, fast global delivery",
+          "description": "Cloudflare-hosted JS/CSS CDN \u2014 4000+ libraries, fast global delivery",
           "pricing": "Fully free",
           "slug": "cdnjs",
           "readmePath": "sites/aggregators/cdnjs/README.md"
@@ -4495,7 +4495,7 @@
           "name": "Open UI",
           "url": "https://open-ui.org",
           "host": "open-ui.org",
-          "description": "W3C community exploring the future of web UI — research and proposals",
+          "description": "W3C community exploring the future of web UI \u2014 research and proposals",
           "pricing": "Fully free",
           "slug": "open-ui",
           "readmePath": "sites/aggregators/open-ui/README.md"
@@ -4507,7 +4507,7 @@
           "name": "W3Techs",
           "url": "https://w3techs.com",
           "host": "w3techs.com",
-          "description": "Web technology surveys — market share and usage statistics across the web",
+          "description": "Web technology surveys \u2014 market share and usage statistics across the web",
           "pricing": "Paid with free",
           "slug": "w3techs",
           "readmePath": "sites/aggregators/w3techs/README.md"
@@ -4517,7 +4517,7 @@
     {
       "code": "21",
       "slug": "webgl3d",
-      "emoji": "🧊",
+      "emoji": "\ud83e\uddca",
       "name": "3D, WebGL & Shader UI Components",
       "shortName": "3D & WebGL UI",
       "anchor": "-3d-webgl--shader-ui-components",
@@ -4672,7 +4672,7 @@
     {
       "code": "22",
       "slug": "agentic-ui",
-      "emoji": "🤖",
+      "emoji": "\ud83e\udd16",
       "name": "Agentic AI & MCP-Friendly UI Libraries",
       "shortName": "Agentic AI UI",
       "anchor": "-agentic-ai--mcp-friendly-ui-libraries",
@@ -4821,6 +4821,522 @@
           "pricing": "Fully free",
           "slug": "ag-ui-protocol",
           "readmePath": "sites/agentic-ui/ag-ui-protocol/README.md"
+        }
+      ]
+    },
+    {
+      "code": "23",
+      "slug": "ai-web-builders",
+      "emoji": "\ud83e\udde1",
+      "name": "AI Website Builders & Agent Skills",
+      "shortName": "AI Web Builders & Skills",
+      "anchor": "-ai-website-builders--agent-skills",
+      "summary": "AI site builders, agent skills (Claude Code / Google / Vercel Labs), MCP servers for web and site building, CMS and visual builders, editor plugins/rules, and Antigravity (agy) plugins.",
+      "itemCount": 42,
+      "items": [
+        {
+          "partId": "23-01",
+          "rank": 1,
+          "featured": true,
+          "name": "bolt.new",
+          "url": "https://bolt.new",
+          "host": "bolt.new",
+          "description": "Prompt, run, edit, and deploy full-stack web applications from a prompt \u2014 open-source AI site builder by StackBlitz (WebContainers).",
+          "pricing": "Fully free",
+          "slug": "bolt-new",
+          "readmePath": "sites/ai-web-builders/bolt-new/README.md"
+        },
+        {
+          "partId": "23-02",
+          "rank": 2,
+          "featured": true,
+          "name": "bolt.diy",
+          "url": "https://bolt.diy",
+          "host": "bolt.diy",
+          "description": "Any-LLM fork of bolt.new \u2014 prompt, run, edit, and deploy full-stack web apps with the model of your choice.",
+          "pricing": "Fully free",
+          "slug": "bolt-diy",
+          "readmePath": "sites/ai-web-builders/bolt-diy/README.md"
+        },
+        {
+          "partId": "23-03",
+          "rank": 3,
+          "featured": true,
+          "name": "screenshot-to-code",
+          "url": "https://github.com/abi/screenshot-to-code",
+          "host": "github.com",
+          "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React). AI frontend code generator.",
+          "pricing": "Fully free",
+          "slug": "screenshot-to-code",
+          "readmePath": "sites/ai-web-builders/screenshot-to-code/README.md"
+        },
+        {
+          "partId": "23-04",
+          "rank": 4,
+          "featured": false,
+          "name": "Magic Cloud",
+          "url": "https://github.com/polterguy/magic",
+          "host": "github.com",
+          "description": "Instant secure full-stack apps and AI agents \u2014 prompt-to-deploy website builder.",
+          "pricing": "Fully free",
+          "slug": "magic-cloud",
+          "readmePath": "sites/ai-web-builders/magic-cloud/README.md"
+        },
+        {
+          "partId": "23-05",
+          "rank": 5,
+          "featured": false,
+          "name": "Flowershow",
+          "url": "https://flowershow.app",
+          "host": "flowershow.app",
+          "description": "Open-source content publishing for the AI age \u2014 turn markdown into a website.",
+          "pricing": "Fully free",
+          "slug": "flowershow",
+          "readmePath": "sites/ai-web-builders/flowershow/README.md"
+        },
+        {
+          "partId": "23-06",
+          "rank": 6,
+          "featured": true,
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "host": "github.com",
+          "description": "Official Claude Agent Skills repository \u2014 includes web/HTML artifact skills for building sites with Claude Code.",
+          "pricing": "Fully free",
+          "slug": "claude-skills",
+          "readmePath": "sites/ai-web-builders/claude-skills/README.md"
+        },
+        {
+          "partId": "23-07",
+          "rank": 7,
+          "featured": false,
+          "name": "google/skills",
+          "url": "https://github.com/google/skills",
+          "host": "github.com",
+          "description": "Agent Skills for Google products and technologies \u2014 skills you can install with npx skills.",
+          "pricing": "Fully free",
+          "slug": "google-skills",
+          "readmePath": "sites/ai-web-builders/google-skills/README.md"
+        },
+        {
+          "partId": "23-08",
+          "rank": 8,
+          "featured": false,
+          "name": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "host": "github.com",
+          "description": "The open agent skills tool (npx skills) \u2014 install and run agent skills, including web-design-guidelines and frontend skills.",
+          "pricing": "Fully free",
+          "slug": "vercel-skills",
+          "readmePath": "sites/ai-web-builders/vercel-skills/README.md"
+        },
+        {
+          "partId": "23-09",
+          "rank": 9,
+          "featured": false,
+          "name": "VoltAgent/claude-code-skills",
+          "url": "https://github.com/VoltAgent/claude-code-skills",
+          "host": "github.com",
+          "description": "Curated collection of 1000+ agent skills for Claude Code \u2014 web/UI-building skills included.",
+          "pricing": "Fully free",
+          "slug": "claude-code-skills",
+          "readmePath": "sites/ai-web-builders/claude-code-skills/README.md"
+        },
+        {
+          "partId": "23-10",
+          "rank": 10,
+          "featured": false,
+          "name": "ComposioHQ/awesome-claude-skills",
+          "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+          "host": "github.com",
+          "description": "Curated list of awesome Claude skills, resources, and tools for custom agents.",
+          "pricing": "Fully free",
+          "slug": "awesome-claude-skills",
+          "readmePath": "sites/ai-web-builders/awesome-claude-skills/README.md"
+        },
+        {
+          "partId": "23-11",
+          "rank": 11,
+          "featured": false,
+          "name": "hesreallyhim/awesome-claude-code",
+          "url": "https://github.com/hesreallyhim/awesome-claude-code",
+          "host": "github.com",
+          "description": "Hand-picked collection of resources for Claude Code \u2014 skills, prompts, integrations.",
+          "pricing": "Fully free",
+          "slug": "awesome-claude-code",
+          "readmePath": "sites/ai-web-builders/awesome-claude-code/README.md"
+        },
+        {
+          "partId": "23-12",
+          "rank": 12,
+          "featured": false,
+          "name": "travisvn/awesome-claude-skills",
+          "url": "https://github.com/travisvn/awesome-claude-skills",
+          "host": "github.com",
+          "description": "Curated list of awesome Claude skills, resources, and tools.",
+          "pricing": "Fully free",
+          "slug": "travis-awesome-claude-skills",
+          "readmePath": "sites/ai-web-builders/travis-awesome-claude-skills/README.md"
+        },
+        {
+          "partId": "23-13",
+          "rank": 13,
+          "featured": false,
+          "name": "Codez",
+          "url": "https://gtechgovind.github.io/codez/",
+          "host": "gtechgovind.github.io",
+          "description": "Open-source AI coding agent in Rust \u2014 reads, writes, builds, tests, fixes; subagents in parallel. Native desktop app.",
+          "pricing": "Fully free",
+          "slug": "codez",
+          "readmePath": "sites/ai-web-builders/codez/README.md"
+        },
+        {
+          "partId": "23-14",
+          "rank": 14,
+          "featured": false,
+          "name": "aider",
+          "url": "https://aider.chat",
+          "host": "aider.chat",
+          "description": "AI pair programming in your terminal \u2014 reads/writes code, runs commands, commits; can build websites end-to-end.",
+          "pricing": "Fully free",
+          "slug": "aider",
+          "readmePath": "sites/ai-web-builders/aider/README.md"
+        },
+        {
+          "partId": "23-15",
+          "rank": 15,
+          "featured": false,
+          "name": "OpenHands",
+          "url": "https://openhands.dev",
+          "host": "openhands.dev",
+          "description": "AI-driven development \u2014 autonomous agent that writes and fixes code across stacks, including web.",
+          "pricing": "Fully free",
+          "slug": "openhands",
+          "readmePath": "sites/ai-web-builders/openhands/README.md"
+        },
+        {
+          "partId": "23-16",
+          "rank": 16,
+          "featured": false,
+          "name": "browser-use",
+          "url": "https://browser-use.com",
+          "host": "browser-use.com",
+          "description": "Stealth browser infrastructure for AI agents \u2014 browse and interact with websites as part of building/testing sites.",
+          "pricing": "Fully free",
+          "slug": "browser-use",
+          "readmePath": "sites/ai-web-builders/browser-use/README.md"
+        },
+        {
+          "partId": "23-17",
+          "rank": 17,
+          "featured": false,
+          "name": "Stagehand",
+          "url": "https://stagehand.dev",
+          "host": "stagehand.dev",
+          "description": "SDK to extract data and interact with any site \u2014 browser agent for Claude Code, Codex, and more; hosted MCP available.",
+          "pricing": "Fully free",
+          "slug": "stagehand",
+          "readmePath": "sites/ai-web-builders/stagehand/README.md"
+        },
+        {
+          "partId": "23-18",
+          "rank": 18,
+          "featured": true,
+          "name": "modelcontextprotocol/servers",
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "host": "github.com",
+          "description": "Model Context Protocol reference servers \u2014 fetch, filesystem, git, memory and more; foundation for web-building MCPs.",
+          "pricing": "Fully free",
+          "slug": "mcp-servers",
+          "readmePath": "sites/ai-web-builders/mcp-servers/README.md"
+        },
+        {
+          "partId": "23-19",
+          "rank": 19,
+          "featured": true,
+          "name": "GitHub MCP Server",
+          "url": "https://github.com/github/github-mcp-server",
+          "host": "github.com",
+          "description": "GitHub's official MCP server \u2014 connect coding agents to repositories, issues, PRs for site-building workflows.",
+          "pricing": "Fully free",
+          "slug": "github-mcp",
+          "readmePath": "sites/ai-web-builders/github-mcp/README.md"
+        },
+        {
+          "partId": "23-20",
+          "rank": 20,
+          "featured": true,
+          "name": "supabase/mcp",
+          "url": "https://github.com/supabase/mcp",
+          "host": "github.com",
+          "description": "Connect Supabase to AI assistants \u2014 backend/database MCP for AI-built websites (Supabase platform: 116,617\u2605).",
+          "pricing": "Fully free",
+          "slug": "supabase-mcp",
+          "readmePath": "sites/ai-web-builders/supabase-mcp/README.md"
+        },
+        {
+          "partId": "23-21",
+          "rank": 21,
+          "featured": false,
+          "name": "21st MCP (formerly Magic MCP)",
+          "url": "https://21st.dev/mcp",
+          "host": "21st.dev",
+          "description": "MCP server that lets AI editors search and import components from 21st.dev \u2014 12,000+ React/Tailwind components.",
+          "pricing": "Freemium",
+          "slug": "twenty-first-mcp",
+          "readmePath": "sites/ai-web-builders/twenty-first-mcp/README.md"
+        },
+        {
+          "partId": "23-22",
+          "rank": 22,
+          "featured": false,
+          "name": "shadcn/ui MCP Server",
+          "url": "https://github.com/Jpisnice/shadcn-ui-mcp-server",
+          "host": "github.com",
+          "description": "MCP server giving LLMs context about shadcn/ui components for AI coding agents.",
+          "pricing": "Fully free",
+          "slug": "shadcn-ui-mcp",
+          "readmePath": "sites/ai-web-builders/shadcn-ui-mcp/README.md"
+        },
+        {
+          "partId": "23-23",
+          "rank": 23,
+          "featured": false,
+          "name": "Firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "host": "github.com",
+          "description": "Knowledge infrastructure for agents \u2014 web scraping + MCP server + llms.txt generator for AI-ready sites.",
+          "pricing": "Mostly free",
+          "slug": "firecrawl",
+          "readmePath": "sites/ai-web-builders/firecrawl/README.md"
+        },
+        {
+          "partId": "23-24",
+          "rank": 24,
+          "featured": true,
+          "name": "Playwright",
+          "url": "https://playwright.dev",
+          "host": "playwright.dev",
+          "description": "Web testing and automation \u2014 Playwright MCP lets agents drive browsers for building and testing sites.",
+          "pricing": "Fully free",
+          "slug": "playwright",
+          "readmePath": "sites/ai-web-builders/playwright/README.md"
+        },
+        {
+          "partId": "23-25",
+          "rank": 25,
+          "featured": false,
+          "name": "AnswerDotAI/llms-txt",
+          "url": "https://github.com/AnswerDotAI/llms-txt",
+          "host": "github.com",
+          "description": "llms.txt standard and tooling \u2014 make websites AI-readable (relevant to prompt-kit/llms.txt workflows).",
+          "pricing": "Fully free",
+          "slug": "llms-txt",
+          "readmePath": "sites/ai-web-builders/llms-txt/README.md"
+        },
+        {
+          "partId": "23-26",
+          "rank": 26,
+          "featured": false,
+          "name": "elementor-mcp",
+          "url": "https://github.com/msrbuilds/elementor-mcp",
+          "host": "github.com",
+          "description": "WordPress MCP server \u2014 249 free tools (606 total) for AI-assisted WordPress site building.",
+          "pricing": "Fully free",
+          "slug": "elementor-mcp",
+          "readmePath": "sites/ai-web-builders/elementor-mcp/README.md"
+        },
+        {
+          "partId": "23-27",
+          "rank": 27,
+          "featured": false,
+          "name": "Webiny",
+          "url": "https://github.com/webiny/webiny-js",
+          "host": "github.com",
+          "description": "Open-source, self-hosted CMS platform on AWS serverless \u2014 headless CMS for AI-built websites.",
+          "pricing": "Fully free",
+          "slug": "webiny",
+          "readmePath": "sites/ai-web-builders/webiny/README.md"
+        },
+        {
+          "partId": "23-28",
+          "rank": 28,
+          "featured": false,
+          "name": "Strapi",
+          "url": "https://strapi.io",
+          "host": "strapi.io",
+          "description": "Leading open-source headless CMS \u2014 backend for AI-generated websites and apps.",
+          "pricing": "Fully free",
+          "slug": "strapi",
+          "readmePath": "sites/ai-web-builders/strapi/README.md"
+        },
+        {
+          "partId": "23-29",
+          "rank": 29,
+          "featured": false,
+          "name": "Payload",
+          "url": "https://payloadcms.com",
+          "host": "payloadcms.com",
+          "description": "Open-source fullstack Next.js framework and headless CMS \u2014 built for AI-era content sites.",
+          "pricing": "Open source / paid cloud",
+          "slug": "payload",
+          "readmePath": "sites/ai-web-builders/payload/README.md"
+        },
+        {
+          "partId": "23-30",
+          "rank": 30,
+          "featured": false,
+          "name": "Directus",
+          "url": "https://directus.io",
+          "host": "directus.io",
+          "description": "Flexible open-source backend \u2014 data and content API for AI-built websites.",
+          "pricing": "Open source / paid cloud",
+          "slug": "directus",
+          "readmePath": "sites/ai-web-builders/directus/README.md"
+        },
+        {
+          "partId": "23-31",
+          "rank": 31,
+          "featured": false,
+          "name": "tldraw",
+          "url": "https://tldraw.com",
+          "host": "tldraw.com",
+          "description": "Build infinite-canvas apps in React \u2014 whiteboard-first UI design and prototyping for web products.",
+          "pricing": "Fully free",
+          "slug": "tldraw",
+          "readmePath": "sites/ai-web-builders/tldraw/README.md"
+        },
+        {
+          "partId": "23-32",
+          "rank": 32,
+          "featured": false,
+          "name": "Builder.io",
+          "url": "https://www.builder.io",
+          "host": "builder.io",
+          "description": "Visual development for React, Vue, Svelte, Qwik \u2014 drag-and-drop site building with AI generation.",
+          "pricing": "Freemium",
+          "slug": "builder",
+          "readmePath": "sites/ai-web-builders/builder/README.md"
+        },
+        {
+          "partId": "23-33",
+          "rank": 33,
+          "featured": false,
+          "name": "Plasmic",
+          "url": "https://plasmic.app",
+          "host": "plasmic.app",
+          "description": "Visual builder for React \u2014 build apps and websites visually, code output you own.",
+          "pricing": "Freemium",
+          "slug": "plasmic",
+          "readmePath": "sites/ai-web-builders/plasmic/README.md"
+        },
+        {
+          "partId": "23-34",
+          "rank": 34,
+          "featured": false,
+          "name": "Cursor Directory",
+          "url": "https://cursor.directory",
+          "host": "cursor.directory",
+          "description": "Community Cursor rules directory \u2014 includes web/shadcn/Tailwind rule sets for AI-assisted site building.",
+          "pricing": "Fully free",
+          "slug": "cursor-directory",
+          "readmePath": "sites/ai-web-builders/cursor-directory/README.md"
+        },
+        {
+          "partId": "23-35",
+          "rank": 35,
+          "featured": false,
+          "name": "Continue",
+          "url": "https://continue.dev",
+          "host": "continue.dev",
+          "description": "Open-source AI coding agent \u2014 Continue Hub shares skills; custom commands and MCP for web development.",
+          "pricing": "Fully free",
+          "slug": "continue",
+          "readmePath": "sites/ai-web-builders/continue/README.md"
+        },
+        {
+          "partId": "23-36",
+          "rank": 36,
+          "featured": true,
+          "name": "Cline",
+          "url": "https://cline.bot",
+          "host": "cline.bot",
+          "description": "Autonomous coding agent as SDK, IDE extension, or CLI \u2014 MCP support, custom modes, browser automation.",
+          "pricing": "Fully free",
+          "slug": "cline",
+          "readmePath": "sites/ai-web-builders/cline/README.md"
+        },
+        {
+          "partId": "23-37",
+          "rank": 37,
+          "featured": false,
+          "name": "Kilo Code",
+          "url": "https://github.com/Kilo-Org/kilocode",
+          "host": "github.com",
+          "description": "All-in-one agentic engineering platform \u2014 actively maintained Cline fork.",
+          "pricing": "Fully free",
+          "slug": "kilocode",
+          "readmePath": "sites/ai-web-builders/kilocode/README.md"
+        },
+        {
+          "partId": "23-38",
+          "rank": 38,
+          "featured": true,
+          "name": "CopilotKit",
+          "url": "https://copilotkit.ai",
+          "host": "copilotkit.ai",
+          "description": "Frontend stack for agents & generative UI \u2014 React components, CopilotKit framework, in-app AI copilots.",
+          "pricing": "Mostly free",
+          "slug": "copilotkit",
+          "readmePath": "sites/ai-web-builders/copilotkit/README.md"
+        },
+        {
+          "partId": "23-39",
+          "rank": 39,
+          "featured": false,
+          "name": "Roo Code",
+          "url": "https://roocode.com",
+          "host": "roocode.com",
+          "description": "AI-powered autonomous coding agent in your editor with custom modes (Code, Architect, Ask, Debug). Archived May 2026.",
+          "pricing": "Fully free",
+          "slug": "roo-code",
+          "readmePath": "sites/ai-web-builders/roo-code/README.md"
+        },
+        {
+          "partId": "23-40",
+          "rank": 40,
+          "featured": false,
+          "name": "Antigravity plugins suite",
+          "url": "https://github.com/antigravity-plugins/antigravity-plugins",
+          "host": "github.com",
+          "description": "Official plugin suite for Antigravity CLI (agy) \u2014 canonical hub for agy plugins.",
+          "pricing": "Fully free",
+          "slug": "agy-suite",
+          "readmePath": "sites/ai-web-builders/agy-suite/README.md"
+        },
+        {
+          "partId": "23-41",
+          "rank": 41,
+          "featured": false,
+          "name": "agy-plugins (kwrkb)",
+          "url": "https://github.com/kwrkb/agy-plugins",
+          "host": "github.com",
+          "description": "GitHub / GitLab MCP plugins for Antigravity CLI (agy).",
+          "pricing": "Fully free",
+          "slug": "agy-plugins",
+          "readmePath": "sites/ai-web-builders/agy-plugins/README.md"
+        },
+        {
+          "partId": "23-42",
+          "rank": 42,
+          "featured": false,
+          "name": "Awesome Antigravity Plugins",
+          "url": "https://github.com/biTQ-m/awesome-antigravity-plugins",
+          "host": "github.com",
+          "description": "Curated directory of awesome Google Antigravity plugins.",
+          "pricing": "Fully free",
+          "slug": "awesome-antigravity-plugins",
+          "readmePath": "sites/ai-web-builders/awesome-antigravity-plugins/README.md"
         }
       ]
     }

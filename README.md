@@ -1,8 +1,8 @@
 # Web Element Repositories
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Sites-381-blue?style=for-the-badge&logo=web&logoColor=white" alt="381 Sites">
-  <img src="https://img.shields.io/badge/Categories-22-green?style=for-the-badge&logo=grid&logoColor=white" alt="22 Categories">
+  <img src="https://img.shields.io/badge/Sites-423-blue?style=for-the-badge&logo=web&logoColor=white" alt="381 Sites">
+  <img src="https://img.shields.io/badge/Categories-23-green?style=for-the-badge&logo=grid&logoColor=white" alt="22 Categories">
   <img src="https://img.shields.io/badge/Agentic_READMEs-llms.txt-purple?style=for-the-badge&logo=robot&logoColor=white" alt="Agentic AI Friendly">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge&logo=opensource&logoColor=white" alt="MIT License">
 </p>
