@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 24
 agent_friendly: true
 tags: ["gallery", "react", "tailwind", "shadcn-ui"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # 21st.dev
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🎨 UI Gallery / Inspiration (`gallery`)
 - **Pricing Tier:** `Mostly free with few paid`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

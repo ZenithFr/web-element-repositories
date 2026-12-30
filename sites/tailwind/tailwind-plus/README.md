@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 6
 agent_friendly: false
 tags: ["tailwind"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # Tailwind Plus
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🟣 Tailwind-Specific Libraries (`tailwind`)
 - **Pricing Tier:** `Fully paid or mostly paid`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

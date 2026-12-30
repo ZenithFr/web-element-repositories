@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 18
 agent_friendly: false
 tags: ["icons", "svg", "css"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # CSS.gg
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🖼️ Icon Repositories (`icons`)
 - **Pricing Tier:** `Fully free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

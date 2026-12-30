@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 22
 agent_friendly: false
 tags: ["webcomponents", "svelte", "web-components"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # Bits UI
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🧰 Interactive Web Component Libraries (`webcomponents`)
 - **Pricing Tier:** `Fully free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

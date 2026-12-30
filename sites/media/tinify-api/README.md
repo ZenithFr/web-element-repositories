@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 11
 agent_friendly: false
 tags: ["media"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # Tinify API
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🖼️ Image, Media & Lightbox Tools (`media`)
 - **Pricing Tier:** `Paid with free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 6
 agent_friendly: false
 tags: ["snippets"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # CodeSandbox
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 📝 Code Snippet Collections (`snippets`)
 - **Pricing Tier:** `Paid with free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

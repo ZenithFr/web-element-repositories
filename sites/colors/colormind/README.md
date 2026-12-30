@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 13
 agent_friendly: true
 tags: ["colors", "ai-ui"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # Colormind
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🌈 Color & Gradient Tools (`colors`)
 - **Pricing Tier:** `Fully free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

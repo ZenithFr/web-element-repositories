@@ -12,7 +12,7 @@ featured: true
 rank_in_category: 4
 agent_friendly: false
 tags: ["buttons", "3d", "css", "html", "top-pick"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # Buttons.cool
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🎯 Button Collections (`buttons`)
 - **Pricing Tier:** `Fully free`
 - **Featured Top Pick:** Yes (⭐ Top 5 in category)
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

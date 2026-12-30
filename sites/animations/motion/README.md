@@ -12,7 +12,7 @@ featured: true
 rank_in_category: 5
 agent_friendly: false
 tags: ["animations", "react", "javascript", "framer-motion", "motion", "top-pick"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # Motion
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🎬 Animation Libraries (`animations`)
 - **Pricing Tier:** `Fully free`
 - **Featured Top Pick:** Yes (⭐ Top 5 in category)
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

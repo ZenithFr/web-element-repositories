@@ -12,7 +12,7 @@ featured: true
 rank_in_category: 3
 agent_friendly: true
 tags: ["agentic-ui", "react", "ai-ui", "agentic-ai", "generative-ui", "top-pick"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # CopilotKit
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🤖 Agentic AI & MCP-Friendly UI Libraries (`agentic-ui`)
 - **Pricing Tier:** `Mostly free with few paid`
 - **Featured Top Pick:** Yes (⭐ Top 5 in category)
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

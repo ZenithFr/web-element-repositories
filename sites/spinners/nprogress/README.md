@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 12
 agent_friendly: false
 tags: ["spinners", "css"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # NProgress
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** ⏳ Loading Spinners & CSS Animations (`spinners`)
 - **Pricing Tier:** `Fully free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

@@ -1,6 +1,6 @@
 # Per-Website Agentic README Directory
 
-> Machine-readable and LLM-friendly documentation for all **382 websites** across **22 categories**.
+> Machine-readable and LLM-friendly documentation for all **422 websites** across **23 categories**.
 > Every file includes YAML frontmatter (`name`, `url`, `category`, `pricing`, `featured`, `tags`, `agent_friendly`) plus structured guidance on what the website is used for.
 
 For a single-file manifest, see [`llms.txt`](../llms.txt) or [`data/catalog.json`](../data/catalog.json).
@@ -57,7 +57,6 @@ _Copy-paste & modular UI kits across React, Vue, Svelte, and vanilla stacks._
 - `01-46` [**Kibo UI**](components/kibo-ui/README.md) ([site](https://www.kibo-ui.com)) — Composable shadcn/ui registry components for complex production interfaces. (`Fully free`)
 - `01-47` [**Cult UI**](components/cult-ui/README.md) ([site](https://www.cult-ui.com)) — Curated animated shadcn-compatible components crafted for design engineers. (`Mostly free with few paid`)
 - `01-48` [**Shadcnblocks**](components/shadcnblocks/README.md) ([site](https://www.shadcnblocks.com)) — Extensive library of copy-paste shadcn/ui and Tailwind CSS page sections. (`Paid with free`)
-- `01-49` [**Overprint**](components/overprint/README.md) ([site](https://github.com/vincentkoc/overprint)) — SolidJS components and scoped HTML and CSS examples for data tables, charts and timelines. (`Fully free`)
 
 ## 02 — 🎨 UI Gallery / Inspiration
 
@@ -496,3 +495,49 @@ _AI chat, reasoning, voice agent, and generative UI kits plus MCP/llms.txt-ready
 - `22-10` [**Crayon (Thesys)**](agentic-ui/crayon-thesys/README.md) ([site](https://www.crayon.dev)) — Open-source React UI toolkit for rendering rich generative UI cards, forms, tables, and charts inside AI chat responses. (`Fully free`)
 - `22-11` [**nlux**](agentic-ui/nlux/README.md) ([site](https://docs.nlkit.com/nlux)) — Lightweight conversational AI UI library for React and vanilla JS with streaming, LLM adapters, and custom themes. (`Fully free`)
 - `22-12` [**AG-UI Protocol**](agentic-ui/ag-ui-protocol/README.md) ([site](https://docs.ag-ui.com)) — Open agent-user interaction protocol and reference UI components connecting AI agent backends to frontend applications. (`Fully free`)
+- `22-13` [**Overprint**](agentic-ui/overprint/README.md) ([site](https://github.com/vincentkoc/overprint)) — SolidJS components (52), scoped HTML/CSS, and React/Vue/Svelte agent UI adapters (chat, tool calls, evals) with MCP server and skills. (`Fully free`)
+
+## 23 — 🧡 AI Website Builders & Agent Skills
+
+_AI site builders, agent skills (Claude Code / Google / Vercel Labs), MCP servers for web and site building, CMS and visual builders, editor plugins/rules, and Antigravity (agy) plugins._
+
+- `23-01` ⭐ [**bolt.new**](ai-web-builders/bolt-new/README.md) ([site](https://bolt.new)) — Prompt, run, edit, and deploy full-stack web apps in the browser via WebContainers — AI site builder by StackBlitz (free tier + Pro plans). (`Paid with free`)
+- `23-02` ⭐ [**screenshot-to-code**](ai-web-builders/screenshot-to-code/README.md) ([site](https://github.com/abi/screenshot-to-code)) — Drop in a screenshot and convert it to clean code (HTML/Tailwind/React). AI frontend code generator. (`Fully free`)
+- `23-03` ⭐ [**anthropics/skills**](ai-web-builders/anthropics-skills/README.md) ([site](https://github.com/anthropics/skills)) — Official Claude Agent Skills repository — includes web/HTML artifact skills for building sites with Claude Code. (`Fully free`)
+- `23-04` ⭐ [**modelcontextprotocol/servers**](ai-web-builders/modelcontextprotocol-servers/README.md) ([site](https://github.com/modelcontextprotocol/servers)) — Model Context Protocol reference servers — fetch, filesystem, git, memory and more; foundation for web-building MCPs. (`Fully free`)
+- `23-05` ⭐ [**Playwright**](ai-web-builders/playwright/README.md) ([site](https://playwright.dev)) — Web testing and automation — Playwright MCP lets agents drive browsers for building and testing sites. (`Fully free`)
+- `23-06` [**bolt.diy**](ai-web-builders/bolt-diy/README.md) ([site](https://bolt.diy)) — Any-LLM fork of bolt.new — prompt, run, edit, and deploy full-stack web apps with the model of your choice. (`Fully free`)
+- `23-07` [**Magic Cloud**](ai-web-builders/magic-cloud/README.md) ([site](https://github.com/polterguy/magic)) — Instant secure full-stack apps and AI agents — prompt-to-deploy website builder. (`Fully free`)
+- `23-08` [**Flowershow**](ai-web-builders/flowershow/README.md) ([site](https://flowershow.app)) — Open-source content publishing for the AI age — turn markdown into a website. (`Fully free`)
+- `23-09` [**google/skills**](ai-web-builders/google-skills/README.md) ([site](https://github.com/google/skills)) — Agent Skills for Google products and technologies — skills you can install with npx skills. (`Fully free`)
+- `23-10` [**vercel-labs/skills**](ai-web-builders/vercel-labs-skills/README.md) ([site](https://github.com/vercel-labs/skills)) — The open agent skills tool (npx skills) — install and run agent skills, including web-design-guidelines and frontend skills. (`Fully free`)
+- `23-11` [**VoltAgent/claude-code-skills**](ai-web-builders/voltagent-claude-code-skills/README.md) ([site](https://github.com/VoltAgent/claude-code-skills)) — Curated collection of 1000+ agent skills for Claude Code — web/UI-building skills included. (`Fully free`)
+- `23-12` [**ComposioHQ/awesome-claude-skills**](ai-web-builders/composiohq-awesome-claude-skills/README.md) ([site](https://github.com/ComposioHQ/awesome-claude-skills)) — Curated list of awesome Claude skills, resources, and tools for custom agents. (`Fully free`)
+- `23-13` [**hesreallyhim/awesome-claude-code**](ai-web-builders/hesreallyhim-awesome-claude-code/README.md) ([site](https://github.com/hesreallyhim/awesome-claude-code)) — Hand-picked collection of resources for Claude Code — skills, prompts, integrations. (`Fully free`)
+- `23-14` [**travisvn/awesome-claude-skills**](ai-web-builders/travisvn-awesome-claude-skills/README.md) ([site](https://github.com/travisvn/awesome-claude-skills)) — Curated list of awesome Claude skills, resources, and tools. (`Fully free`)
+- `23-15` [**Codez**](ai-web-builders/codez/README.md) ([site](https://gtechgovind.github.io/codez/)) — Open-source AI coding agent in Rust — reads, writes, builds, tests, fixes; subagents in parallel. Native desktop app. (`Fully free`)
+- `23-16` [**aider**](ai-web-builders/aider/README.md) ([site](https://aider.chat)) — AI pair programming in your terminal — reads/writes code, runs commands, commits; can build websites end-to-end. (`Fully free`)
+- `23-17` [**OpenHands**](ai-web-builders/openhands/README.md) ([site](https://www.openhands.dev/)) — AI-driven development — autonomous agent that writes and fixes code across stacks, including web. (`Fully free`)
+- `23-18` [**browser-use**](ai-web-builders/browser-use/README.md) ([site](https://browser-use.com)) — Stealth browser infrastructure for AI agents — browse and interact with websites as part of building/testing sites. (`Fully free`)
+- `23-19` [**Stagehand**](ai-web-builders/stagehand/README.md) ([site](https://www.stagehand.dev/)) — SDK to extract data and interact with any site — browser agent for Claude Code, Codex, and more; hosted MCP available. (`Fully free`)
+- `23-20` [**GitHub MCP Server**](ai-web-builders/github-mcp-server/README.md) ([site](https://github.com/github/github-mcp-server)) — GitHub's official MCP server — connect coding agents to repositories, issues, PRs for site-building workflows. (`Fully free`)
+- `23-21` [**supabase/mcp**](ai-web-builders/supabase-mcp/README.md) ([site](https://github.com/supabase/mcp)) — Connect Supabase to AI assistants — official backend and database MCP server for AI-built web apps. (`Fully free`)
+- `23-22` [**21st MCP (formerly Magic MCP)**](ai-web-builders/21st-mcp-formerly-magic-mcp/README.md) ([site](https://21st.dev/mcp)) — MCP server that lets AI editors search and import components from 21st.dev — 12,000+ React/Tailwind components. (`Paid with free`)
+- `23-23` [**shadcn/ui MCP Server**](ai-web-builders/shadcn-ui-mcp-server/README.md) ([site](https://github.com/Jpisnice/shadcn-ui-mcp-server)) — MCP server giving LLMs context about shadcn/ui components for AI coding agents. (`Fully free`)
+- `23-24` [**Firecrawl**](ai-web-builders/firecrawl/README.md) ([site](https://github.com/firecrawl/firecrawl)) — Knowledge infrastructure for agents — web scraping + MCP server + llms.txt generator for AI-ready sites. (`Mostly free with few paid`)
+- `23-25` [**AnswerDotAI/llms-txt**](ai-web-builders/answerdotai-llms-txt/README.md) ([site](https://github.com/AnswerDotAI/llms-txt)) — llms.txt standard and tooling — make websites AI-readable (relevant to prompt-kit/llms.txt workflows). (`Fully free`)
+- `23-26` [**elementor-mcp**](ai-web-builders/elementor-mcp/README.md) ([site](https://github.com/msrbuilds/elementor-mcp)) — WordPress MCP server — 249 free tools (606 total) for AI-assisted WordPress site building. (`Paid with free`)
+- `23-27` [**Webiny**](ai-web-builders/webiny/README.md) ([site](https://github.com/webiny/webiny-js)) — Open-source, self-hosted CMS platform on AWS serverless — headless CMS for AI-built websites. (`Fully free`)
+- `23-28` [**Strapi**](ai-web-builders/strapi/README.md) ([site](https://strapi.io)) — Leading open-source headless CMS — backend for AI-generated websites and apps. (`Mostly free with few paid`)
+- `23-29` [**Payload**](ai-web-builders/payload/README.md) ([site](https://payloadcms.com)) — Open-source fullstack Next.js framework and headless CMS — built for AI-era content sites. (`Mostly free with few paid`)
+- `23-30` [**Directus**](ai-web-builders/directus/README.md) ([site](https://directus.com/)) — Flexible open-source backend — data and content API for AI-built websites. (`Mostly free with few paid`)
+- `23-31` [**tldraw**](ai-web-builders/tldraw/README.md) ([site](https://www.tldraw.com/)) — Build infinite-canvas apps in React — whiteboard-first UI design and prototyping for web products. (`Fully free`)
+- `23-32` [**Builder.io**](ai-web-builders/builder-io/README.md) ([site](https://www.builder.io)) — Visual development for React, Vue, Svelte, Qwik — drag-and-drop site building with AI generation. (`Paid with free`)
+- `23-33` [**Plasmic**](ai-web-builders/plasmic/README.md) ([site](https://www.plasmic.app/)) — Visual builder for React — build apps and websites visually, code output you own. (`Paid with free`)
+- `23-34` [**Cursor Directory**](ai-web-builders/cursor-directory/README.md) ([site](https://cursor.directory)) — Community Cursor rules directory — includes web/shadcn/Tailwind rule sets for AI-assisted site building. (`Fully free`)
+- `23-35` [**Continue**](ai-web-builders/continue/README.md) ([site](https://continue.dev)) — Open-source AI coding agent — Continue Hub shares skills; custom commands and MCP for web development. (`Fully free`)
+- `23-36` [**Cline**](ai-web-builders/cline/README.md) ([site](https://cline.bot)) — Autonomous coding agent as SDK, IDE extension, or CLI — MCP support, custom modes, browser automation. (`Fully free`)
+- `23-37` [**Kilo Code**](ai-web-builders/kilo-code/README.md) ([site](https://github.com/Kilo-Org/kilocode)) — All-in-one agentic engineering platform — actively maintained Cline fork. (`Fully free`)
+- `23-38` [**Antigravity plugins suite**](ai-web-builders/antigravity-plugins-suite/README.md) ([site](https://github.com/antigravity-plugins/antigravity-plugins)) — Official plugin suite for Antigravity CLI (agy) — canonical hub for agy plugins. (`Fully free`)
+- `23-39` [**agy-plugins (kwrkb)**](ai-web-builders/agy-plugins-kwrkb/README.md) ([site](https://github.com/kwrkb/agy-plugins)) — GitHub / GitLab MCP plugins for Antigravity CLI (agy). (`Fully free`)
+- `23-40` [**Awesome Antigravity Plugins**](ai-web-builders/awesome-antigravity-plugins/README.md) ([site](https://github.com/biTQ-m/awesome-antigravity-plugins)) — Curated directory of awesome Google Antigravity plugins. (`Fully free`)

@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 18
 agent_friendly: true
 tags: ["charts", "shadcn-ui", "css", "aria", "data-viz"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # shadcn/ui Charts
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 📊 Chart & Data Visualization Libraries (`charts`)
 - **Pricing Tier:** `Fully free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

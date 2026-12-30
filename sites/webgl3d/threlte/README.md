@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 10
 agent_friendly: false
 tags: ["webgl3d", "svelte", "threejs", "webgl", "3d"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # Threlte
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🧊 3D, WebGL & Shader UI Components (`webgl3d`)
 - **Pricing Tier:** `Fully free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

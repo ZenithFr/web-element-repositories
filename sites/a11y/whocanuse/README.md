@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 16
 agent_friendly: false
 tags: ["a11y"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # WhoCanUse
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🔍 Accessibility (A11Y) Tools & Resources (`a11y`)
 - **Pricing Tier:** `Fully free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

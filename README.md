@@ -1,8 +1,8 @@
 # Web Element Repositories
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Sites-382-blue?style=for-the-badge&logo=web&logoColor=white" alt="382 Sites">
-  <img src="https://img.shields.io/badge/Categories-22-green?style=for-the-badge&logo=grid&logoColor=white" alt="22 Categories">
+  <img src="https://img.shields.io/badge/Sites-422-blue?style=for-the-badge&logo=web&logoColor=white" alt="422 Sites">
+  <img src="https://img.shields.io/badge/Categories-23-green?style=for-the-badge&logo=grid&logoColor=white" alt="23 Categories">
   <img src="https://img.shields.io/badge/Agentic_READMEs-llms.txt-purple?style=for-the-badge&logo=robot&logoColor=white" alt="Agentic AI Friendly">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge&logo=opensource&logoColor=white" alt="MIT License">
 </p>
@@ -38,6 +38,7 @@
 - [🧰 Curated Resource Aggregators](#-curated-resource-aggregators)
 - [🧊 3D, WebGL & Shader UI Components](#-3d-webgl--shader-ui-components)
 - [🤖 Agentic AI & MCP-Friendly UI Libraries](#-agentic-ai--mcp-friendly-ui-libraries)
+- [🧡 AI Website Builders & Agent Skills](#-ai-website-builders--agent-skills)
 
 ---
 
@@ -93,7 +94,6 @@
 | 46 | [Kibo UI](https://www.kibo-ui.com) | Composable shadcn/ui registry components for complex production interfaces. | Fully free | [README](sites/components/kibo-ui/README.md) |
 | 47 | [Cult UI](https://www.cult-ui.com) | Curated animated shadcn-compatible components crafted for design engineers. | Mostly free with few paid | [README](sites/components/cult-ui/README.md) |
 | 48 | [Shadcnblocks](https://www.shadcnblocks.com) | Extensive library of copy-paste shadcn/ui and Tailwind CSS page sections. | Paid with free | [README](sites/components/shadcnblocks/README.md) |
-| 49 | [Overprint](https://github.com/vincentkoc/overprint) | SolidJS components and scoped HTML and CSS examples for data tables, charts and timelines. | Fully free | [README](sites/components/overprint/README.md) |
 
 ---
 
@@ -574,6 +574,54 @@
 | 10 | [Crayon (Thesys)](https://www.crayon.dev) | Open-source React UI toolkit for rendering rich generative UI cards, forms, tables, and charts inside AI chat responses. | Fully free | [README](sites/agentic-ui/crayon-thesys/README.md) |
 | 11 | [nlux](https://docs.nlkit.com/nlux) | Lightweight conversational AI UI library for React and vanilla JS with streaming, LLM adapters, and custom themes. | Fully free | [README](sites/agentic-ui/nlux/README.md) |
 | 12 | [AG-UI Protocol](https://docs.ag-ui.com) | Open agent-user interaction protocol and reference UI components connecting AI agent backends to frontend applications. | Fully free | [README](sites/agentic-ui/ag-ui-protocol/README.md) |
+| 13 | [Overprint](https://github.com/vincentkoc/overprint) | SolidJS components (52), scoped HTML/CSS, and React/Vue/Svelte agent UI adapters (chat, tool calls, evals) with MCP server and skills. | Fully free | [README](sites/agentic-ui/overprint/README.md) |
+
+---
+
+## 🧡 AI Website Builders & Agent Skills
+
+| # | Site | Description | Pricing | Agent README |
+|---|------|-------------|---------|--------------|
+| ⭐ 1 | [bolt.new](https://bolt.new) | Prompt, run, edit, and deploy full-stack web apps in the browser via WebContainers — AI site builder by StackBlitz (free tier + Pro plans). | Paid with free | [README](sites/ai-web-builders/bolt-new/README.md) |
+| ⭐ 2 | [screenshot-to-code](https://github.com/abi/screenshot-to-code) | Drop in a screenshot and convert it to clean code (HTML/Tailwind/React). AI frontend code generator. | Fully free | [README](sites/ai-web-builders/screenshot-to-code/README.md) |
+| ⭐ 3 | [anthropics/skills](https://github.com/anthropics/skills) | Official Claude Agent Skills repository — includes web/HTML artifact skills for building sites with Claude Code. | Fully free | [README](sites/ai-web-builders/anthropics-skills/README.md) |
+| ⭐ 4 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | Model Context Protocol reference servers — fetch, filesystem, git, memory and more; foundation for web-building MCPs. | Fully free | [README](sites/ai-web-builders/modelcontextprotocol-servers/README.md) |
+| ⭐ 5 | [Playwright](https://playwright.dev) | Web testing and automation — Playwright MCP lets agents drive browsers for building and testing sites. | Fully free | [README](sites/ai-web-builders/playwright/README.md) |
+| 6 | [bolt.diy](https://bolt.diy) | Any-LLM fork of bolt.new — prompt, run, edit, and deploy full-stack web apps with the model of your choice. | Fully free | [README](sites/ai-web-builders/bolt-diy/README.md) |
+| 7 | [Magic Cloud](https://github.com/polterguy/magic) | Instant secure full-stack apps and AI agents — prompt-to-deploy website builder. | Fully free | [README](sites/ai-web-builders/magic-cloud/README.md) |
+| 8 | [Flowershow](https://flowershow.app) | Open-source content publishing for the AI age — turn markdown into a website. | Fully free | [README](sites/ai-web-builders/flowershow/README.md) |
+| 9 | [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies — skills you can install with npx skills. | Fully free | [README](sites/ai-web-builders/google-skills/README.md) |
+| 10 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | The open agent skills tool (npx skills) — install and run agent skills, including web-design-guidelines and frontend skills. | Fully free | [README](sites/ai-web-builders/vercel-labs-skills/README.md) |
+| 11 | [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | Curated collection of 1000+ agent skills for Claude Code — web/UI-building skills included. | Fully free | [README](sites/ai-web-builders/voltagent-claude-code-skills/README.md) |
+| 12 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Curated list of awesome Claude skills, resources, and tools for custom agents. | Fully free | [README](sites/ai-web-builders/composiohq-awesome-claude-skills/README.md) |
+| 13 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Hand-picked collection of resources for Claude Code — skills, prompts, integrations. | Fully free | [README](sites/ai-web-builders/hesreallyhim-awesome-claude-code/README.md) |
+| 14 | [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | Curated list of awesome Claude skills, resources, and tools. | Fully free | [README](sites/ai-web-builders/travisvn-awesome-claude-skills/README.md) |
+| 15 | [Codez](https://gtechgovind.github.io/codez/) | Open-source AI coding agent in Rust — reads, writes, builds, tests, fixes; subagents in parallel. Native desktop app. | Fully free | [README](sites/ai-web-builders/codez/README.md) |
+| 16 | [aider](https://aider.chat) | AI pair programming in your terminal — reads/writes code, runs commands, commits; can build websites end-to-end. | Fully free | [README](sites/ai-web-builders/aider/README.md) |
+| 17 | [OpenHands](https://www.openhands.dev/) | AI-driven development — autonomous agent that writes and fixes code across stacks, including web. | Fully free | [README](sites/ai-web-builders/openhands/README.md) |
+| 18 | [browser-use](https://browser-use.com) | Stealth browser infrastructure for AI agents — browse and interact with websites as part of building/testing sites. | Fully free | [README](sites/ai-web-builders/browser-use/README.md) |
+| 19 | [Stagehand](https://www.stagehand.dev/) | SDK to extract data and interact with any site — browser agent for Claude Code, Codex, and more; hosted MCP available. | Fully free | [README](sites/ai-web-builders/stagehand/README.md) |
+| 20 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | GitHub's official MCP server — connect coding agents to repositories, issues, PRs for site-building workflows. | Fully free | [README](sites/ai-web-builders/github-mcp-server/README.md) |
+| 21 | [supabase/mcp](https://github.com/supabase/mcp) | Connect Supabase to AI assistants — official backend and database MCP server for AI-built web apps. | Fully free | [README](sites/ai-web-builders/supabase-mcp/README.md) |
+| 22 | [21st MCP (formerly Magic MCP)](https://21st.dev/mcp) | MCP server that lets AI editors search and import components from 21st.dev — 12,000+ React/Tailwind components. | Paid with free | [README](sites/ai-web-builders/21st-mcp-formerly-magic-mcp/README.md) |
+| 23 | [shadcn/ui MCP Server](https://github.com/Jpisnice/shadcn-ui-mcp-server) | MCP server giving LLMs context about shadcn/ui components for AI coding agents. | Fully free | [README](sites/ai-web-builders/shadcn-ui-mcp-server/README.md) |
+| 24 | [Firecrawl](https://github.com/firecrawl/firecrawl) | Knowledge infrastructure for agents — web scraping + MCP server + llms.txt generator for AI-ready sites. | Mostly free with few paid | [README](sites/ai-web-builders/firecrawl/README.md) |
+| 25 | [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) | llms.txt standard and tooling — make websites AI-readable (relevant to prompt-kit/llms.txt workflows). | Fully free | [README](sites/ai-web-builders/answerdotai-llms-txt/README.md) |
+| 26 | [elementor-mcp](https://github.com/msrbuilds/elementor-mcp) | WordPress MCP server — 249 free tools (606 total) for AI-assisted WordPress site building. | Paid with free | [README](sites/ai-web-builders/elementor-mcp/README.md) |
+| 27 | [Webiny](https://github.com/webiny/webiny-js) | Open-source, self-hosted CMS platform on AWS serverless — headless CMS for AI-built websites. | Fully free | [README](sites/ai-web-builders/webiny/README.md) |
+| 28 | [Strapi](https://strapi.io) | Leading open-source headless CMS — backend for AI-generated websites and apps. | Mostly free with few paid | [README](sites/ai-web-builders/strapi/README.md) |
+| 29 | [Payload](https://payloadcms.com) | Open-source fullstack Next.js framework and headless CMS — built for AI-era content sites. | Mostly free with few paid | [README](sites/ai-web-builders/payload/README.md) |
+| 30 | [Directus](https://directus.com/) | Flexible open-source backend — data and content API for AI-built websites. | Mostly free with few paid | [README](sites/ai-web-builders/directus/README.md) |
+| 31 | [tldraw](https://www.tldraw.com/) | Build infinite-canvas apps in React — whiteboard-first UI design and prototyping for web products. | Fully free | [README](sites/ai-web-builders/tldraw/README.md) |
+| 32 | [Builder.io](https://www.builder.io) | Visual development for React, Vue, Svelte, Qwik — drag-and-drop site building with AI generation. | Paid with free | [README](sites/ai-web-builders/builder-io/README.md) |
+| 33 | [Plasmic](https://www.plasmic.app/) | Visual builder for React — build apps and websites visually, code output you own. | Paid with free | [README](sites/ai-web-builders/plasmic/README.md) |
+| 34 | [Cursor Directory](https://cursor.directory) | Community Cursor rules directory — includes web/shadcn/Tailwind rule sets for AI-assisted site building. | Fully free | [README](sites/ai-web-builders/cursor-directory/README.md) |
+| 35 | [Continue](https://continue.dev) | Open-source AI coding agent — Continue Hub shares skills; custom commands and MCP for web development. | Fully free | [README](sites/ai-web-builders/continue/README.md) |
+| 36 | [Cline](https://cline.bot) | Autonomous coding agent as SDK, IDE extension, or CLI — MCP support, custom modes, browser automation. | Fully free | [README](sites/ai-web-builders/cline/README.md) |
+| 37 | [Kilo Code](https://github.com/Kilo-Org/kilocode) | All-in-one agentic engineering platform — actively maintained Cline fork. | Fully free | [README](sites/ai-web-builders/kilo-code/README.md) |
+| 38 | [Antigravity plugins suite](https://github.com/antigravity-plugins/antigravity-plugins) | Official plugin suite for Antigravity CLI (agy) — canonical hub for agy plugins. | Fully free | [README](sites/ai-web-builders/antigravity-plugins-suite/README.md) |
+| 39 | [agy-plugins (kwrkb)](https://github.com/kwrkb/agy-plugins) | GitHub / GitLab MCP plugins for Antigravity CLI (agy). | Fully free | [README](sites/ai-web-builders/agy-plugins-kwrkb/README.md) |
+| 40 | [Awesome Antigravity Plugins](https://github.com/biTQ-m/awesome-antigravity-plugins) | Curated directory of awesome Google Antigravity plugins. | Fully free | [README](sites/ai-web-builders/awesome-antigravity-plugins/README.md) |
 
 ---
 
@@ -583,4 +631,4 @@ Know a great site that's missing, or spotted a dead link or rebrand? Edit `data/
 
 ---
 
-*Live-verified catalog synced from `data/catalog.json`. Last updated: 2026-12-17*
+*Live-verified catalog synced from `data/catalog.json`. Last updated: 2026-12-30*

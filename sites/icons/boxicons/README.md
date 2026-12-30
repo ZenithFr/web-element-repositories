@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 10
 agent_friendly: false
 tags: ["icons"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # Boxicons
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🖼️ Icon Repositories (`icons`)
 - **Pricing Tier:** `Mostly free with few paid`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

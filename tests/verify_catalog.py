@@ -10,9 +10,17 @@ catalog_js = (ROOT / "data" / "catalog.js").read_text(encoding="utf-8")
 llms_txt = (ROOT / "llms.txt").read_text(encoding="utf-8")
 sites_index = (ROOT / "sites" / "README.md").read_text(encoding="utf-8")
 
-assert len(catalog["categories"]) == 22, f"Expected 22 categories, got {len(catalog['categories'])}"
+VALID_PRICING = {
+    "Fully free",
+    "Mostly free with few paid",
+    "Paid with free",
+    "Fully paid or mostly paid",
+}
+
+assert len(catalog["categories"]) == 23, f"Expected 23 categories, got {len(catalog['categories'])}"
 
 total_items = 0
+featured_total = 0
 seen_urls = set()
 seen_parts = set()
 
@@ -21,9 +29,11 @@ for cat in catalog["categories"]:
     assert items, f"Empty category: {cat['name']}"
     featured_cnt = sum(1 for x in items if x["featured"])
     assert featured_cnt == 5, f"Category {cat['code']} has {featured_cnt} featured items (expected 5)"
+    featured_total += featured_cnt
     for idx, it in enumerate(items, 1):
         assert it["rank"] == idx
         assert it["partId"] == f"{cat['code']}-{idx:02d}"
+        assert it["pricing"] in VALID_PRICING, f"Invalid pricing tier: {it}"
         assert it["url"].startswith(("http://", "https://")) and " " not in it["url"], f"Malformed URL: {it}"
         u_norm = it["url"].rstrip("/").lower()
         assert u_norm not in seen_urls, f"Duplicate URL: {it['url']}"
@@ -51,10 +61,20 @@ assert f"Sites-{total_items}-blue" in readme, "README Sites badge count out of s
 assert f"Categories-{len(catalog['categories'])}-green" in readme, "README Categories badge count out of sync"
 assert catalog_js.startswith("// Auto-generated") and f'"revision": "{catalog["meta"]["revision"]}"' in catalog_js
 
-# Verify Prime-Number Visit GitHub Star Popup presence
+# Verify index.html static counts and Prime-Number Visit GitHub Star Popup presence
 index_html = (ROOT / "index.html").read_text(encoding="utf-8")
 app_js = (ROOT / "app.js").read_text(encoding="utf-8")
 styles_css = (ROOT / "styles.css").read_text(encoding="utf-8")
+total_cats = len(catalog["categories"])
+last_updated = catalog["meta"]["lastUpdated"]
+assert f"{total_items} SITES · {total_cats} CRAFTS" in index_html, "index.html audit stamp out of sync"
+assert f'id="count-all">{total_items}</span>' in index_html, "index.html count-all out of sync"
+assert f'id="count-featured">{featured_total}</span>' in index_html, "index.html count-featured out of sync"
+assert f"Showing {total_items} of {total_items} repositories" in index_html, "index.html result-summary out of sync"
+assert f"{total_cats}-CRAFT INDEX" in index_html, "index.html telemetry-label out of sync"
+assert f"{total_cats} CH" in index_html, "index.html rail-total-count out of sync"
+assert f'<time datetime="{last_updated}">{last_updated}</time>' in index_html, "index.html last audit date out of sync"
+assert f"of {total_items} websites" in index_html and f"across {total_cats} frontend disciplines" in index_html, "index.html meta description out of sync"
 assert 'id="star-modal"' in index_html, "Missing #star-modal in index.html"
 assert "shouldShowStarPopup" in app_js and "isPrime" in app_js, "Missing prime-visit star popup logic in app.js"
 assert ".star-modal" in styles_css, "Missing .star-modal styles in styles.css"

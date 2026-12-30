@@ -12,7 +12,7 @@ featured: false
 rank_in_category: 12
 agent_friendly: false
 tags: ["a11y", "figma"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # Stark for Figma
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🔍 Accessibility (A11Y) Tools & Resources (`a11y`)
 - **Pricing Tier:** `Paid with free`
 - **Featured Top Pick:** No
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 

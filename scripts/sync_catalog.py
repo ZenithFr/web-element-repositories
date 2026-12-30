@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CATALOG_PATH = ROOT / "data" / "catalog.json"
 README_PATH = ROOT / "README.md"
 SITES_DIR = ROOT / "sites"
+INDEX_HTML_PATH = ROOT / "index.html"
 LLMS_TXT_PATH = ROOT / "llms.txt"
 
 CATEGORY_AGENT_GUIDANCE = {
@@ -36,6 +37,7 @@ CATEGORY_AGENT_GUIDANCE = {
     "aggregators": "discovering curated directories and multi-category frontend resource collections",
     "webgl3d": "building interactive 3D scenes, Three.js components, GLSL shaders, and WebGL backgrounds",
     "agentic-ui": "building AI chat, reasoning traces, voice agents, generative UIs, or using MCP/llms.txt-ready component registries",
+    "ai-web-builders": "building websites with AI site builders, installing agent skills, wiring MCP servers for web/CMS workflows, or using coding agents",
 }
 
 TECH_KEYWORD_MAP = [
@@ -385,6 +387,54 @@ def write_per_site_readmes(catalog: dict) -> int:
     return written
 
 
+def sync_index_html(catalog: dict) -> None:
+    meta = catalog["meta"]
+    categories = catalog["categories"]
+    total_sites = sum(len(c["items"]) for c in categories)
+    total_cats = len(categories)
+    featured_total = sum(1 for c in categories for it in c["items"] if it.get("featured"))
+    last_updated = meta["lastUpdated"]
+    revision = meta["revision"]
+
+    html = INDEX_HTML_PATH.read_text(encoding="utf-8")
+    replacements = [
+        (
+            r'(<meta name="description" content="[^"]*?\bof )\d+( websites\b[^"]*?\bacross )\d+( frontend disciplines)',
+            rf"\g<1>{total_sites}\g<2>{total_cats}\g<3>",
+        ),
+        (
+            r'(<meta property="og:description" content=")\d+( live-verified [^"]*?\bacross )\d+( disciplines)',
+            rf"\g<1>{total_sites}\g<2>{total_cats}\g<3>",
+        ),
+        (
+            r'(<span id="audit-stamp-text">)[^<]+(</span>)',
+            rf"\g<1>{revision} · {total_sites} SITES · {total_cats} CRAFTS\g<2>",
+        ),
+        (
+            r'(placeholder="Search )\d+( sites, hosts, or crafts\.\.\.")',
+            rf"\g<1>{total_sites}\g<2>",
+        ),
+        (r'(<span class="pill-count" id="count-all">)\d+(</span>)', rf"\g<1>{total_sites}\g<2>"),
+        (r'(<span class="pill-count" id="count-featured">)\d+(</span>)', rf"\g<1>{featured_total}\g<2>"),
+        (
+            r'(<span class="result-summary" id="result-summary" aria-live="polite">Showing )\d+( of )\d+( repositories</span>)',
+            rf"\g<1>{total_sites}\g<2>{total_sites}\g<3>",
+        ),
+        (r'(<span class="telemetry-label">)\d+(-CRAFT INDEX</span>)', rf"\g<1>{total_cats}\g<2>"),
+        (
+            r'(<button id="reset-filters-btn" class="reset-btn" type="button">Show all )\d+( disciplines</button>)',
+            rf"\g<1>{total_cats}\g<2>",
+        ),
+        (r'(aria-label=")\d+(-Channel Discipline Index")', rf"\g<1>{total_cats}\g<2>"),
+        (r'(<span class="rail-count" id="rail-total-count">)\d+( CH</span>)', rf"\g<1>{total_cats}\g<2>"),
+        (r'(<time datetime=")[^"]+?(">)[^<]+?(</time>)', rf"\g<1>{last_updated}\g<2>{last_updated}\g<3>"),
+    ]
+    for pattern, repl in replacements:
+        html, count = re.subn(pattern, repl, html, count=1)
+        assert count == 1, f"Failed to sync index.html pattern: {pattern}"
+    INDEX_HTML_PATH.write_text(html, encoding="utf-8")
+
+
 def main() -> None:
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     attach_slugs_and_validate(catalog)
@@ -404,10 +454,11 @@ def main() -> None:
 
     written = write_per_site_readmes(catalog)
     LLMS_TXT_PATH.write_text(build_llms_txt(catalog), encoding="utf-8")
+    sync_index_html(catalog)
 
     total_sites = sum(len(c["items"]) for c in catalog["categories"])
     print(
-        f"Synced README.md, data/catalog.js, llms.txt, and {written} per-site agentic READMEs "
+        f"Synced README.md, data/catalog.js, llms.txt, index.html, and {written} per-site agentic READMEs "
         f"across {len(catalog['categories'])} categories."
     )
 

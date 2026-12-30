@@ -12,7 +12,7 @@ featured: true
 rank_in_category: 1
 agent_friendly: true
 tags: ["webgl3d", "threejs", "webgl", "glsl-shaders", "shaders", "3d", "mcp", "top-pick"]
-last_verified: "2026-12-17"
+last_verified: "2026-12-30"
 ---
 
 # ThreeUI
@@ -27,7 +27,7 @@ last_verified: "2026-12-17"
 - **Category:** 🧊 3D, WebGL & Shader UI Components (`webgl3d`)
 - **Pricing Tier:** `Paid with free`
 - **Featured Top Pick:** Yes (⭐ Top 5 in category)
-- **Last Verified:** `2026-12-17`
+- **Last Verified:** `2026-12-30`
 
 ## What This Website Is Used For
 
