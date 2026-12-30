@@ -8,7 +8,7 @@
 - Repository: https://github.com/ZenithFr/web-element-repositories
 - Canonical JSON dataset: https://github.com/ZenithFr/web-element-repositories/blob/main/data/catalog.json
 - Per-website agentic README directory: https://github.com/ZenithFr/web-element-repositories/blob/main/sites/README.md
-- Total verified websites: 381 across 22 categories (last verified 2026-12-17)
+- Total verified websites: 382 across 22 categories (last verified 2026-12-17)
 
 Each website in this repository has its own dedicated `README.md` at `sites/<category-slug>/<site-slug>/README.md` with YAML frontmatter and structured use-case guidance.
 
@@ -65,6 +65,7 @@ Each website in this repository has its own dedicated `README.md` at `sites/<cat
 - [Kibo UI](sites/components/kibo-ui/README.md): Composable shadcn/ui registry components for complex production interfaces. | URL: https://www.kibo-ui.com | Pricing: Fully free
 - [Cult UI](sites/components/cult-ui/README.md): Curated animated shadcn-compatible components crafted for design engineers. | URL: https://www.cult-ui.com | Pricing: Mostly free with few paid
 - [Shadcnblocks](sites/components/shadcnblocks/README.md): Extensive library of copy-paste shadcn/ui and Tailwind CSS page sections. | URL: https://www.shadcnblocks.com | Pricing: Paid with free
+- [Overprint](sites/components/overprint/README.md): SolidJS components and scoped HTML and CSS examples for data tables, charts and timelines. | URL: https://github.com/vincentkoc/overprint | Pricing: Fully free
 
 ### 02. UI Gallery / Inspiration (`gallery`)
 > Real production app flows, landing pages, bento layouts, and micro-interaction showcases.

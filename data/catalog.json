@@ -594,6 +594,18 @@
           "pricing": "Paid with free",
           "slug": "shadcnblocks",
           "readmePath": "sites/components/shadcnblocks/README.md"
+        },
+        {
+          "partId": "01-49",
+          "rank": 49,
+          "featured": false,
+          "name": "Overprint",
+          "url": "https://github.com/vincentkoc/overprint",
+          "host": "github.com",
+          "description": "SolidJS components and scoped HTML and CSS examples for data tables, charts and timelines.",
+          "pricing": "Fully free",
+          "slug": "overprint",
+          "readmePath": "sites/components/overprint/README.md"
         }
       ]
     },
